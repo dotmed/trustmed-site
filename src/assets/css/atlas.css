@@ -595,27 +595,30 @@
 .map-country-motion:hover{background:#eee6f4;color:#543368}
 
 /* Company submissions: an introduction to the ecosystem. */
-.map-submit-page { background: radial-gradient(ellipse at 5% 8%, #ede4f680, transparent 36%), radial-gradient(ellipse at 100% 40%, #eee8f650, transparent 42%), #faf9fc; }
+.map-submit-page { position: relative; isolation: isolate; background: radial-gradient(ellipse at 0 0, #e9dff380, transparent 32%), #f7f6f9; }
+.map-submit-page::before { content: ""; position: absolute; z-index: -1; pointer-events: none; inset: 0 0 auto; height: 720px; background: repeating-linear-gradient(90deg, transparent 0 95px, #8d6da00b 95px 96px), repeating-linear-gradient(0deg, transparent 0 95px, #8d6da00b 95px 96px); mask-image: linear-gradient(#000, transparent); }
 .map-submit-page .map-update-shell { max-width: 1180px!important; padding-bottom: 80px; }
 .map-submit-page .map-update-back { color: #655472; margin-bottom: 42px; }
 .map-submit-layout { display: grid; grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); gap: clamp(32px,5vw,72px); align-items: start; }
 .map-submit-intro { position: sticky; top: 110px; }
-.map-submit-page .map-update-heading h1 { font-size: clamp(38px,4.5vw,58px); line-height: 1.06; letter-spacing: -.055em; color: #251b30; }
+.map-submit-page .map-update-heading h1 { font-size: clamp(38px,4vw,52px); line-height: 1.1; letter-spacing: -.055em; color: #251b30; }
 .map-submit-page .map-update-heading > p:not(.atlas-eyebrow) { font-size:16px; color: #695d73; line-height: 1.75; }
 .map-submit-page .map-update-heading .atlas-eyebrow { color: #76519b; letter-spacing: .14em; line-height: 1.7; }
 .map-submit-page .map-update-review { background: transparent; border: 0; border-left: 2px solid #c5abdf; border-radius: 0; padding: 0 0 0 16px; color: #75667f; margin: 24px 0; font-size:12px; }
 .map-submit-page .map-update-review > span:first-child { display: none; }
-.map-submit-preview { position: relative; overflow: hidden; margin: 30px 0; padding: 24px; border: 1px solid #e4d9ed; border-radius: 18px; background: radial-gradient(ellipse at 100% 0, #e6d5f3, transparent 65%), #fff; box-shadow: 0 16px 40px -24px #61477b60; }
-.map-submit-preview-top { display: flex; align-items: center; gap: 10px; color: #705983; font-size:10px; letter-spacing: .14em; }
-.map-submit-preview-top > span:last-child { margin-left: auto; font-size:21px; color: #9877b9; }
+.map-submit-preview { position: relative; isolation: isolate; overflow: hidden; margin: 30px 0; padding: 28px; border: 1px solid #594466; border-radius: 20px; background: radial-gradient(ellipse at 100% 0, #59376b, transparent 75%), #251c30; box-shadow: 0 20px 45px -24px #34203d70; }
+.map-submit-preview::before { content: ""; position: absolute; z-index: -1; pointer-events: none; width: 310px; height: 310px; right: -200px; top: -150px; border: 1px solid #c5a3e33a; border-radius: 50%; box-shadow: 0 0 0 32px #c5a3e30b, 0 0 0 64px #c5a3e308; }
+.map-submit-preview-top img { filter: invert(1); }
+.map-submit-preview-top { display: flex; align-items: center; gap: 10px; color: #dac9e8; font-size:11px; letter-spacing: .14em; }
+.map-submit-preview-top > span:last-child { margin-left: auto; font-size:21px; color: #d3b0f1; }
 .map-submit-preview-company { display: flex; gap: 15px; align-items: center; margin: 27px 0 20px; }
-.map-submit-monogram { display: grid; place-items: center; width: 52px; height: 52px; border: 1px solid #dfd1e9; border-radius: 13px; color: #8961b3; background: #f6f1fa; font-size: 27px; flex-shrink: 0; }
-.map-submit-preview-company strong { display: block; font-size:24px; letter-spacing: -.04em; color: #33243f; }
-.map-submit-preview-company div > span { display: block; font-size:12px; color: #7e6c8c; margin-top: 5px; }
+.map-submit-monogram { display: grid; place-items: center; width: 52px; height: 52px; border: 1px solid #9c79b363; border-radius: 13px; color: #ead6fb; background: #ffffff0d; font-size: 27px; flex-shrink: 0; }
+.map-submit-preview-company strong { display: block; font-size:24px; letter-spacing: -.04em; color: #fff; }
+.map-submit-preview-company div > span { display: block; font-size:13px; color: #d4c3e0; margin-top: 5px; }
 .map-submit-preview-tags { display: flex; flex-wrap: wrap; gap: 7px; }
 .map-submit-preview-tags span { border: 1px solid #e9e0ef; border-radius: 5px; padding: 6px 9px; font-size:10px; color: #796387; background: #ffffff90; }
-.map-submit-preview-line { height: 1px; margin-top: 23px; background: linear-gradient(90deg,#b598d0,transparent); }
-.map-submit-preview p { margin: 13px 0 0; font-size:12px; color: #766580; }
+.map-submit-preview-line { height: 1px; margin-top: 23px; background: linear-gradient(90deg,#b598d060,transparent); }
+.map-submit-preview p { margin: 13px 0 0; font-size:12px; color: #c8b7d3; }
 .map-submit-next h2 { font-size:16px; letter-spacing: -.02em; color: #493654; }
 .map-submit-next ol { list-style: none; counter-reset: submission; padding: 0; margin: 20px 0 0; }
 .map-submit-next li { position: relative; padding: 0 0 21px 36px; counter-increment: submission; }
@@ -627,14 +630,20 @@
 .map-submit-form-heading > span { font: 10px monospace; letter-spacing: .12em; color: #8a6ca2; }
 .map-submit-form-heading p { margin: 10px 0 8px; font-size:24px; color: #392744; font-weight: 600; letter-spacing: -.035em; }
 .map-submit-form-heading small { font-size:12px; line-height: 1.7; color: #776782; display: block; }
-.map-submit-page .map-update-form fieldset { padding: 0; margin: 0 0 24px; overflow: hidden; border: 1px solid #e5dce9; border-radius: 14px; background: #fff; box-shadow: 0 8px 24px -16px #4f345c25; }
-.map-submit-page .map-update-form legend { float: left; box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 12px; padding: 20px 26px; margin: 0; font-size:18px; line-height: 1.4; color: #49305e; background: linear-gradient(110deg, #e9ddf3, #f3edf8); border-bottom: 1px solid #ddcee9; }
+.map-submit-page .map-update-form fieldset { padding: 0; margin: 0 0 24px; overflow: hidden; border: 1px solid #e2dce7; border-radius: 18px; background: #fff; box-shadow: 0 12px 32px -24px #35203f45; }
+.map-submit-page .map-update-form legend { float: left; box-sizing: border-box; width: 100%; display: flex; align-items: center; gap: 12px; padding: 20px 26px; margin: 0; font-size:18px; line-height: 1.4; color: #352040; background: linear-gradient(110deg, #e6d9ee, #f2edf5); border-bottom: 1px solid #ddd0e6; }
 .map-submit-section-body { clear: both; padding: 26px; }
-.map-submit-page .map-update-form legend > span { flex-shrink: 0; margin: 0; padding: 7px 8px; border-radius: 6px; color: #fff; background: #8055a4; font-size:11px; box-shadow: 0 2px 5px #68428718; }
+.map-submit-page .map-update-form legend > span { flex-shrink: 0; margin: 0; padding: 9px; border: 1px solid #b99bcd; border-radius: 9px; color: #674080; background: #ffffff80; font-size:12px; }
 .map-submit-page .map-update-hint { color: #7b6d83; margin-top: 0; }
-.map-submit-page .map-update-form :is(input:not([type=checkbox],[type=hidden]),textarea,select) { background: #fcfbfd; border-color: #e2dbe7; border-radius: 8px; transition: border-color .2s, box-shadow .2s; }
+.map-submit-page .map-update-form :is(input:not([type=checkbox],[type=hidden]),textarea,select) { background: #fff; border-color: #d1c9d8; border-radius: 9px; font-size: 16px; font-weight: 400; color: #302638; min-height: 50px; transition: border-color .2s, box-shadow .2s; }
 .map-submit-page .map-update-form :is(input,textarea,select):focus-visible { outline: 2px solid #9468bb; outline-offset: 2px; border-color: #9468bb; box-shadow: 0 0 0 4px #9468bb12; }
-.map-submit-page .map-update-form ::placeholder { color: #8c7f96; font-size:13px; }
+.map-submit-page .map-update-form ::placeholder { color: #776b80; font-size:14px; }
+.map-submit-page .map-update-form label { font-size: 14px; color: #43364d; }
+.map-submit-page .map-required { font-size: 10px; letter-spacing: .025em; color: #715b80; background: #f1ecf5; padding: 3px 6px; border-radius: 4px; }
+.map-submit-page .map-update-form fieldset:focus-within { border-color: #ac8bc3; }
+.map-submit-page .map-update-form fieldset:nth-of-type(2) legend { background: linear-gradient(110deg, #e0ddec, #f1eff7); }
+.map-submit-page .map-update-form fieldset:nth-of-type(3) legend { background: linear-gradient(110deg, #dce8e5, #eef4f2); color: #284c43; }
+.map-submit-page .map-update-form fieldset:nth-of-type(3) legend > span { color: #3b685a; border-color: #a5c3b8; }
 .map-submit-page .map-update-form label small { color: #82718d; }
 .map-submit-page .map-update-wrong-company { color: #765393; line-height: 1.7; }
 .map-submit-page .map-update-enrichment { border-top: 1px solid #eee7f3; padding-top: 12px; }
@@ -665,12 +674,12 @@
 /* Live public-profile preview. */
 .map-submit-preview-company > div { min-width: 0; }
 .map-submit-preview-company strong, .map-submit-preview-company div > span { overflow-wrap: anywhere; }
-.map-submit-preview .map-submit-preview-overview { font-size:13px; line-height: 1.8; color: #685474; overflow-wrap: anywhere; }
+.map-submit-preview .map-submit-preview-overview { font-size:13px; line-height: 1.8; color: #eee4f4; overflow-wrap: anywhere; }
 .map-submit-preview-details { display: grid; gap: 12px; margin: 18px 0 0; max-height: 240px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #c9b4d9 transparent; }
 .map-submit-preview-details[hidden] { display: none; }
-.map-submit-preview-details > div { border-top: 1px solid #e9dff0; padding-top: 10px; }
-.map-submit-preview-details dt { font-size:10px; font-weight: 600; color: #8a669f; letter-spacing: .04em; }
-.map-submit-preview-details dd { margin: 4px 0 0; font-size:12px; line-height: 1.6; color: #5f4b6b; overflow-wrap: anywhere; }
+.map-submit-preview-details > div { border-top: 1px solid #ffffff20; padding-top: 10px; }
+.map-submit-preview-details dt { font-size:10px; font-weight: 600; color: #c9a6e3; letter-spacing: .04em; }
+.map-submit-preview-details dd { margin: 4px 0 0; font-size:12px; line-height: 1.6; color: #eee4f4; overflow-wrap: anywhere; }
 .map-submit-preview .map-submit-preview-note { font-size:11px; line-height: 1.6; }
 @media (max-width: 850px) {
  .map-submit-preview { display: block; margin-bottom: 0; }
@@ -797,3 +806,53 @@
 
 /* Keep resource summaries to a single line at every viewport width. */
 .atlas-resource-description{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Keep the long introduction reachable on shorter desktop screens. */
+@media (min-width: 901px) and (max-height: 1000px) { .map-submit-intro { position: static; } }
+@media (max-width: 600px) { .map-submit-preview { padding: 22px; } .map-submit-page .map-update-heading h1 { font-size: clamp(34px, 9vw, 48px); } }
+
+.map-submit-page :is(a, button, summary):focus-visible { outline: 2px solid #8055a4; outline-offset: 4px; }
+
+/* Centered submission page with a quiet network illustration. */
+.map-submit-page .map-update-shell { max-width: 1060px!important; padding-top: 8px; }
+.map-submit-page .map-update-back { margin-bottom: 0; }
+.map-submit-page .map-submit-layout { display: flex; flex-direction: column; align-items: center; gap: 56px; }
+.map-submit-page .map-submit-intro { position: relative; top: auto; width: 100%; }
+.map-submit-page .map-update-heading { position: relative; isolation: isolate; text-align: center; padding: 0 20px 20px; margin: 0; }
+.map-submit-network { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; color: #9875b5; opacity: .4; pointer-events: none; mask-image: linear-gradient(90deg, #000, transparent 32%, transparent 68%, #000); }
+.map-submit-page .map-update-heading h1 { margin: 0; font-size: clamp(36px, 4.8vw, 60px); line-height: 1.08; letter-spacing: -.045em; }
+.map-submit-page .map-update-heading > p:not(.atlas-eyebrow) { margin: 20px auto 0; max-width: 460px; font-size: 16px; }
+.map-submit-page .map-update-review { display: inline-flex; justify-content: center; margin: 18px auto 0; border: 0; padding: 0; font-size: 12px; }
+.map-submit-page .map-update-review > span:first-child { display: inline; color: #8a64a5; }
+.map-submit-page .map-update-form { width: 100%; max-width: 800px; }
+.map-submit-page .map-update-form fieldset { margin-bottom: 28px; }
+.map-submit-page .map-submit-section-body { padding: 28px 32px; }
+.map-submit-page .map-update-submit { justify-content: center; border: 0; padding-top: 18px; }
+.map-submit-page .map-update-submit .atlas-button { min-width: 240px; }
+.map-submit-page .map-update-privacy { max-width: 620px; margin-inline: auto; }
+@media (max-width: 600px) {
+ .map-submit-page .map-update-heading { padding: 0 0 12px; }
+ .map-submit-page .map-update-heading h1 { font-size: clamp(34px, 9vw, 48px); }
+ .map-submit-network { opacity: .22; mask-image: linear-gradient(90deg, #000, transparent 20%, transparent 80%, #000); }
+ .map-submit-page .map-submit-section-body { padding: 22px 18px; }
+ .map-submit-page .map-update-form legend { padding: 18px; }
+ .map-submit-page .map-submit-layout { gap: 40px; }
+}
+
+/* Atlas purple with Trust.med accents at the introduction and submission. */
+.map-submit-page .map-update-form fieldset:first-of-type legend { background: linear-gradient(110deg, #f9e6d9, #fff4ed); border-bottom-color: #ecd4c4; color: #593b2c; }
+.map-submit-page .map-update-form fieldset:first-of-type legend > span { border-color: #dfb697; color: #97502b; background: #fff8f2; }
+.map-submit-page .map-update-submit .atlas-button { background: #ffad85; border-color: #ffad85; color: #30231d; box-shadow: 0 7px 18px -9px #b7673b60; }
+.map-submit-page .map-update-submit .atlas-button:hover { background: #ff9b6b; border-color: #ff9b6b; }
+.map-submit-review-note { text-align: center; margin: 18px 0 0; font-size: 12px; color: #74677c; }
+.map-submit-review-note strong { color: #332638; font-weight: 650; }
+.map-submit-review-note strong span { color: #b6532e; }
+
+.map-submit-page .map-submit-description { text-align: center; margin: 28px auto 12px; padding: 0 16px; color: #695d73; font-size: 16px; line-height: 1.7; background: none; border: 0; }
+.map-submit-page .map-update-heading { background: transparent; border: 0; box-shadow: none; border-radius: 0; }
+.map-submit-review-note img { display: inline-block; width: 86px; height: auto; vertical-align: middle; margin: 0 4px; }
+@media (max-width: 600px) { .map-submit-page .map-submit-description { margin-top: 24px; margin-bottom: 12px; } }
+
+.map-submit-page .map-update-heading > .map-submit-subheading { margin: 24px auto 0; padding: 0; max-width: 460px; text-align: center; font-size: 16px; font-weight: 400; line-height: 1.6; letter-spacing: 0; color: #756a7d; background: transparent; border: 0; box-shadow: none; }
+
+.map-submit-page .map-submit-review-note { margin-top: 28px; }

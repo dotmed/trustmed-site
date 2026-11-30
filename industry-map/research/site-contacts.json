@@ -56,16 +56,21 @@
     }
   },
   "altiushub": {
-    "reviewed_date": "2026-11-02",
+    "reviewed_date": "2026-11-30",
+    "contact_url": "https://altiushub.com/book-a-demo",
+    "email": {
+      "value": "marketing@altiushub.com",
+      "source_document": "Profile - AltiusHub.pdf (company-provided)"
+    },
     "location": {
-      "streetAddress": "1st Floor, iKeva Managed Spaces, Vamsiram’s Jyoti Pinnacle, Survey No. 11, Whitefields, Kondapur, Serilingampally",
+      "streetAddress": "1st Floor, Jyothi Pinnacle, Hitech City Rd, Kondapur, Laxmi Cyber City, Whitefields, Gachibowli",
       "addressLocality": "Hyderabad",
       "addressRegion": "Telangana",
-      "postalCode": "500081",
+      "postalCode": "500084",
       "addressCountry": "IN",
-      "display": "1st Floor, iKeva Managed Spaces, Vamsiram’s Jyoti Pinnacle, Survey No. 11, Whitefields, Kondapur, Serilingampally, Hyderabad, Telangana, 500081, India",
-      "source_url": "https://altiushub.com/privacy-policy",
-      "label": "Mailing address"
+      "display": "1st Floor, Jyothi Pinnacle, Hitech City Rd, Kondapur, Laxmi Cyber City, Whitefields, Gachibowli, Hyderabad, Telangana 500084, India",
+      "source_document": "Profile - AltiusHub.pdf (company-provided)",
+      "label": "Business address"
     }
   },
   "optel": {

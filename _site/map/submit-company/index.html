@@ -192,24 +192,18 @@
     <div class="atlas-page atlas-profile-page map-submit-page">
   <div class="atlas-shell map-update-shell">
     <a class="map-update-back" href="/map/" id="map-update-back">← Back to the Pharmatech Map</a>
-    <div class="map-submit-layout"><aside class="map-submit-intro">
+    <div class="map-submit-layout"><div class="map-submit-intro">
     <header class="map-update-heading">
-      <p class="atlas-eyebrow">YOUR COMPANY ON THE PHARMATECH MAP</p>
+      <svg class="map-submit-network" viewBox="0 0 1000 280" fill="none" aria-hidden="true"><path d="M0 180C120 180 100 70 230 70S350 130 500 130 760 40 1000 80M0 240C180 240 180 170 320 170S520 240 720 180 880 130 1000 150" stroke="currentColor"/><path d="M90 0V280M230 0V280M770 0V280M910 0V280" stroke="currentColor" stroke-dasharray="2 8" opacity=".4"/><g fill="currentColor"><circle cx="90" cy="137" r="5"/><circle cx="230" cy="70" r="5"/><circle cx="770" cy="165" r="5"/><circle cx="910" cy="68" r="5"/></g><g stroke="currentColor"><rect x="66" y="113" width="48" height="48" rx="12"/><rect x="746" y="141" width="48" height="48" rx="12"/></g></svg>
+      
       <h1>Put your company<br>on the map.</h1>
-      <p>Share your company’s capabilities, services, and resources with potential partners across the pharmaceutical supply chain.</p>
-      <div class="map-update-review"><span aria-hidden="true">✦</span><span>Our team reviews every submission and manually publishes approved information. Nothing is published automatically.</span></div>
+      <p class="map-submit-subheading">Add your company to the Pharmatech Map by completing the business profile form.</p>
+      
+      
     </header>
     
-      <div class="map-submit-preview" role="region" aria-label="Your company profile preview">
-        <div class="map-submit-preview-top"><img src="/assets/img/atlas-globe.svg" alt="" width="28" height="28"><span>PROFILE PREVIEW</span><span aria-hidden="true">✦</span></div>
-        <div class="map-submit-preview-company"><span class="map-submit-monogram" data-preview-initials aria-hidden="true">✦</span><div><strong data-preview-name>Your company.</strong><span data-preview-website>Your place in the supply chain.</span></div></div>
-        <p class="map-submit-preview-overview" data-preview-overview>Describe what you do and help your next partner see the possibilities.</p>
-        <dl class="map-submit-preview-details" data-preview-details hidden></dl>
-        <div class="map-submit-preview-line"></div>
-        <p class="map-submit-preview-note">Updates as you type. Published after team review.</p>
       </div>
-      <div class="map-submit-next"><h2>From introduction to discovery.</h2><ol><li><strong>Tell us what you do.</strong><span>Share your capabilities and public company details.</span></li><li><strong>We review your submission.</strong><span>Our team checks the information and follows up if needed.</span></li><li><strong>Help partners find you.</strong><span>Approved profiles join the Pharmatech Map.</span></li></ol></div>
-      </aside>
+    
     
     <form  class="map-update-form" action="https://formsubmit.co/support@trust.med" method="POST">
       <input type="hidden" name="_subject" value="Pharmatech Map — New company submission for review">
@@ -218,52 +212,53 @@
       <input type="hidden" name="request_type" value="New company submission — manual review required">
       <input type="hidden" name="profile_url" id="map-update-profile-url" value="">
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
-      <div class="map-submit-form-heading"><span>COMPANY SUBMISSION</span><p>A few details. New possibilities.</p><small>Required fields are marked. Add optional details now or share them later.</small></div>
+
       <fieldset>
         <legend><span>01</span> You and your company</legend>
         <div class="map-submit-section-body">
-        <p class="map-update-hint">Your contact details are for our review team and won’t be added to your public profile.</p>
+        <p class="map-update-hint">Your name and email stay private.</p>
         <div class="map-update-fields">
-          <div class="map-update-full"><label>Company <span class="map-required">Required</span><input name="company_name" id="map-update-company-name" required maxlength="200" autocomplete="organization"></label><a class="map-update-wrong-company" href="/map/#explore">Already listed? Find your profile to submit an update.</a></div>
+          <div class="map-update-full"><label>Company <span class="map-required">Required</span><input name="company_name" id="map-update-company-name" required maxlength="200" autocomplete="organization"></label><a class="map-update-wrong-company" href="/map/#explore">Already listed? Update your profile.</a></div>
           <input type="hidden" name="company" id="map-update-company" value="">
           <label>Your name <span class="map-required">Required</span><input name="name" autocomplete="name" required maxlength="150"></label>
           <label>Work email <span class="map-required">Required</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label>
-          <label class="map-update-full">Your role <span class="map-required">Required</span><input name="role" autocomplete="organization-title" required maxlength="150" placeholder="Your role or relationship to the company"></label>
+          <label class="map-update-full">Your role <span class="map-required">Required</span><input name="role" autocomplete="organization-title" required maxlength="150" placeholder="Your role"></label>
         </div>
         </div>
       </fieldset>
       <fieldset>
         <legend><span>02</span> Introduce your company</legend>
         <div class="map-submit-section-body">
-        <label>Company overview <span class="map-required">Required</span><textarea name="proposed_updates" rows="4" required maxlength="6000" placeholder="Describe what your company does and how you help the pharmaceutical supply chain."></textarea></label>
+        <label>Company overview <span class="map-required">Required</span><textarea name="proposed_updates" rows="4" required maxlength="6000" placeholder="What does your company do?"></textarea></label>
         <details class="map-update-enrichment" >
-          <summary>Enrich your profile <span>Optional</span></summary>
-          <p class="map-update-hint">Complete whichever sections are relevant to your company.</p>
-          <label>Who you help<textarea name="customers_served" rows="2" maxlength="2500" placeholder="For example: manufacturers, distributors, dispensers, technology partners. Include relevant markets or regions."></textarea></label>
-          <label>Use cases and problems you solve<textarea name="use_cases" rows="3" maxlength="4000" placeholder="Describe practical situations where a customer would work with you, such as connecting a new CMO or managing product master data."></textarea></label>
-          <label>Products and services<textarea name="products_and_services" rows="3" maxlength="4000" placeholder="Name your offerings and briefly explain what each does. Include links where available."></textarea></label>
+          <summary>More about your company <span>Optional</span></summary>
+          
+          <label>Who you help<textarea name="customers_served" rows="2" maxlength="2500" placeholder="Customers and markets you serve"></textarea></label>
+          <label>Use cases and problems you solve<textarea name="use_cases" rows="3" maxlength="4000" placeholder="Problems you help customers solve"></textarea></label>
+          <label>Products and services<textarea name="products_and_services" rows="3" maxlength="4000" placeholder="Offerings and product links"></textarea></label>
         </details>
         </div>
       </fieldset>
       <fieldset>
         <legend><span>03</span> Resources and ways to connect</legend>
         <div class="map-submit-section-body">
-        <p class="map-update-hint">Your website helps us verify your company. Other links and public contact details are optional.</p>
+        
         <div class="map-update-fields">
           <label>Company website <span class="map-required">Required</span><input required type="url" name="company_website" maxlength="2000" placeholder="https://"></label>
           <label>Company LinkedIn page<input type="url" name="company_linkedin" maxlength="2000" placeholder="https://www.linkedin.com/company/…"></label>
-          <label class="map-update-full">Preferred business contact link<input type="url" name="public_contact_url" maxlength="2000" placeholder="https://your-company.com/contact"><small>A public demo, partnership, or inquiry page we can link to.</small></label>
-          <label>Public company email<input type="email" name="public_company_email" maxlength="254" placeholder="hello@your-company.com"><small>A shared business inbox visitors can contact. Optional.</small></label>
-          <label>Public company phone<input type="tel" name="public_company_phone" maxlength="60" placeholder="Include the country code"><small>A business number suitable for publication. Optional.</small></label>
-          <label class="map-update-full">Business location<textarea name="public_company_location" rows="2" maxlength="1000" placeholder="Office address, city, region, postal code, and country. Please identify the office if you have multiple locations."></textarea><small>Public business address or city and country. Optional.</small></label>
+          <label class="map-update-full">Preferred business contact link<input type="url" name="public_contact_url" maxlength="2000" placeholder="https://your-company.com/contact"></label>
+          <label>Public company email<input type="email" name="public_company_email" maxlength="254" placeholder="hello@your-company.com"></label>
+          <label>Public company phone<input type="tel" name="public_company_phone" maxlength="60" placeholder="Include the country code"></label>
+          <label class="map-update-full">Business location<textarea name="public_company_location" rows="2" maxlength="1000" placeholder="City, region, postal code, and country"></textarea></label>
           <label>Supporting resource link<input type="url" name="supporting_resource_url" maxlength="2000" placeholder="https://your-company.com/resource"></label>
-          <label>Resource description<input name="supporting_resource_description" maxlength="1000" placeholder="For example: product overview or approved logo"></label>
+          <label>Resource description<input name="supporting_resource_description" maxlength="1000" placeholder="What is this resource?"></label>
         </div>
         </div>
       </fieldset>
       <label class="map-update-confirm"><input type="checkbox" name="authorized_representative" value="Confirmed" required><span>I represent this company or am authorized to submit these updates on its behalf.</span></label>
-      <div class="map-update-submit"><button class="atlas-button" type="submit">Submit for review</button><p>Sent to the Trust.med team for review.<br>We may contact you to clarify or verify details.</p></div>
-      <p class="map-update-privacy">Please share information suitable for publication. Do not include confidential customer or shipment data. <a href="/privacy-policy/">Privacy policy</a></p>
+      <div class="map-update-submit"><button class="atlas-button" type="submit">Submit for review</button></div>
+      <p class="map-submit-review-note">Reviewed by <img src="/assets/img/trustmed-wordmark.svg" alt="Trust.med" width="86" height="20"> before publication.</p>
+      <p class="map-update-privacy">Public company information only. No confidential customer or shipment data. <a href="/privacy-policy/">Privacy policy</a></p>
     </form>
     </div>
   </div>
@@ -415,8 +410,6 @@
   <script src="/assets/js/shared.js"></script>
 
   <!-- Page JS -->
-  
-  <script src="/assets/js/map-company-preview.js"></script>
   
 
   <script type="text/javascript">

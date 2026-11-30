@@ -194,8 +194,10 @@
     <a class="map-update-back" href="/map/" id="map-update-back">← Back to the Pharmatech Map</a>
     
     <header class="map-update-heading">
+      
       <p class="atlas-eyebrow">YOUR COMPANY ON THE PHARMATECH MAP</p>
       <h1>Help the right partners<br>discover what you do.</h1>
+      
       <p>Update your profile with the capabilities, use cases, and resources you want potential partners to understand.</p>
       <div class="map-update-review"><span aria-hidden="true">✦</span><span>Our team reviews every submission and manually publishes approved information. Nothing is published automatically.</span></div>
     </header>
@@ -209,7 +211,7 @@
       <input type="hidden" name="request_type" value="Company profile update — manual review required">
       <input type="hidden" name="profile_url" id="map-update-profile-url" value="">
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
-      
+
       <fieldset>
         <legend><span>01</span> You and your company</legend>
         
@@ -219,7 +221,7 @@
           <input type="hidden" name="company" id="map-update-company" value="">
           <label>Your name <span class="map-required">Required</span><input name="name" autocomplete="name" required maxlength="150"></label>
           <label>Work email <span class="map-required">Required</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label>
-          <label class="map-update-full">Your role <span class="map-required">Required</span><input name="role" autocomplete="organization-title" required maxlength="150" placeholder="Your role or relationship to the company"></label>
+          <label class="map-update-full">Your role <span class="map-required">Required</span><input name="role" autocomplete="organization-title" required maxlength="150" placeholder="Your role"></label>
         </div>
         
       </fieldset>
@@ -230,9 +232,9 @@
         <details class="map-update-enrichment" open>
           <summary>Enrich your profile <span>Optional</span></summary>
           <p class="map-update-hint">Complete whichever sections are relevant to your company.</p>
-          <label>Who you help<textarea name="customers_served" rows="2" maxlength="2500" placeholder="For example: manufacturers, distributors, dispensers, technology partners. Include relevant markets or regions."></textarea></label>
-          <label>Use cases and problems you solve<textarea name="use_cases" rows="3" maxlength="4000" placeholder="Describe practical situations where a customer would work with you, such as connecting a new CMO or managing product master data."></textarea></label>
-          <label>Products and services<textarea name="products_and_services" rows="3" maxlength="4000" placeholder="Name your offerings and briefly explain what each does. Include links where available."></textarea></label>
+          <label>Who you help<textarea name="customers_served" rows="2" maxlength="2500" placeholder="Customers and markets you serve"></textarea></label>
+          <label>Use cases and problems you solve<textarea name="use_cases" rows="3" maxlength="4000" placeholder="Problems you help customers solve"></textarea></label>
+          <label>Products and services<textarea name="products_and_services" rows="3" maxlength="4000" placeholder="Offerings and product links"></textarea></label>
         </details>
         
       </fieldset>
@@ -246,14 +248,15 @@
           <label class="map-update-full">Preferred business contact link<input type="url" name="public_contact_url" maxlength="2000" placeholder="https://your-company.com/contact"><small>A public demo, partnership, or inquiry page we can link to.</small></label>
           <label>Public company email<input type="email" name="public_company_email" maxlength="254" placeholder="hello@your-company.com"><small>A shared business inbox visitors can contact. Optional.</small></label>
           <label>Public company phone<input type="tel" name="public_company_phone" maxlength="60" placeholder="Include the country code"><small>A business number suitable for publication. Optional.</small></label>
-          <label class="map-update-full">Business location<textarea name="public_company_location" rows="2" maxlength="1000" placeholder="Office address, city, region, postal code, and country. Please identify the office if you have multiple locations."></textarea><small>Public business address or city and country. Optional.</small></label>
+          <label class="map-update-full">Business location<textarea name="public_company_location" rows="2" maxlength="1000" placeholder="City, region, postal code, and country"></textarea><small>Public business address or city and country. Optional.</small></label>
           <label>Supporting resource link<input type="url" name="supporting_resource_url" maxlength="2000" placeholder="https://your-company.com/resource"></label>
-          <label>Resource description<input name="supporting_resource_description" maxlength="1000" placeholder="For example: product overview or approved logo"></label>
+          <label>Resource description<input name="supporting_resource_description" maxlength="1000" placeholder="What is this resource?"></label>
         </div>
         
       </fieldset>
       <label class="map-update-confirm"><input type="checkbox" name="authorized_representative" value="Confirmed" required><span>I represent this company or am authorized to submit these updates on its behalf.</span></label>
       <div class="map-update-submit"><button class="atlas-button" type="submit">Submit for review</button><p>Sent to the Trust.med team for review.<br>We may contact you to clarify or verify details.</p></div>
+      
       <p class="map-update-privacy">Please share information suitable for publication. Do not include confidential customer or shipment data. <a href="/privacy-policy/">Privacy policy</a></p>
     </form>
     

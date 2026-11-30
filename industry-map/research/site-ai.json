@@ -1,11 +1,16 @@
 {
   "altiushub": {
-    "summary": "AltiusHub brings AI support into pharmaceutical traceability and compliance workflows. Its platform connects packaging lines, serialization systems, and ERP software, giving manufacturers a more accessible way to manage daily operations.",
-    "evidence_basis": "Company product information",
-    "reviewed_date": "2026-11-02",
+    "offering": "Helix and altiushub.ai",
+    "capability": "AI-assisted operations and regulatory research",
+    "summary": "Helix answers plain-language or voice questions about live AltiusHub data, including lot status and packaging hierarchies, and returns reports and charts within the platform. It accesses only data the signed-in user is permitted to see. The separate altiushub.ai assistant supports research into serialization and track-and-trace requirements across 9+ regulatory frameworks, using government and GS1 sources. It does not file or submit regulatory data.",
+    "evidence_basis": "Company-provided profile and product documentation",
+    "reviewed_date": "2026-11-30",
     "source_urls": [
-      "https://altiushub.com/events/innopack-pharma-confex-2026-mumbai"
-    ]
+      "https://altiushub.com/blog/helix-intelligent-operational-layer-for-pharma-saas",
+      "https://altiushub.com/blog/altiushub-ai-global-pharma-track-and-trace-assistant"
+    ],
+    "status": "Company-described offerings",
+    "review_notes": "Reviewed against Profile - AltiusHub.pdf and the company’s Helix and altiushub.ai product articles."
   },
   "optel": {
     "summary": "InspectProof uses AI vision to check lot numbers, expiry dates, seals, and labels. OPTEL’s Carton Station extends that inspection capability to real-time label verification, helping packaging teams catch issues as products move down the line.",

@@ -478,5 +478,59 @@
     "primary_category": "Enterprise serialization & reporting",
     "classification_rationale": "Primary placement updated at OPTEL’s request to reflect its enterprise serialization and traceability offering; packaging-line capabilities remain listed.",
     "category_definition": "Manage serial-number lifecycles or enterprise serialization programs with documented reporting capabilities."
+  },
+  {
+    "id": "altiushub",
+    "capabilities": [
+      "Serial number management",
+      "Aggregation & packaging hierarchy",
+      "Track-and-trace (EPCIS)",
+      "Country compliance reporting",
+      "Trading-partner onboarding",
+      "Exceptions, returns & recalls",
+      "Reports & analytics",
+      "Regulatory intelligence"
+    ],
+    "named_products": [
+      "Serialization",
+      "Track-and-Trace",
+      "Country Compliance Reporting",
+      "Reports & Analytics",
+      "Helix",
+      "altiushub.ai"
+    ],
+    "reviewed_date": "2026-11-30",
+    "source_urls": [
+      "https://altiushub.com/serialization",
+      "https://altiushub.com/track-and-trace",
+      "https://altiushub.com/country-compliance-reporting",
+      "https://altiushub.com/reports-and-analytics",
+      "https://altiushub.com/blog/helix-intelligent-operational-layer-for-pharma-saas",
+      "https://altiushub.com/blog/altiushub-ai-global-pharma-track-and-trace-assistant"
+    ],
+    "ai": {
+      "offering": "Helix and altiushub.ai",
+      "capability": "AI-assisted operations and regulatory research",
+      "summary": "Helix answers plain-language or voice questions about live AltiusHub data, including lot status and packaging hierarchies, and returns reports and charts within the platform. It accesses only data the signed-in user is permitted to see. The separate altiushub.ai assistant supports research into serialization and track-and-trace requirements across 9+ regulatory frameworks, using government and GS1 sources. It does not file or submit regulatory data.",
+      "evidence_basis": "Company-provided profile and product documentation",
+      "reviewed_date": "2026-11-30",
+      "source_urls": [
+        "https://altiushub.com/blog/helix-intelligent-operational-layer-for-pharma-saas",
+        "https://altiushub.com/blog/altiushub-ai-global-pharma-track-and-trace-assistant"
+      ],
+      "status": "Company-described offerings",
+      "review_notes": "Reviewed against Profile - AltiusHub.pdf and the company’s Helix and altiushub.ai product articles."
+    },
+    "ai_offering": "Helix and altiushub.ai",
+    "ai_capability": "AI-assisted operations and regulatory research",
+    "ai_summary": "Helix answers plain-language or voice questions about live AltiusHub data, including lot status and packaging hierarchies, and returns reports and charts within the platform. It accesses only data the signed-in user is permitted to see. The separate altiushub.ai assistant supports research into serialization and track-and-trace requirements across 9+ regulatory frameworks, using government and GS1 sources. It does not file or submit regulatory data.",
+    "ai_sources": [
+      "https://altiushub.com/blog/helix-intelligent-operational-layer-for-pharma-saas",
+      "https://altiushub.com/blog/altiushub-ai-global-pharma-track-and-trace-assistant"
+    ],
+    "ai_status": "Company-described offerings",
+    "ai_review_notes": "Reviewed against Profile - AltiusHub.pdf and the company’s Helix and altiushub.ai product articles.",
+    "ai_evidence_basis": "Company-provided profile and product documentation",
+    "ai_reviewed_date": "2026-11-30"
   }
 ]
