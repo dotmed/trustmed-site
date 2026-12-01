@@ -2,10 +2,10 @@
 layout: layouts/base.njk
 ---
 
-<article class="tm-blog-post">
+<article class="tm-blog-post{% if editorialLayout %} tm-blog-post--editorial{% endif %}">
   <section class="tm-blog-hero tm-blog-hero--post">
     <div class="tm-shell tm-blog-hero__inner tm-reveal">
-      <a href="/blog/" class="tm-blog-back">Insights</a>
+      <a href="/blog/" class="tm-blog-back"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10 6-6 6 6 6M4 12h16"/></svg><span>Back to Insights</span></a>
 
       <p class="tm-kicker">{{ category or "Insight" }}</p>
       <h1 class="tm-display">{% if headingLines %}{% for line in headingLines %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}{% else %}{{ title }}{% endif %}</h1>
@@ -15,8 +15,7 @@ layout: layouts/base.njk
       {% endif %}
 
       <div class="tm-blog-meta" aria-label="Article details">
-        <time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time>
-        {% if updated %}<span>Updated <time datetime="{{ updated | htmlDateString }}">{{ updated | readableDate }}</time></span>{% endif %}
+        {% if updated %}<span>Updated on <time datetime="{{ updated | htmlDateString }}">{{ updated | readableDate }}</time></span>{% else %}<time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time>{% endif %}
 
         {% if author %}
           <span>{{ author }}</span>
@@ -39,7 +38,7 @@ layout: layouts/base.njk
       </div>
     </div>
 
-    {% if image %}
+    {% if image and not editorialLayout %}
       <div class="tm-shell tm-blog-cover{% if imageFit == 'contain' %} tm-blog-cover--contain{% endif %} tm-reveal tm-reveal--delay-1">
         {% if imageLink %}<a href="{{ imageLink }}" aria-label="{{ imageLinkLabel or imageAlt or title }}">{% endif %}
         <img src="{{ image }}" alt="{{ imageAlt or title }}">

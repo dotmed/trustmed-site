@@ -1,8 +1,13 @@
 ---
-title: "Mapping the companies behind the pharmaceutical supply chain"
+title: "Inside the Pharmatech Map"
+editorialLayout: true
+headingLines:
+  - "Inside the"
+  - "Pharmatech Map"
 description: "Find your next partner with the Pharmatech Map."
 slug: pharmatech-industry-insights
 date: 2026-11-02T12:00:00Z
+updated: 2026-12-01T12:00:00Z
 category: "Pharmatech Insights"
 author: "Trust.med"
 readTime: "5 min read"
@@ -19,7 +24,12 @@ Across the pharmaceutical supply chain, companies are building tools and offerin
 
 We built the [Pharmatech Map](/map/) to make those connections easier to find. We put Atlas to work researching the ecosystem and brought 167 company, brand, and technology profiles into one place. You can start with the work you need to do, see who can help, and go straight to the companies that interest you.
 
-For technology providers and service firms, it’s also a chance to be discovered. Someone looking through the map may be looking for exactly what your team does.
+For technology providers and service firms, it’s also a chance to be discovered by teams looking for the problems you solve.
+
+<figure class="tm-map-article-preview">
+<a href="/map/" aria-label="Explore the interactive Pharmatech Map"><img src="/assets/map/downloads/Pharmatech_Map_2026.jpg" alt="Pharmatech Map showing companies across five technology areas" loading="lazy" width="6800" height="5454"></a>
+<figcaption><span>THE PHARMATECH MAP</span><strong>A starting point for your next partnership.</strong><p>Explore company profiles by capability and technology area.</p><a href="/map/#explore">Explore the map →</a></figcaption>
+</figure>
 
 ## The problem rarely fits in one category
 
@@ -47,7 +57,7 @@ There are now 71 profiles with a documented AI offering or a capability that con
 
 The individual examples are more helpful than the total.
 
-[AltiusHub](/map/companies/altiushub/) brings AI support into pharmaceutical traceability and compliance workflows, connecting packaging lines, serialization systems, and ERP software. [OPTEL’s InspectProof](/map/companies/optel/) uses AI vision to check details such as lot numbers, expiry dates, seals, and labels. [TrackVision AI](/map/companies/trackvision-ai/) combines models trained on EPCIS supply chain data with language models to help teams explore product activity and spot patterns.
+[AltiusHub’s Helix](/map/companies/altiushub/) lets users ask plain-language or voice questions about their operational data and see reports and charts within the platform. Its separate altiushub.ai assistant helps teams research serialization requirements using government and GS1 sources; it does not submit regulatory data. [OPTEL’s InspectProof](/map/companies/optel/) uses AI vision to check details such as lot numbers, expiry dates, seals, and labels. [TrackVision AI](/map/companies/trackvision-ai/) combines models trained on EPCIS supply chain data with language models to help teams explore product activity and spot patterns.
 
 Different work, different reasons to consider AI. When you see the badge, open the profile and ask: would this help with something our team actually does?
 
@@ -57,26 +67,24 @@ We’ve made the AI sections more useful by naming the offering, explaining its 
 
 The map works in both directions. Trading partners can discover technology and services. Technology companies and service providers can discover potential customers, find complementary services, and identify companies they could bring a solution to market with.
 
-Each profile brings the basics together: what the company does, its capabilities, relevant offerings, and links to its website and, where confirmed, its company LinkedIn page. Sources are there for anyone who wants to look further.
+Each profile brings together the company’s capabilities, named offerings, website, and available business contact details. Company LinkedIn links and locations help you find the right team. Where a company has supplied a resource, you can also read a product overview or case study before reaching out.
 
 We also show documented corporate relationships. Knowing that two brands belong to the same group can help you prepare better questions about their products, support, or how they work together.
 
-If your company is listed, you can suggest corrections and add information through the profile’s **Enhance or update your profile** link. Useful details might include who you serve, the problems you help solve, or a resource that explains your product well. Our team reviews submissions before updating the page.
+If your company is listed, use **Enhance or update your profile** to share corrections, capabilities, or a useful resource. If it’s missing, [submit your company](/map/submit-company/). Our team reviews the information before publishing it.
 
 ## This is one way we put Atlas to work
 
 Building the map meant working through scattered information, understanding how companies relate to one another, and giving people a useful way to act on what we found. As offerings change, that work continues.
 
-It’s also a practical example of what we want [Atlas](/atlas/) to make possible for pharmaceutical supply chain teams: finding opportunities, making data useful, and helping partners resolve the issues that slow their work down.
+We use [Atlas](/atlas/) to turn that research into something people can use: a way to find potential partners, understand their capabilities, and start a relevant conversation. The map demonstrates one part of Atlas’s broader focus on growth, data, and exception resolution.
 
-Your starting point might be a new market, product master data that needs organizing, or an exception that keeps coming back. Those are different conversations, and we’d like to understand yours.
+If your team is entering a market, organizing product master data, or working through recurring supply-chain exceptions, [talk with Trust.med about putting Atlas to work](/contact/).
 
-[Talk with Trust.med about putting Atlas to work](/contact/).
+## Bring it to your next project
 
-## Explore your next connection
-
-Start with a problem you’re working on. Search for a capability, explore a technology area, and open a few profiles. You might find a company to contact, a different way to approach the work, or a question worth asking your current partner.
+Use the map to build a shortlist for a project already on your desk. Compare capabilities, read a company’s supporting material, and take a specific question into the first conversation. You can also share the clickable PDF with colleagues who are helping evaluate the options.
 
 [Explore the Pharmatech Map](/map/#explore) or [download the clickable PDF](/assets/map/downloads/Pharmatech_Map.pdf). Each company in the PDF links directly to its profile.
 
-<p class="tm-pharmatech-method">Updated November 2, 2026. Counts reflect the 167 published profiles, including companies, brands, and selected products. Each profile has one primary placement; 27 specialties currently contain published profiles. AI descriptions draw on company information, with sources and review dates linked in the profiles. The map is a resource for discovery, and its coverage continues to develop.</p>
+<p class="tm-pharmatech-method">Counts reflect the 167 published profiles, including companies, brands, and selected products. Each profile has one primary placement; 27 specialties currently contain published profiles. AI descriptions draw on company information, with sources and review dates linked in the profiles. The map is a resource for discovery, and its coverage continues to develop.</p>

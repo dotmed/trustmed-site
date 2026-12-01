@@ -70,7 +70,7 @@ module.exports = {
         "url": `https://trust.med${canonical}`,
         "mainEntityOfPage": `https://trust.med${canonical}`,
         "datePublished": published,
-        "dateModified": published,
+        "dateModified": toIsoDate(data.updated) || published,
         "image": absoluteUrl(data.image),
         "author": {
           "@type": "Organization",
