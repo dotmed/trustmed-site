@@ -1,14 +1,14 @@
 {
   "updated": "2026-11-02",
   "width": 3400,
-  "height": 2727,
+  "height": 2817,
   "records": 167,
   "ai_count": 71,
   "group_count": 30,
   "categories": [
     {
       "name": "Identify & Capture",
-      "count": 49,
+      "count": 48,
       "specialties": [
         {
           "name": "Packaging equipment",
@@ -25,7 +25,6 @@
         {
           "name": "Line serialization & aggregation",
           "ids": [
-            "optel",
             "covectra",
             "antares-vision-group",
             "catalyx",
@@ -88,7 +87,7 @@
     },
     {
       "name": "Serialize & Trace",
-      "count": 38,
+      "count": 39,
       "specialties": [
         {
           "name": "Site serialization",
@@ -103,6 +102,7 @@
           "name": "Enterprise serialization & reporting",
           "ids": [
             "altiushub",
+            "optel",
             "softgroup",
             "kvinta",
             "tracekey",

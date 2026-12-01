@@ -865,3 +865,11 @@
 
 .map-submit-page .map-submit-status { margin: 20px auto 0; max-width: 560px; padding: 14px 18px; border-radius: 8px; background: #eee7f3; color: #493653; font-size: 14px; line-height: 1.6; text-align: center; }
 .map-submit-page .map-update-submit button:disabled { opacity: .65; cursor: wait; }
+
+/* Article invitation aligned with the text-led Pharmatech Map story. */
+.pharmatech-map .atlas-editorial-banner { grid-template-columns: minmax(0,1fr) 185px auto; gap: 24px; background: radial-gradient(ellipse at 95% 0,#eee3f5,transparent 55%),#fcfbfd; }
+.pharmatech-map .atlas-editorial-banner h2 { max-width: 460px; font-size: clamp(26px,2.5vw,34px); text-wrap: balance; }
+.pharmatech-map .atlas-editorial-banner p { color: #6f6178; margin-bottom: 0; }
+.pharmatech-map .atlas-editorial-copy .atlas-eyebrow > span { background: #db8c64; }
+@media (max-width: 1000px) { .pharmatech-map .atlas-editorial-banner { grid-template-columns: minmax(0,1fr) 160px; } }
+@media (max-width: 550px) { .pharmatech-map .atlas-editorial-banner { grid-template-columns: minmax(0,1fr); } }
