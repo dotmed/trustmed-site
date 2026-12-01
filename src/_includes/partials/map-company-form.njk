@@ -18,6 +18,7 @@
     <form {% if not newCompany %}hidden{% endif %} class="map-update-form" action="https://formsubmit.co/support@trust.med" method="POST">
       <input type="hidden" name="_subject" value="Pharmatech Map — {% if newCompany %}New company submission{% else %}Company profile update{% endif %} for review">
       <input type="hidden" name="_template" value="table">
+      {% if newCompany %}<input type="hidden" name="_captcha" value="false">{% endif %}
       <input type="hidden" name="_next" value="https://trust.med/map/{% if newCompany %}submit-company{% else %}update-profile{% endif %}/thank-you/">
       <input type="hidden" name="request_type" value="{% if newCompany %}New company submission{% else %}Company profile update{% endif %} — manual review required">
       <input type="hidden" name="profile_url" id="map-update-profile-url" value="">
