@@ -205,11 +205,10 @@
       </div>
     
     
-    <form  class="map-update-form" action="https://formsubmit.co/support@trust.med" method="POST">
-      <input type="hidden" name="_subject" value="Pharmatech Map — New company submission for review">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://trust.med/map/submit-company/thank-you/">
+    <form name="company-submission" data-netlify="true" netlify-honeypot="_honey" action="/map/submit-company/thank-you/" class="map-update-form" method="POST">
+      
+      <input type="hidden" name="form-name" value="company-submission">
+      
       <input type="hidden" name="request_type" value="New company submission — manual review required">
       <input type="hidden" name="profile_url" id="map-update-profile-url" value="">
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
@@ -258,6 +257,7 @@
       </fieldset>
       <label class="map-update-confirm"><input type="checkbox" name="authorized_representative" value="Confirmed" required><span>I represent this company or am authorized to submit these updates on its behalf.</span></label>
       <div class="map-update-submit"><button class="atlas-button" type="submit">Submit for review</button></div>
+      <p class="map-submit-status" role="status" aria-live="polite" aria-atomic="true" hidden></p>
       <p class="map-submit-review-note">Reviewed by <img src="/assets/img/trustmed-wordmark.svg" alt="Trust.med" width="86" height="20"> before publication.</p>
       <p class="map-update-privacy">Public company information only. No confidential customer or shipment data. <a href="/privacy-policy/">Privacy policy</a></p>
     </form>
@@ -411,6 +411,8 @@
   <script src="/assets/js/shared.js"></script>
 
   <!-- Page JS -->
+  
+  <script src="/assets/js/map-company-submit.js"></script>
   
 
   <script type="text/javascript">

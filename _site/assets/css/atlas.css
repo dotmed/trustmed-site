@@ -862,3 +862,6 @@
 
 
 .map-submit-illustration { display: block; width: min(300px, 80%); height: auto; margin: 4px auto 22px; }
+
+.map-submit-page .map-submit-status { margin: 20px auto 0; max-width: 560px; padding: 14px 18px; border-radius: 8px; background: #eee7f3; color: #493653; font-size: 14px; line-height: 1.6; text-align: center; }
+.map-submit-page .map-update-submit button:disabled { opacity: .65; cursor: wait; }

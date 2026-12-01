@@ -15,11 +15,14 @@
     {% endif %}
     {% if not newCompany %}<div id="map-update-selection" class="map-update-review"><span>Open your company’s profile on the map to submit an update. <a href="/map/#explore">Find your company →</a></span></div>
     <template id="map-update-companies">{% for provider in atlas.providers %}<span data-company-id="{{ provider.id }}">{{ provider.provider }}</span>{% endfor %}</template>{% endif %}
-    <form {% if not newCompany %}hidden{% endif %} class="map-update-form" action="https://formsubmit.co/support@trust.med" method="POST">
-      <input type="hidden" name="_subject" value="Pharmatech Map — {% if newCompany %}New company submission{% else %}Company profile update{% endif %} for review">
+    <form {% if newCompany %}name="company-submission" data-netlify="true" netlify-honeypot="_honey" action="/map/submit-company/thank-you/"{% else %}hidden action="https://formsubmit.co/support@trust.med"{% endif %} class="map-update-form" method="POST">
+      {% if newCompany %}
+      <input type="hidden" name="form-name" value="company-submission">
+      {% else %}
+      <input type="hidden" name="_subject" value="Pharmatech Map — Company profile update for review">
       <input type="hidden" name="_template" value="table">
-      {% if newCompany %}<input type="hidden" name="_captcha" value="false">{% endif %}
-      <input type="hidden" name="_next" value="https://trust.med/map/{% if newCompany %}submit-company{% else %}update-profile{% endif %}/thank-you/">
+      <input type="hidden" name="_next" value="https://trust.med/map/update-profile/thank-you/">
+      {% endif %}
       <input type="hidden" name="request_type" value="{% if newCompany %}New company submission{% else %}Company profile update{% endif %} — manual review required">
       <input type="hidden" name="profile_url" id="map-update-profile-url" value="">
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
@@ -68,6 +71,7 @@
       </fieldset>
       <label class="map-update-confirm"><input type="checkbox" name="authorized_representative" value="Confirmed" required><span>I represent this company or am authorized to submit these updates on its behalf.</span></label>
       <div class="map-update-submit"><button class="atlas-button" type="submit">Submit for review</button>{% if not newCompany %}<p>Sent to the Trust.med team for review.<br>We may contact you to clarify or verify details.</p>{% endif %}</div>
+      {% if newCompany %}<p class="map-submit-status" role="status" aria-live="polite" aria-atomic="true" hidden></p>{% endif %}
       {% if newCompany %}<p class="map-submit-review-note">Reviewed by <img src="/assets/img/trustmed-wordmark.svg" alt="Trust.med" width="86" height="20"> before publication.</p>{% endif %}
       <p class="map-update-privacy">{% if newCompany %}Public company information only. No confidential customer or shipment data.{% else %}Please share information suitable for publication. Do not include confidential customer or shipment data.{% endif %} <a href="/privacy-policy/">Privacy policy</a></p>
     </form>
