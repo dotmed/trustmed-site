@@ -1265,5 +1265,131 @@
     "width": 1200,
     "height": 630,
     "type": "image/png"
+  },
+  "/knowledge-base/": {
+    "url": "https://trust.med/assets/social/knowledge-9bda92371b05.png",
+    "alt": "Trust.med pharmaceutical supply chain knowledge base",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/dscsa-resources/": {
+    "url": "https://trust.med/assets/social/dscsa-resources-f1f56ca0c2c9.png",
+    "alt": "FDA DSCSA document library",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/resources/fda-dscsa-letters/": {
+    "url": "https://trust.med/assets/social/fda-dscsa-letters-5e88c59304e9.png",
+    "alt": "FDA letters mentioning DSCSA",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/knowledge-base/2d-data-matrix/": {
+    "url": "https://trust.med/assets/social/knowledge-2d-data-matrix-743aaa737faa.png",
+    "alt": "GS1 DataMatrix: read the scan and find the parsing error",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/aggregation-and-exceptions/": {
+    "url": "https://trust.med/assets/social/knowledge-aggregation-and-exceptions-2b70f0e2099a.png",
+    "alt": "Aggregation and exceptions: follow what is inside the container",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/dscsa-dispenser-requirements/": {
+    "url": "https://trust.med/assets/social/knowledge-dscsa-dispenser-requirements-cb9dcd088fc2.png",
+    "alt": "DSCSA requirements for dispensers: a pharmacy receiving guide",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/dscsa-manufacturer-requirements/": {
+    "url": "https://trust.med/assets/social/knowledge-dscsa-manufacturer-requirements-73adb683dead.png",
+    "alt": "DSCSA requirements for manufacturers: connect packaging, tracing, and response",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/dscsa-repackager-requirements/": {
+    "url": "https://trust.med/assets/social/knowledge-dscsa-repackager-requirements-9dee66e26b0f.png",
+    "alt": "DSCSA requirements for repackagers: preserve the product connection",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/dscsa-terms-and-definitions/": {
+    "url": "https://trust.med/assets/social/knowledge-dscsa-terms-and-definitions-f2a653de32e7.png",
+    "alt": "DSCSA terms and definitions: a practical reference",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/dscsa-timeline/": {
+    "url": "https://trust.med/assets/social/knowledge-dscsa-timeline-28301b6734f1.png",
+    "alt": "DSCSA timeline: current dates, exemptions, and historical milestones",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/dscsa-wholesale-distributor-requirements/": {
+    "url": "https://trust.med/assets/social/knowledge-dscsa-wholesale-distributor-requirements-a4202acd424f.png",
+    "alt": "DSCSA requirements for wholesale distributors: an operational reference",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/effective-epcis-testing/": {
+    "url": "https://trust.med/assets/social/knowledge-effective-epcis-testing-45edf775515b.png",
+    "alt": "EPCIS testing: prove the workflow, not just the file",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/epcis-data-exchange/": {
+    "url": "https://trust.med/assets/social/knowledge-epcis-data-exchange-164d933eb586.png",
+    "alt": "EPCIS data exchange: event fields, partner handoffs, and troubleshooting",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/knowledge-base/global-company-prefix-gcp/": {
+    "url": "https://trust.med/assets/social/knowledge-global-company-prefix-gcp-bbc670a2c43b.png",
+    "alt": "GS1 Company Prefix: lookup, verification, and company-name mismatches",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/knowledge-base/global-trade-item-number-gtin/": {
+    "url": "https://trust.med/assets/social/knowledge-global-trade-item-number-gtin-4094b16370ff.png",
+    "alt": "GTIN in pharmaceutical supply chains: match the right packaging level",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/resources/how-to-use-pharmatech-map/": {
+    "url": "https://trust.med/assets/social/knowledge-how-to-use-pharmatech-map-a0046d4825e1.png",
+    "alt": "How to use the Pharmatech Map",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/knowledge-base/national-drug-code-ndc/": {
+    "url": "https://trust.med/assets/social/knowledge-national-drug-code-ndc-bb876bf55919.png",
+    "alt": "National Drug Code: the 12-digit transition and NDC converter",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/resources/pharmaceutical-traceability-software/": {
+    "url": "https://trust.med/assets/social/knowledge-pharmaceutical-traceability-software-ad84aa2da424.png",
+    "alt": "How to evaluate pharmaceutical traceability software",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
   }
 }

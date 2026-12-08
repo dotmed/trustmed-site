@@ -1,0 +1,29 @@
+[
+  {
+    "id": "dates",
+    "title": "Check dates and exemptions",
+    "description": "Start here when you need to understand a date, identify the relevant trading-partner role, or check the scope of relief.",
+    "resources": [
+      {"url": "/dscsa-timeline/", "title": "DSCSA timeline", "description": "Compare dates by role, examine small-dispenser eligibility, and distinguish current exemptions from historical milestones.", "use": "Bring the organization’s role and the requirement you are reviewing."}
+    ]
+  },
+  {
+    "id": "terms",
+    "title": "Understand a term",
+    "description": "Use the glossary when a term in a procedure, partner conversation, or data requirement needs clarification.",
+    "resources": [
+      {"url": "/dscsa-terms-and-definitions/", "title": "DSCSA terms and definitions", "description": "Search plain-language explanations and abbreviations, compare commonly confused concepts, and follow links to legal and FDA sources.", "use": "Start with ATP, TI, TS, verification, or suspect product."}
+    ]
+  },
+  {
+    "id": "data",
+    "title": "Investigate identifiers or scanned data",
+    "description": "Choose the guide that matches the discrepancy. These resources help investigate data issues; they do not establish DSCSA compliance on their own.",
+    "resources": [
+      {"url": "/knowledge-base/national-drug-code-ndc/", "title": "NDC formats and record reconciliation", "description": "Compare code formats and package details before changing an NDC mapping.", "use": "Use when two NDC records disagree or segment boundaries are missing."},
+      {"url": "/knowledge-base/global-company-prefix-gcp/", "title": "GS1 Company Prefix and company lookup", "description": "Interpret an identifier lookup and investigate an unexpected company name.", "use": "Use when the company returned by a lookup differs from your supplier record."},
+      {"url": "/knowledge-base/global-trade-item-number-gtin/", "title": "GTIN and packaging levels", "description": "Follow a pack-versus-case mismatch and see how it changes the received quantity.", "use": "Use when the product looks right but the package or quantity does not."},
+      {"url": "/knowledge-base/2d-data-matrix/", "title": "GS1 DataMatrix scan interpretation", "description": "Trace printed text, scanner output, and parsed fields through a missing-separator example.", "use": "Use when a lot, serial, or other field looks wrong after scanning."}
+    ]
+  }
+]

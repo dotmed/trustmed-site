@@ -1,6 +1,8 @@
 # High-value redirects
 
+/file-validation /effective-epcis-testing/ 301
+/file-validation/ /effective-epcis-testing/ 301
+
 /dispenser-account/ / 301
-/dscsa-terms-and-definitions/ / 301
 /about-us/ /careers 301
 /network/ / 301

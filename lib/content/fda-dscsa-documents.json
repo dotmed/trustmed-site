@@ -1,0 +1,811 @@
+[
+  {
+    "id": "small-dispensers-2026",
+    "title": "Small business dispenser exemptions, 2026",
+    "date": "2026-08-06",
+    "type": "Exemption letter",
+    "status": "Time-limited relief",
+    "topic": "Exemptions",
+    "summary": "Specified relief for qualifying small dispensers and, where stated, their trading partners.",
+    "url": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/drug-supply-chain-security-act-dscsa-waivers-exceptions-and-exemptions",
+    "pdf": "https://www.fda.gov/media/194424/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "Covered period: November 27, 2026 to November 27, 2027. Eligibility uses the owning company and the specified November 27, 2026 employee count. Read the letter for covered provisions. Covers specified section 582(g)(1)(A)-(F) and 582(d)(4)(A)(ii)(II)/(B)(iii) requirements.",
+    "guide": "/dscsa-dispenser-requirements/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "connected-partners-2024",
+    "title": "Exemptions for certain connected trading partners",
+    "date": "2024-10-09",
+    "type": "Exemption letter",
+    "status": "Past relief period",
+    "topic": "Exemptions",
+    "summary": "Conditional exemptions for trading partners that had initiated systems and electronic connections.",
+    "url": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/drug-supply-chain-security-act-dscsa-waivers-exceptions-and-exemptions",
+    "pdf": "https://www.fda.gov/media/182584/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "Role endpoints: manufacturers/repackagers May 27, 2025; wholesalers August 27, 2025; other covered dispensers November 27, 2025. These are past dates.",
+    "guide": "/dscsa-timeline/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "small-dispensers-2024",
+    "title": "Small business dispenser exemptions, clarified 2024 letter",
+    "date": "2024-07-12",
+    "type": "Exemption letter",
+    "status": "Past relief period",
+    "topic": "Exemptions",
+    "summary": "Clarifying revision of the June 12, 2024 letter.",
+    "url": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/drug-supply-chain-security-act-dscsa-waivers-exceptions-and-exemptions",
+    "pdf": "https://www.fda.gov/media/179256/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "Relief ended November 27, 2026. The linked file is the July revision, not an archived copy of the original June letter.",
+    "guide": "/dscsa-timeline/",
+    "replacement": "small-dispensers-2026",
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "covid-products-2023",
+    "title": "Exemptions for covered COVID-19 products",
+    "date": "2023-05-11",
+    "type": "Exemption letter",
+    "status": "Product-specific relief",
+    "topic": "Exemptions",
+    "summary": "Specified exemptions for covered COVID-19 products introduced into interstate commerce before November 27, 2024.",
+    "url": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/drug-supply-chain-security-act-dscsa-waivers-exceptions-and-exemptions",
+    "pdf": "https://www.fda.gov/media/168035/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "Relief runs until expiry of qualifying product. The end of the public health emergency does not by itself describe this letter’s product-specific scope.",
+    "guide": "/dscsa-timeline/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "enhanced-security",
+    "title": "Enhanced drug distribution security at the package level",
+    "date": "2024-01",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "Electronic tracing",
+    "summary": "Systems, package-level tracing, aggregation, and handling discrepancies. January 2024 revision 1 PDF.",
+    "url": "https://www.fda.gov/media/171666/download?attachment=",
+    "pdf": "https://www.fda.gov/media/171666/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "",
+    "guide": "/epcis-data-exchange/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "verification",
+    "title": "Verification systems for certain prescription drugs",
+    "date": "2023-12",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "Verification",
+    "summary": "Suspect-product investigations, verification requests, notifications, and saleable returns.",
+    "url": "https://www.fda.gov/media/117950/download?attachment=",
+    "pdf": "https://www.fda.gov/media/117950/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "",
+    "guide": "/dscsa-wholesale-distributor-requirements/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "exchange-standards",
+    "title": "Standards for interoperable exchange of tracing information",
+    "date": "2023-09",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "Electronic tracing",
+    "summary": "Standards for secure electronic exchange of prescription-drug tracing information.",
+    "url": "https://www.fda.gov/media/171796/download?attachment=",
+    "pdf": "https://www.fda.gov/media/171796/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "",
+    "guide": "/epcis-data-exchange/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "suspect-definitions",
+    "title": "Definitions of suspect product and illegitimate product",
+    "date": "2023-03",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "Investigations",
+    "summary": "Interpretation of the statutory suspect and illegitimate product definitions.",
+    "url": "https://www.fda.gov/media/111468/download?attachment=",
+    "pdf": "https://www.fda.gov/media/111468/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "",
+    "guide": "/dscsa-terms-and-definitions/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "product-identifiers",
+    "title": "Product identifiers under DSCSA: questions and answers",
+    "date": "2021-06",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "Identifiers",
+    "summary": "Product-identifier content, formats, labeling, and related questions.",
+    "url": "https://www.fda.gov/media/116304/download?attachment=",
+    "pdf": "https://www.fda.gov/media/116304/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "",
+    "guide": "/knowledge-base/2d-data-matrix/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "suspect-notification",
+    "title": "Identification of suspect product and notification",
+    "date": "2021-06",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "Investigations",
+    "summary": "Identifying suspect product and notifying FDA, including high-risk scenarios. Revision 1.",
+    "url": "https://www.fda.gov/media/88790/download?attachment=",
+    "pdf": "https://www.fda.gov/media/88790/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "",
+    "guide": "/dscsa-manufacturer-requirements/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "trading-partners-draft",
+    "title": "Identifying trading partners under DSCSA",
+    "date": "2022-07",
+    "type": "Draft guidance",
+    "status": "Draft: not for implementation",
+    "topic": "Trading partners",
+    "summary": "Proposed interpretation of trading-partner categories and distribution scenarios.",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/identifying-trading-partners-under-drug-supply-chain-security-act",
+    "pdf": "https://www.fda.gov/media/159621/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers",
+      "3PLs"
+    ],
+    "notes": "Revised draft. FDA labels this document not for implementation.",
+    "guide": "/dscsa-terms-and-definitions/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "weer-guidance",
+    "title": "Waivers, exceptions, and exemptions: request process",
+    "date": "2023-08",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "Exemptions",
+    "summary": "How stakeholders request relief and the factors FDA considers.",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/waivers-exceptions-and-exemptions-requirements-section-582-federal-food-drug-and-cosmetic-act",
+    "pdf": null,
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "Use the FDA guidance page to access its document. This guide describes a process; it does not grant an exemption.",
+    "guide": "/dscsa-timeline/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "stabilization-2023",
+    "title": "Enhanced-security compliance policies, 2023",
+    "date": "2023-08",
+    "type": "Compliance policy",
+    "status": "Historical policy with product-specific scope",
+    "topic": "Electronic tracing",
+    "summary": "The stabilization policy and separate treatment of certain product introduced before November 27, 2024.",
+    "url": "https://www.fda.gov/media/171592/download?attachment=",
+    "pdf": "https://www.fda.gov/media/171592/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "The stabilization period has ended. Read section III separately for qualifying product through expiry; do not treat the document as a general extension.",
+    "guide": "/dscsa-timeline/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "pure-indulgence",
+    "title": "Pure Indulgence Aesthetics: warning letter",
+    "date": "2026-04-01",
+    "type": "Warning letter",
+    "status": "Dated correspondence",
+    "topic": "DSCSA findings",
+    "summary": "FDA discusses authorized trading partners and product identification in its inspection findings. CMS 723267.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pure-indulgence-aesthetics-723267-04012026",
+    "pdf": null,
+    "roles": [
+      "Dispensers"
+    ],
+    "notes": "This summarizes the dated FDA letter, not the firm’s current compliance status. Closeout status has not been determined. See section 582(d).",
+    "guide": "/dscsa-dispenser-requirements/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "sterling",
+    "title": "Sterling Distributors: warning letter",
+    "date": "2025-06-05",
+    "type": "Warning letter",
+    "status": "Dated correspondence",
+    "topic": "DSCSA findings",
+    "summary": "FDA discusses licensing, tracing requests, and suspect/illegitimate-product handling. CMS 706508.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sterling-distributors-706508-06052025",
+    "pdf": null,
+    "roles": [
+      "Wholesale distributors"
+    ],
+    "notes": "This summarizes the dated FDA letter, not the firm’s current compliance status. Closeout status has not been determined. See sections 503(e) and 582(c).",
+    "guide": "/dscsa-wholesale-distributor-requirements/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "safe-chain",
+    "title": "Safe Chain Solutions, LLC: warning letter",
+    "date": "2023-06-08",
+    "type": "Warning letter",
+    "status": "Dated correspondence",
+    "topic": "DSCSA findings",
+    "summary": "FDA discusses verification systems, investigation records, notifications, and partner authorization. CMS 636044.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/safe-chain-solutions-llc-636044-06082023",
+    "pdf": null,
+    "roles": [
+      "Wholesale distributors"
+    ],
+    "notes": "This summarizes the dated FDA letter, not the firm’s current compliance status. FDA subsequently issued the linked closeout letter. See sections 582(c)(3) and (4).",
+    "guide": "/dscsa-wholesale-distributor-requirements/",
+    "replacement": null,
+    "reviewed": "2026-12-08",
+    "relatedDocuments": [
+      {
+        "id": "safe-chain-closeout",
+        "label": "Later closeout letter"
+      }
+    ]
+  },
+  {
+    "id": "mckesson",
+    "title": "McKesson Corporation Headquarters: warning letter",
+    "date": "2019-02-07",
+    "type": "Warning letter",
+    "status": "Dated correspondence",
+    "topic": "DSCSA findings",
+    "summary": "FDA discusses quarantine, investigations, notification response, and record retention. CMS 565854.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mckesson-corporation-headquarters-2719-565854-02072019",
+    "pdf": null,
+    "roles": [
+      "Wholesale distributors"
+    ],
+    "notes": "This summarizes the dated FDA letter, not the firm’s current compliance status. FDA subsequently issued the linked closeout letter. See section 582(c)(4).",
+    "guide": "/dscsa-wholesale-distributor-requirements/",
+    "replacement": null,
+    "reviewed": "2026-12-08",
+    "relatedDocuments": [
+      {
+        "id": "mckesson-closeout",
+        "label": "Later closeout letter"
+      }
+    ]
+  },
+  {
+    "id": "medisourcerx",
+    "title": "MedisourceRx: warning letter",
+    "date": "2025-12-12",
+    "type": "Warning letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of conditional section 503B exemptions for compounded drugs.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medisourcerx-717970-12122025",
+    "pdf": null,
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention, not classified here as a DSCSA-specific finding. This entry does not determine current compliance or closeout status.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "rc-outsourcing",
+    "title": "RC Outsourcing, LLC: warning letter",
+    "date": "2026-03-20",
+    "type": "Warning letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of conditional section 503B exemptions for compounded drugs.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/rc-outsourcing-llc-722877-03202026",
+    "pdf": null,
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention, not classified here as a DSCSA-specific finding. This entry does not determine current compliance or closeout status.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "apollo",
+    "title": "Apollo Care, LLC: warning letter",
+    "date": "2026-02-02",
+    "type": "Warning letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of conditional section 503B exemptions for compounded drugs.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/apollo-care-llc-715955-02022026",
+    "pdf": null,
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention, not classified here as a DSCSA-specific finding. This entry does not determine current compliance or closeout status.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "exela",
+    "title": "Exela Pharma Sciences, LLC: warning letter",
+    "date": "2025-07-02",
+    "type": "Warning letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of conditional section 503B exemptions for compounded drugs.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/exela-pharma-sciences-llc-709859-07022025",
+    "pdf": null,
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention, not classified here as a DSCSA-specific finding. This entry does not determine current compliance or closeout status.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "leesar-2025",
+    "title": "LeeSar, Inc.: untitled letter",
+    "date": "2025-11-21",
+    "type": "Untitled letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of section 503B exemption conditions.",
+    "url": "https://www.fda.gov/media/191720/download?attachment=",
+    "pdf": "https://www.fda.gov/media/191720/download?attachment=",
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention. An untitled letter is not labeled a warning letter in this library. Current compliance and closeout status have not been determined.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "molecular",
+    "title": "Molecular PharmaGroup LLC: untitled letter",
+    "date": "2026-02-05",
+    "type": "Untitled letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of section 503B exemption conditions.",
+    "url": "https://www.fda.gov/media/193965/download?attachment=",
+    "pdf": "https://www.fda.gov/media/193965/download?attachment=",
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention. An untitled letter is not labeled a warning letter in this library. Current compliance and closeout status have not been determined.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "wedgewood",
+    "title": "Wedgewood Pharmacy: untitled letter",
+    "date": "2024-04-25",
+    "type": "Untitled letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of section 503B exemption conditions.",
+    "url": "https://www.fda.gov/media/178598/download?attachment=",
+    "pdf": "https://www.fda.gov/media/178598/download?attachment=",
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention. An untitled letter is not labeled a warning letter in this library. Current compliance and closeout status have not been determined.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "notification-instructions",
+    "title": "Notify FDA of illegitimate products",
+    "date": null,
+    "type": "FDA web reference",
+    "status": "Web reference",
+    "topic": "Investigations",
+    "summary": "FDA submission instructions and access to the 3911 platform and form.",
+    "url": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/notify-fda-illegitimate-products",
+    "pdf": null,
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "",
+    "guide": "/dscsa-manufacturer-requirements/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "exemption-summary",
+    "title": "Current FDA exemption summary",
+    "date": null,
+    "type": "FDA web reference",
+    "status": "Web reference",
+    "topic": "Exemptions",
+    "summary": "FDA’s current small-dispenser eligibility summary and information about requesting relief.",
+    "url": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/exemptions-under-drug-supply-chain-security-act",
+    "pdf": null,
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "",
+    "guide": "/dscsa-timeline/",
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "grandfathering-2018",
+    "title": "Grandfathering policy for product without a product identifier",
+    "date": "2018-09",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "Identifiers",
+    "summary": "Explains which older packages and homogeneous cases can qualify for the grandfathering exemption.",
+    "url": "https://www.fda.gov/media/109591/download?attachment=",
+    "pdf": "https://www.fda.gov/media/109591/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "Read the packaging date and transaction conditions together. This is not a blanket exemption for any unserialized product.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "first-responders-2017",
+    "title": "Transactions with first responders: compliance policy",
+    "date": "2017-02",
+    "type": "Compliance policy",
+    "status": "Transaction-specific policy",
+    "topic": "Exemptions",
+    "summary": "Addresses certain section 582 requirements for first responders and trading partners conducting transactions with them.",
+    "url": "https://www.fda.gov/media/96584/download?attachment=",
+    "pdf": "https://www.fda.gov/media/96584/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers",
+      "First responders"
+    ],
+    "notes": "February 2017 revision 1. Read the defined first-responder scope and covered transactions before applying this policy.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "section-585",
+    "title": "Product tracing and section 585: questions and answers",
+    "date": "2022-02",
+    "type": "Final guidance",
+    "status": "Final guidance",
+    "topic": "State requirements",
+    "summary": "Explains the effect of the uniform national policy on state and local product-tracing requirements.",
+    "url": "https://www.fda.gov/media/89954/download?attachment=",
+    "pdf": "https://www.fda.gov/media/89954/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "Addresses section 585 preemption; it does not replace the separate federal tracing obligations.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "returns-policy-2023",
+    "title": "Saleable returns and dispenser verification: compliance policies",
+    "date": "2023-08",
+    "type": "Compliance policy",
+    "status": "Historical policy",
+    "topic": "Verification",
+    "summary": "Historical enforcement policies for wholesale saleable-return verification and dispenser investigations.",
+    "url": "https://www.fda.gov/media/171677/download?attachment=",
+    "pdf": "https://www.fda.gov/media/171677/download?attachment=",
+    "roles": [
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "August 2023 revision 1 extended the specified policies to November 27, 2024. That period has ended.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "annual-reporting-qa-draft",
+    "title": "Annual reporting by wholesale distributors and 3PLs: questions and answers",
+    "date": "2017-01",
+    "type": "Draft guidance",
+    "status": "Draft: not for implementation",
+    "topic": "Licensing and reporting",
+    "summary": "Draft answers about annual reporting of licensure and other information to FDA.",
+    "url": "https://www.fda.gov/media/102639/download?attachment=",
+    "pdf": "https://www.fda.gov/media/102639/download?attachment=",
+    "roles": [
+      "Wholesale distributors",
+      "3PLs"
+    ],
+    "notes": "Draft guidance, not for implementation. Consult the FDA annual reporting page for submission instructions.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "annual-reporting-2014-draft",
+    "title": "DSCSA implementation: annual reporting by wholesale distributors and 3PLs",
+    "date": "2014-12",
+    "type": "Draft guidance",
+    "status": "Draft: not for implementation",
+    "topic": "Licensing and reporting",
+    "summary": "Initial draft guidance describing annual reporting to FDA under DSCSA.",
+    "url": "https://www.fda.gov/media/90442/download?attachment=",
+    "pdf": "https://www.fda.gov/media/90442/download?attachment=",
+    "roles": [
+      "Wholesale distributors",
+      "3PLs"
+    ],
+    "notes": "The linked December 2014 document is explicitly labeled draft, not final guidance.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "dispenser-tracing-2015",
+    "title": "Dispenser product tracing: revised compliance policy",
+    "date": "2015-10",
+    "type": "Compliance policy",
+    "status": "Historical policy",
+    "topic": "Product tracing",
+    "summary": "Historical policy on dispensers receiving, capturing, and maintaining tracing information.",
+    "url": "https://www.fda.gov/media/92650/download?attachment=",
+    "pdf": "https://www.fda.gov/media/92650/download?attachment=",
+    "roles": [
+      "Dispensers"
+    ],
+    "notes": "The specified period ended March 1, 2016. This document does not grant current relief.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "product-tracing-2014",
+    "title": "Product tracing requirements: initial compliance policy",
+    "date": "2014-12",
+    "type": "Compliance policy",
+    "status": "Historical policy",
+    "topic": "Product tracing",
+    "summary": "Historical implementation policy for providing and capturing transaction information, history, and statements.",
+    "url": "https://www.fda.gov/media/90397/download?attachment=",
+    "pdf": "https://www.fda.gov/media/90397/download?attachment=",
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors"
+    ],
+    "notes": "The specified period ended May 1, 2015. Other obligations were outside this limited policy.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "naloxone-2022",
+    "title": "FDA-approved naloxone distribution during the opioid public health emergency",
+    "date": "2022-09",
+    "type": "Final guidance",
+    "status": "Product-specific guidance",
+    "topic": "Exemptions",
+    "summary": "Exemption and exclusion from certain DSCSA requirements for specified naloxone distribution.",
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/exemption-and-exclusion-certain-requirements-drug-supply-chain-security-act-distribution-fda",
+    "pdf": null,
+    "roles": [
+      "Manufacturers",
+      "Repackagers",
+      "Wholesale distributors",
+      "Dispensers"
+    ],
+    "notes": "Scope is tied to the opioid public health emergency and the conditions in the guidance. Use the FDA source page to access the document.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "annual-licensure-reporting",
+    "title": "Annual licensure reporting and FDA reporting database",
+    "date": null,
+    "type": "FDA web reference",
+    "status": "Web reference",
+    "topic": "Licensing and reporting",
+    "summary": "FDA instructions for annual reporting, searching reported information, and downloading the database.",
+    "url": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/annual-licensure-reporting-wholesale-drug-distributors-and-third-party-logistics-providers",
+    "pdf": null,
+    "roles": [
+      "Wholesale distributors",
+      "3PLs"
+    ],
+    "notes": "Reporting to FDA is not itself proof of an active state license.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "mckesson-closeout",
+    "title": "McKesson Corporation Headquarters: closeout letter",
+    "date": "2024-05-09",
+    "type": "Closeout letter",
+    "status": "Closeout correspondence",
+    "topic": "Related correspondence",
+    "summary": "FDA reports that its evaluation of corrective actions indicates the violations in the linked warning letter appear addressed.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mckesson-corporation-headquarters-565854-05092024",
+    "pdf": null,
+    "roles": [
+      "Wholesale distributors"
+    ],
+    "notes": "Included as later correspondence associated with a DSCSA warning letter. Future inspections may assess whether corrections remain adequate and sustainable.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08",
+    "relatedDocuments": [
+      {
+        "id": "mckesson",
+        "label": "Original warning letter"
+      }
+    ]
+  },
+  {
+    "id": "safe-chain-closeout",
+    "title": "Safe Chain Solutions, LLC: closeout letter",
+    "date": "2025-03-10",
+    "type": "Closeout letter",
+    "status": "Closeout correspondence",
+    "topic": "Related correspondence",
+    "summary": "FDA reports that its evaluation of corrective actions indicates the violations in the linked warning letter appear addressed.",
+    "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/safe-chain-solutions-llc-636044-03102025",
+    "pdf": null,
+    "roles": [
+      "Wholesale distributors"
+    ],
+    "notes": "Included as later correspondence associated with a DSCSA warning letter. Future inspections may assess whether corrections remain adequate and sustainable.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08",
+    "relatedDocuments": [
+      {
+        "id": "safe-chain",
+        "label": "Original warning letter"
+      }
+    ]
+  },
+  {
+    "id": "staq-ohio",
+    "title": "STAQ Pharma of Ohio, LLC: untitled letter",
+    "date": "2025-12-05",
+    "type": "Untitled letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of conditional section 503B exemptions for compounded drugs.",
+    "url": "https://www.fda.gov/media/191721/download?attachment=",
+    "pdf": "https://www.fda.gov/media/191721/download?attachment=",
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention, not classified here as a DSCSA-specific finding. Current compliance and closeout status have not been determined.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  },
+  {
+    "id": "brookfield",
+    "title": "Brookfield Medical Surgical Supply, Inc.: untitled letter",
+    "date": "2024-09-27",
+    "type": "Untitled letter",
+    "status": "Dated correspondence",
+    "topic": "Compounding context",
+    "summary": "Mentions DSCSA in the discussion of conditional section 503B exemptions for compounded drugs.",
+    "url": "https://www.fda.gov/media/183392/download?attachment=",
+    "pdf": "https://www.fda.gov/media/183392/download?attachment=",
+    "roles": [
+      "Outsourcing facilities"
+    ],
+    "notes": "Contextual mention, not classified here as a DSCSA-specific finding. Current compliance and closeout status have not been determined.",
+    "guide": null,
+    "replacement": null,
+    "reviewed": "2026-12-08"
+  }
+]

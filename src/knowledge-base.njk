@@ -1,0 +1,62 @@
+---
+layout: layouts/base.njk
+title: Pharmaceutical Supply Chain Knowledge Base | Trust.med
+permalink: /knowledge-base/
+tags: [resourceHub]
+updated: 2026-12-08T12:00:00Z
+pageCss: /assets/css/knowledge.css
+pageJs: /assets/js/knowledge-search.js
+seo:
+  robots: max-image-preview:large
+  title: Pharmaceutical Supply Chain Knowledge Base | Trust.med
+  description: Explore practical guides to pharmaceutical identifiers, DSCSA requirements, EPCIS data exchange, and technology selection, with technical guidance for practical decisions.
+  canonical: /knowledge-base/
+---
+<section class="kb kb-directory tm-shell">
+  <header class="kb-directory-hero tm-resource-grid">
+    <nav class="kb-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Knowledge base</span></nav>
+    <div class="kb-hero-copy"><p class="tm-kicker">Knowledge base</p>
+    <h1>Pharmaceutical supply chain knowledge base</h1>
+    <p class="kb-deck">Clear explanations of pharmaceutical identifiers, DSCSA requirements, and the systems connecting the supply chain. Technical guidance and practical resources for the task in front of you.</p>
+    <p class="kb-library-summary">{{ collections.knowledge.length }} references</p></div>
+    <div class="kb-search" hidden>
+      <label for="kb-query">Search the knowledge base</label>
+      <div class="kb-search-field">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input type="search" id="kb-query" placeholder="Search NDC, EPCIS, DSCSA…" autocomplete="off">
+        <button type="button" id="kb-clear" hidden>Clear</button>
+      </div>
+      <p class="kb-search-hint">Search references by topic, term, or question.</p>
+      <div class="kb-search-suggestions" aria-label="Example searches"><span>Try a topic</span><button type="button" data-kb-query="NDC">NDC</button><button type="button" data-kb-query="EPCIS">EPCIS</button><button type="button" data-kb-query="DSCSA">DSCSA</button></div>
+    </div>
+  </header>
+  <nav class="kb-library-nav" aria-label="Library sections"><a href="#references">References</a><a href="/dscsa-resources/">FDA document library</a></nav>
+
+  <div class="kb-directory-layout" id="references">
+    <aside class="kb-topics">
+      <nav aria-label="Browse topics" id="kb-topic-nav" hidden><h2>Browse topics</h2><div id="kb-topic-buttons"></div></nav>
+      <div class="kb-map-note"><p>Looking for a technology provider?</p><a href="/map/">Explore the Pharmatech Map</a></div>
+    </aside>
+    <div class="kb-directory-results">
+      <div class="kb-results-heading"><h2>References</h2><div class="kb-results-controls"><p id="kb-result-count" role="status" aria-live="polite">{{ collections.knowledge.length }} {% if collections.knowledge.length == 1 %}reference{% else %}references{% endif %}</p><button type="button" id="kb-clear-filters" hidden>Clear filters</button></div></div>
+      {% for topic in knowledgeTopics %}
+      {% set category = topic.title %}
+      {% set articles = topic.articles %}
+      <section class="kb-topic-group" data-topic="{{ category | escape }}" aria-label="{{ category | escape }}">
+        <header class="kb-topic-heading"><div><h3 class="kb-topic-title">{{ category }}</h3><p>{{ topic.description }}</p></div><span class="kb-topic-count">{{ articles.length }} {% if articles.length == 1 %}reference{% else %}references{% endif %}</span></header>
+        <div class="kb-directory-cards">
+          {% for article in articles %}
+          <article class="kb-directory-card" data-search="{{ article.data.title | escape }} {{ article.data.description | escape }} {{ article.templateContent | striptags | escape }}">
+            <h4><a href="{{ article.url }}">{{ article.data.title }}</a></h4>
+            <p>{{ article.data.description }}</p>
+            <div class="kb-directory-card-footer"><span class="kb-meta">Updated <time datetime="{{ article.data.updated | htmlDateString }}">{{ article.data.updated | readableDate }}</time></span><a href="{{ article.url }}" aria-label="Read {{ article.data.title }}">Read reference</a></div>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endfor %}
+      <div class="kb-empty" hidden><h3>No matching references</h3><p>Try a broader term or choose another topic.</p><button type="button" id="kb-reset">Show all references</button></div>
+    </div>
+  </div>
+  <aside class="kb-hub-invitation" aria-label="DSCSA resources"><div><h2>Looking for an FDA document?</h2><p>Search DSCSA guidance, exemption letters, and other FDA sources.</p></div><a href="/dscsa-resources/">Browse the FDA document library</a></aside>
+</section>

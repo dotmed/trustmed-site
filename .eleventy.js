@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 module.exports = function(eleventyConfig) {
+  eleventyConfig.setServerOptions({middleware:[require('./lib/fda-pdf-headers')]});
   const socialCards = require('./lib/social-cards');
   eleventyConfig.addFilter('socialPreview', socialCards.preview);
   eleventyConfig.addWatchTarget('lib/social-cards.js');
@@ -13,8 +14,19 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addWatchTarget('industry-map/research/site-specialties.json');
   // Remove retired public exports even when building into an existing output directory.
   // Source research and internal deliverables remain in industry-map.
-  eleventyConfig.on('eleventy.before', ({dir}) => {
+  eleventyConfig.on('eleventy.before', ({directories}) => {
+    const dir = directories;
     socialCards.generate(dir.output);
+    // Remove the superseded, unpublished map-guide route from incremental builds.
+    fs.rmSync(path.join(dir.output, 'resources/pharmatech-map-shortlist'), {recursive:true,force:true});
+    // Remove retired editorial downloads from incremental builds; keep FDA originals.
+    for (const stem of ['gs1-identifier-evidence-request', 'epcis-test-matrix', 'traceability-software-evaluation']) {
+      for (const ext of ['docx', 'pdf']) fs.rmSync(path.join(dir.output, `assets/downloads/${stem}.${ext}`), {force:true});
+    }
+    // EPCIS fixtures are internal editorial tests, not public downloads.
+    fs.rmSync(path.join(dir.output, 'assets/downloads/epcis-test-fixtures.zip'), {force:true});
+    fs.rmSync(path.join(dir.output, 'assets/downloads/epcis-test-fixtures'), {recursive:true,force:true});
+
     fs.rmSync(path.join(dir.output, 'network/index.html'), {force:true});
     for (const name of ['PharmaTech_Landscape.pdf', 'PharmaTech_Directory.pdf', 'providers.csv', 'landscape.json', 'review-queue.csv']) {
       fs.rmSync(path.join(dir.output, 'assets/map/downloads', name), {force:true});
@@ -63,6 +75,10 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addCollection("blogPosts", function(collectionApi) {
     return collectionApi.getFilteredByTag("blog").sort((a, b) => b.date - a.date);
   });
+
+  eleventyConfig.addCollection('knowledge', collectionApi =>
+    collectionApi.getFilteredByTag('knowledge').filter(item => !item.data.noindex && !item.data.draft)
+  );
 
   return {
     dir: {

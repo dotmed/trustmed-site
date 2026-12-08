@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NGTP6TW');</script>
+    <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+
+  <title>GS1 DataMatrix: GTIN, Lot, Serial &amp; Scan Parsing | Trust.med</title>
+  <meta
+    name="description"
+    content="Read GS1 DataMatrix fields, understand FNC1 and ASCII 29 separators, validate expiration dates, and troubleshoot scanner-to-application parsing errors."
+  />
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="canonical" href="https://trust.med/knowledge-base/2d-data-matrix/">
+
+  <meta property="og:title" content="GS1 DataMatrix: read the scan and find the parsing error">
+  <meta
+    property="og:description"
+    content="Read GS1 DataMatrix fields, understand FNC1 and ASCII 29 separators, validate expiration dates, and troubleshoot scanner-to-application parsing errors."
+  >
+  <meta property="og:type" content="article">
+  
+  
+  <meta property="article:modified_time" content="2026-12-08T12:00:00.000Z">
+  <meta property="article:author" content="https://trust.med/">
+  <meta property="article:section" content="Pharmaceutical identifiers">
+  
+  <meta property="og:url" content="https://trust.med/knowledge-base/2d-data-matrix/">
+  
+  <meta property="og:image" content="https://trust.med/assets/social/knowledge-2d-data-matrix-743aaa737faa.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="GS1 DataMatrix: read the scan and find the parsing error">
+  <meta property="og:site_name" content="Trust.med">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GS1 DataMatrix: read the scan and find the parsing error">
+  <meta
+    name="twitter:description"
+    content="Read GS1 DataMatrix fields, understand FNC1 and ASCII 29 separators, validate expiration dates, and troubleshoot scanner-to-application parsing errors."
+  >
+  <meta name="twitter:image" content="https://trust.med/assets/social/knowledge-2d-data-matrix-743aaa737faa.png">
+  <meta name="twitter:image:alt" content="GS1 DataMatrix: read the scan and find the parsing error">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://trust.med/#organization",
+    "name": "Trust.med",
+    "url": "https://trust.med",
+    "logo": "https://trust.med/assets/img/logo.svg",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "support@trust.med",
+      "contactType": "customer support"
+    }
+  }
+  </script>
+
+  
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://trust.med/#website","url":"https://trust.med/","name":"Trust.med","publisher":{"@id":"https://trust.med/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://trust.med/knowledge-base/2d-data-matrix/#webpage","url":"https://trust.med/knowledge-base/2d-data-matrix/","name":"GS1 DataMatrix: read the scan and find the parsing error","description":"Read GS1 DataMatrix fields, understand FNC1 and ASCII 29 separators, validate expiration dates, and troubleshoot scanner-to-application parsing errors.","inLanguage":"en","isPartOf":{"@id":"https://trust.med/#website"},"breadcrumb":{"@id":"https://trust.med/knowledge-base/2d-data-matrix/#breadcrumb"},"mainEntity":{"@id":"https://trust.med/knowledge-base/2d-data-matrix/#article"}},{"@type":"Article","@id":"https://trust.med/knowledge-base/2d-data-matrix/#article","url":"https://trust.med/knowledge-base/2d-data-matrix/","headline":"GS1 DataMatrix: read the scan and find the parsing error","description":"Read GS1 DataMatrix fields, understand FNC1 and ASCII 29 separators, validate expiration dates, and troubleshoot scanner-to-application parsing errors.","mainEntityOfPage":{"@id":"https://trust.med/knowledge-base/2d-data-matrix/#webpage"},"isPartOf":{"@id":"https://trust.med/knowledge-base/#webpage"},"inLanguage":"en","articleSection":"Pharmaceutical identifiers","author":{"@type":"Organization","@id":"https://trust.med/#organization","name":"Trust.med","url":"https://trust.med/"},"publisher":{"@id":"https://trust.med/#organization"},"dateModified":"2026-12-08T12:00:00.000Z","citation":[{"@type":"CreativeWork","name":"GS1 Sweden: Date-format change for regulated healthcare products, effective January 1, 2025","url":"https://gs1.se/en/news/change-of-date-format-for-regulated-healthcare-products/"},{"@type":"CreativeWork","name":"GS1 Sweden: Use GS1 DataMatrix","url":"https://gs1.se/en/standards-and-services/use-gs1-datamatrix/"},{"@type":"CreativeWork","name":"GS1 DataMatrix Guideline, release 2.5.1 (encoding and scanner transmission)","url":"https://ref.gs1.org/guidelines/datamatrix/"},{"@type":"CreativeWork","name":"GS1 Application Identifier 01: GTIN","url":"https://ref.gs1.org/ai/01"},{"@type":"CreativeWork","name":"GS1 Application Identifier reference (including AI 17: expiration date)","url":"https://ref.gs1.org/ai/"},{"@type":"CreativeWork","name":"GS1 Application Identifier 10: batch or lot number","url":"https://ref.gs1.org/ai/10"},{"@type":"CreativeWork","name":"GS1 Application Identifier 21: serial number","url":"https://ref.gs1.org/ai/21"}],"image":"https://trust.med/assets/img/knowledge/gs1-datamatrix-anatomy.svg"},{"@type":"BreadcrumbList","@id":"https://trust.med/knowledge-base/2d-data-matrix/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://trust.med/"},{"@type":"ListItem","position":2,"name":"Knowledge base","item":"https://trust.med/knowledge-base/"}]}]}</script>
+  
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="/assets/css/shared.css">
+
+  <!-- Page CSS -->
+  
+  <link rel="stylesheet" href="/assets/css/knowledge.css">
+  
+
+  <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
+
+</head>
+
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NGTP6TW"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <aside class="tm-map-banner" aria-label="Discover the Pharmatech Map">
+  <div class="tm-shell tm-map-banner__link">
+    <span class="tm-map-banner__badge" aria-hidden="true">
+    <svg class="tm-map-banner__icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="m3 7 8-3 10 4 8-3v21l-8 3-10-4-8 3V7Z"/>
+      <path d="M11 4v21M21 8v21" opacity=".45"/>
+      <path d="m7 19 8-7 10 5"/>
+      <circle cx="7" cy="19" r="2" fill="#29231f"/>
+      <circle cx="15" cy="12" r="2.5" fill="#29231f"/>
+      <circle cx="25" cy="17" r="2" fill="#29231f"/>
+    </svg>
+    </span>
+    <span class="tm-map-banner__copy">
+      <strong>Pharmatech Map</strong>
+      <span>Find the companies and tools to power your supply chain.</span>
+    </span>
+    <div class="tm-map-banner__actions"><a href="/map/" class="tm-map-banner__cta">Explore the map <span aria-hidden="true">→</span></a><a href="/map/submit-company/" class="tm-map-banner__submit">Submit your company</a></div>
+  </div>
+</aside>
+
+
+  <header class="tm-topbar" id="tmTopbar">
+  <div class="tm-shell tm-topbar__inner">
+    <a href="/" class="tm-brand" aria-label="Trust.med home">
+      <svg
+        class="tm-logo-mark"
+        viewBox="0 0 220 40"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-label="Trust.med"
+      >
+        <text
+          x="0"
+          y="28"
+          font-family="Inter, Arial, Helvetica, sans-serif"
+          font-size="26"
+          font-weight="800"
+          letter-spacing="-0.04em"
+          fill="#111111"
+        >
+          Trust<tspan fill="#E4572E">.</tspan>med
+        </text>
+      </svg>
+    </a>
+
+    <button
+      class="tm-menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="tmMobileNav"
+      aria-label="Open menu"
+    >
+      <span class="tm-menu-toggle__line"></span>
+      <span class="tm-menu-toggle__line"></span>
+      <span class="tm-menu-toggle__line"></span>
+    </button>
+
+    <nav class="tm-nav" id="tmMobileNav" aria-label="Primary">
+      <a href="/" class="tm-nav__link tm-nav__link--section">Network</a>
+      <a href="/atlas/" class="tm-nav__link tm-nav__link--section">Atlas</a>
+      <a href="/pricing/" class="tm-nav__link tm-nav__link--section">Pricing</a>
+      <a href="/blog/" class="tm-nav__link tm-nav__link--section">Insights</a>
+      <a href="/map/" class="tm-nav__link tm-nav__link--map">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2Z M9 3v16 M15 5v16"/><path d="m6 10 3 2 6-3 3 2" stroke-dasharray="1 3"/></svg>
+        <span>Pharmatech Map</span>
+      </a>
+
+      <a
+        href="https://dashboard.trust.med"
+        class="tm-nav__link tm-nav__link--signin-mobile"
+        aria-label="Sign in to dashboard"
+        title="Sign in to Trust.med dashboard"
+      >
+        <svg class="tm-signin__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M10 17l5-5-5-5"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 12H3"/>
+        </svg>
+        <span>Sign In</span>
+      </a>
+    </nav>
+
+    <div class="tm-topbar__actions">
+      <a
+        href="https://dashboard.trust.med"
+        class="tm-signin"
+        aria-label="Sign in to dashboard"
+        title="Sign in to Trust.med dashboard"
+      >
+        <svg class="tm-signin__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M10 17l5-5-5-5"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 12H3"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+  <main>
+    <article class="kb">
+  <header class="kb-hero tm-shell tm-resource-grid">
+    <nav class="kb-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/knowledge-base/">Knowledge base</a></nav>
+    <p class="tm-kicker">Pharmaceutical identifiers</p>
+    <h1>GS1 DataMatrix: read the scan and find the parsing error</h1>
+    <p class="kb-deck">Read GS1 DataMatrix fields, understand FNC1 and ASCII 29 separators, validate expiration dates, and troubleshoot scanner-to-application parsing errors.</p>
+    <p class="kb-meta">By Trust.med <span aria-hidden="true">·</span> Updated <time datetime="2026-12-08">December 8, 2026</time></p>
+    
+  </header>
+  <div class="tm-shell kb-grid">
+    <aside class="kb-sidebar">
+      <nav aria-label="On this page">
+        <h2>On this page</h2>
+        <ol><li><a href="#what-is-gs1-datamatrix">Data Matrix or GS1 DataMatrix?</a></li><li><a href="#scan-example">Inspect the scan interfaces</a></li><li><a href="#decoded-fields">Read the four fields</a></li><li><a href="#expiration-date">Validate the expiration date</a></li><li><a href="#missing-separator">Find the missing separator</a></li><li><a href="#investigation">Locate the point of failure</a></li><li><a href="#acceptance-checks">Test the complete scan route</a></li><li><a href="#interpretation">What the scan establishes</a></li><li><a href="#sources">Sources &amp; review</a></li></ol>
+      </nav>
+      <a class="kb-sidebar-link" href="/map/">Explore the Pharmatech Map</a>
+    </aside>
+    <div class="kb-prose">
+      
+      <h2 id="what-is-gs1-datamatrix">Data Matrix is the symbol. GS1 supplies the data rules.</h2>
+<p><strong>GS1 DataMatrix</strong> uses the Data Matrix ECC 200 barcode symbology with GS1 data conventions. Application Identifiers (AIs) identify the fields, and an initial FNC1 symbol character signals the GS1 format. A generic Data Matrix can carry other content, so its appearance alone does not establish that it contains a GS1 element string. <a href="https://gs1.se/en/standards-and-services/use-gs1-datamatrix/">GS1 Sweden’s introduction</a> explains the distinction.</p>
+<p>For receiving and integration teams, the important question is what reaches the application after scanning. A successful read of the symbol is only the beginning. Field boundaries must survive the scanner configuration, interface, and parser.</p>
+<figure class="kb-datamatrix-anatomy">
+  <div class="kb-datamatrix-layout">
+    <img src="/assets/img/knowledge/gs1-datamatrix-anatomy.svg" width="480" height="440" loading="lazy" decoding="async" alt="GS1 DataMatrix schematic showing the L-shaped finder pattern, alternating timing edges, data region, and quiet zone; no encoded product data.">
+    <dl>
+      <div><dt>1. Finder pattern</dt><dd>The solid L-shaped edges help locate and orient the symbol.</dd></div>
+      <div><dt>2. Timing pattern</dt><dd>Alternating light and dark modules on the opposite edges establish the grid.</dd></div>
+      <div><dt>3. Data region</dt><dd>A real symbol contains encoded data and error-correction information here. The visible pattern is illustrative and does not encode product data.</dd></div>
+      <div><dt>4. Quiet zone</dt><dd>Clear space surrounds the symbol, at least one module wide. A module is one small square in the grid.</dd></div>
+    </dl>
+  </div>
+  <figcaption>Single-region schematic, not a scannable barcode. Translucent colors distinguish structural features; they are not printing guidance. GS1 formatting is signaled by the initial FNC1 within the encoded data, not by a different outer shape. Larger symbols can contain multiple data regions. See the <a href="https://ref.gs1.org/guidelines/datamatrix/">GS1 DataMatrix guideline, sections 1.1 and 2.2.1</a>.</figcaption>
+</figure>
+<h2 id="scan-example">Inspect the label, scanner output, and application input</h2>
+<p>The printed label, scanner transmission, and parsed application fields are different representations. Compare them using the actual captured record.</p>
+<dl class="kb-event-reading">
+<div><dt>Human-readable text</dt><dd>Parentheses identify the AIs on the label. Those parentheses are not encoded as parentheses in the GS1 element string.</dd></div>
+<div><dt>Symbology identification</dt><dd>When transmitted by the configured scanner, <code>]d2</code> reports GS1 DataMatrix. It is not part of the GTIN. The initial FNC1 is a symbol-level feature, not the literal word “FNC1” in application text.</dd></div>
+<div><dt>Separators</dt><dd>Inspect ASCII 29, hexadecimal <code>1D</code>, in scanner output where a separator is required. A logging display may hide control characters, so preserve raw bytes or an escaped representation.</dd></div>
+</dl>
+<p><a href="https://ref.gs1.org/guidelines/datamatrix/">GS1’s DataMatrix guideline, sections 2.2 and 3.1</a> describes encoding and scanner transmission. Confirm the device's interface and configuration before interpreting its output.</p>
+<h3>What should an integration preserve?</h3>
+<p>Keep the original capture and the decoded fields separately. Record the scanner model, interface, configuration revision, capture time, and parser version when investigating a discrepancy. These are suggested diagnostic records, not additional GS1 label requirements.</p>
+<p>Agree whether the interface returns a raw element string, escaped text, or already separated fields. A keyboard-style interface and a device SDK may expose control characters differently. A readable screen value alone is insufficient to establish which bytes reached the application.</p>
+<p>If a log renders a separator as <code>\u001d</code> or <code>&lt;GS&gt;</code>, establish whether that is display notation or literal text in the payload. Do not insert the visible notation into production data as a substitute for the control character.</p>
+<h2 id="decoded-fields">At the application: four fields, four meanings</h2>
+<div class="kb-decoded-fields">
+  <section><h3><span>AI 01</span> GTIN</h3><p>Fourteen numeric digits after the AI. Preserve leading zeros. This identifies the trade item, including its packaging context.</p><a href="https://ref.gs1.org/ai/01">GS1 field definition</a></section>
+  <section><h3><span>AI 17</span> Expiration date</h3><p>Six digits in YYMMDD format. This is the expiration field, not the manufacturing date.</p><a href="https://ref.gs1.org/ai/">GS1 AI reference</a></section>
+  <section><h3><span>AI 10</span> Batch or lot</h3><p>A variable-length value, up to 20 characters. A separator delimits it when followed by another element string.</p><a href="https://ref.gs1.org/ai/10">GS1 field definition</a></section>
+  <section><h3><span>AI 21</span> Serial number</h3><p>A variable-length value, up to 20 characters. When it is the final field, the end of the data terminates it.</p><a href="https://ref.gs1.org/ai/21">GS1 field definition</a></section>
+</div>
+<p>These four AI definitions do not establish a universal field requirement or order for every product or market. Use the GS1 AI definitions and the requirements for the actual application.</p>
+<h2 id="expiration-date">Validate the expiration date as a date, not just six digits</h2>
+<p>AI (17) uses <code>YYMMDD</code>. Preserve the original six characters and validate the interpreted calendar date, including month length and leap-year handling. Do not pass the value to a locale-dependent date parser or assume that any six digits form a valid date. Use the applicable GS1 year-interpretation rules rather than a hard-coded century.</p>
+<p>For regulated healthcare products, GS1 requires a specific day in encoded production and expiration dates from <strong>January 1, 2025</strong>. The day placeholder <code>00</code> is no longer permitted for that use. <a href="https://gs1.se/en/news/change-of-date-format-for-regulated-healthcare-products/">GS1 Sweden’s date-format notice</a> explains the change and distinguishes encoded data from other human-readable dates on the package.</p>
+<p>When an older capture or conflicting label is encountered, retain the source and route the discrepancy through the applicable review process. Do not silently replace a missing day with the first or last day of the month. Parsing the barcode does not authorize changing the manufacturer's expiry information or releasing product.</p>
+<h2 id="missing-separator">Investigate a missing field boundary</h2>
+<p>When a variable-length lot is followed by another element string, losing the separator can cause the parser to consume subsequent characters as part of the lot. A length check alone may not detect the error if the combined value remains within the field limit.</p>
+<p><strong>Do not repair the message by splitting on every “21.”</strong> Those digits can occur inside a lot value. Recover the boundary from the original capture and supporting label evidence; an isolated damaged string cannot reliably reconstruct it.</p>
+<h3>Which fields need a separator?</h3>
+<p>AI (01) and AI (17) have predefined lengths, allowing the parser to locate the next element from their lengths. AI (10) and AI (21) need a separator when another element follows; the end of the data terminates a final variable-length field.</p>
+<p>For a general parser, <strong>fixed length and predefined length are not interchangeable</strong>. Use GS1's predefined-length table and AI definitions rather than deciding solely from a field's maximum length. <a href="https://ref.gs1.org/guidelines/datamatrix/">The DataMatrix guideline, section 2.2.3</a>, explains this distinction. Do not hard-code the four fields in this article as the only permitted AIs or assume they always arrive in the same order.</p>
+<h2 id="investigation">Locate the point of failure</h2>
+<p>Compare the same capture at the scanner output, integration input, and parser input. Inspect escaped characters or hexadecimal bytes. Check whether ASCII 29 survives each boundary, including text-cleaning and serialization steps.</p>
+<p>If the separator is absent at the scanner interface, investigate the symbol and scanner configuration. If it is present there but absent downstream, inspect the intervening transformations. If it reaches the parser, review the parser's field handling. Do not assume a cause from the final merged value alone.</p>
+<dl class="kb-event-reading">
+<div><dt>No decode or intermittent reads</dt><dd>Inspect the physical symbol, print condition, scanner capability, and configuration. Capture the label and device details. A read failure occurs before an application can parse the fields.</dd></div>
+<div><dt>Lot and serial appear merged</dt><dd>Compare the same capture before and after each interface. Identify the first point where the required separator is missing, then inspect that component's transformation rules.</dd></div>
+<div><dt>Field boundaries survive, but values change</dt><dd>Compare parsed fields with stored fields. Inspect numeric coercion, trimming, truncation, date conversion, and case handling. Preserve lot and serial as text.</dd></div>
+<div><dt>The fields match the capture, but receiving rejects them</dt><dd>Inspect product assignment, packaging-level mapping, expected shipment context, and business rules. A correct decode can still describe an unexpected product or instance.</dd></div>
+</dl>
+<p>After an approved correction, replay the retained capture in the test environment and compare each field with its source. Preserve leading zeros and retain the original bytes, processing evidence, correction, and observed result.</p>
+<p>Include approved test data whose lot contains the digits <code>21</code>. Those digits must remain within the lot until its actual boundary. Exercise the complete scanner-to-application route, including logging and middleware, rather than testing only pasted text.</p>
+<h2 id="acceptance-checks">Test the route that staff actually use</h2>
+<p>Choose approved test labels and record expected field values before execution. Use the real device, interface, middleware, parser, and receiving screen. These are suggested acceptance checks, not completed test results:</p>
+<ul>
+<li>Confirm that separators survive when lot or serial is followed by another field, and that a final variable-length field ends correctly.</li>
+<li>Check supported field orders and permitted lengths, including lot values containing digits that resemble an AI.</li>
+<li>Verify leading zeros, case, and permitted characters through storage and export, not only in the scanner's preview.</li>
+<li>Exercise valid and invalid calendar dates, leap-day handling, and the regulated-healthcare day requirement.</li>
+<li>Confirm that malformed or unsupported input reaches a visible exception rather than producing a partial record that appears successful.</li>
+</ul>
+<p>Retain the expected values, original capture, parsed fields, processing response, and review outcome. A passing test should show that the intended values reached the intended fields. A scanner beep alone does not establish that result.</p>
+<h2 id="interpretation">A decoded field is not yet a verified product record</h2>
+<p>A parser can separate the fields correctly while the receiving system still maps the GTIN to the wrong packaging level. Continue with the <a href="/knowledge-base/global-trade-item-number-gtin/">GTIN packaging guide</a> when deciding what one scanned item represents. Preserve the GTIN and serial together when working with an individual serialized instance.</p>
+<p>If a lookup returns an unexpected company, use the <a href="/knowledge-base/global-company-prefix-gcp/#verification">Company Prefix verification guide</a> to investigate the assignment and business relationship. A successful decode alone does not establish product authenticity or authorize a shipment decision.</p>
+<p>For an implementation review, ask an <a href="/map/?area=capture#explore">identification and capture provider</a> to show the raw output and the resulting application fields for this kind of boundary case. The useful evidence is that the values survive the complete handoff, not merely that the device makes a successful scan sound.</p>
+
+      
+      <section class="kb-sources" id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources &amp; review</h2>
+        <p>Sources checked on December 8, 2026. Dates and formats are stated as of that review.</p>
+        <ul><li><a href="https://gs1.se/en/news/change-of-date-format-for-regulated-healthcare-products/">GS1 Sweden: Date-format change for regulated healthcare products, effective January 1, 2025</a></li><li><a href="https://gs1.se/en/standards-and-services/use-gs1-datamatrix/">GS1 Sweden: Use GS1 DataMatrix</a></li><li><a href="https://ref.gs1.org/guidelines/datamatrix/">GS1 DataMatrix Guideline, release 2.5.1 (encoding and scanner transmission)</a></li><li><a href="https://ref.gs1.org/ai/01">GS1 Application Identifier 01: GTIN</a></li><li><a href="https://ref.gs1.org/ai/">GS1 Application Identifier reference (including AI 17: expiration date)</a></li><li><a href="https://ref.gs1.org/ai/10">GS1 Application Identifier 10: batch or lot number</a></li><li><a href="https://ref.gs1.org/ai/21">GS1 Application Identifier 21: serial number</a></li></ul>
+        <p>Found something that needs updating? <a href="/contact/">Contact Trust.med</a>.</p>
+      </section>
+      
+    </div>
+  </div>
+</article>
+
+  </main>
+
+    <footer class="tm-footer">
+  <div class="tm-shell tm-footer__inner">
+
+    <div class="tm-footer__grid">
+
+      <div class="tm-footer__brand">
+        <div class="tm-footer__logo">
+          <a href="/" aria-label="Trust.med home">
+            <svg
+              class="tm-logo-mark tm-logo-mark--footer"
+              viewBox="0 0 220 40"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Trust.med"
+            >
+              <text
+                x="0"
+                y="29"
+                dominant-baseline="middle"
+                alignment-baseline="middle"
+                font-family="Inter, Arial, Helvetica, sans-serif"
+                font-size="24"
+                font-weight="800"
+                letter-spacing="-0.04em"
+                fill="#111111"
+              >
+                Trust<tspan fill="#E4572E">.</tspan>med
+              </text>
+            </svg>
+          </a>
+        </div>
+
+        <p class="tm-footer__tagline">
+          Smart Supply Chain Infrastructure
+        </p>
+
+        <div class="tm-footer__social">
+  <a 
+    href="https://www.linkedin.com/company/trust-dot-med/" 
+    target="_blank" 
+    rel="noopener"
+    aria-label="Trust.med on LinkedIn"
+    class="tm-footer__social-link"
+  >
+    <img src="/assets/img/linkedin-in.png" width="26" height="22" alt="" aria-hidden="true">
+  </a>
+</div>
+
+        <div class="tm-footer__newsletter">
+          <p class="tm-footer__heading">The Connection</p>
+          <p class="tm-footer__newsletter-text">
+            A monthly briefing on pharma data, compliance, and the systems behind the supply chain.
+          </p>
+          <a class="tm-footer__subscribe" href="https://subscribe-forms.beehiiv.com/c71e074a-8a4a-48a4-8304-ddb800177d60" data-open-newsletter>Subscribe to the briefing</a>
+        </div>
+
+      </div>
+
+      <div class="tm-footer__nav">
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Platform</div>
+
+          <a href="/">Network</a>
+          <a href="/atlas/">Atlas</a>
+          <a href="/pricing">Pricing</a>
+          <a
+            href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"
+            class="tm-footer__link"
+            data-cal-link="dan-kraciun-mh1m2u/partner-introduction-meeting"
+            data-cal-namespace="partner-introduction-meeting"
+            data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+          >
+            Become a Partner
+          </a>
+
+        </div>
+
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Ecosystem</div>
+
+          <a href="/map/" class="tm-footer__partner">Pharmatech Map</a>
+          <a href="/map/submit-company/">Submit your company</a>
+          <a href="https://dashboard.trust.med">Sign In</a>
+
+          <div class="tm-footer__resource-group">
+            <div class="tm-footer__heading">Resources</div>
+            <a href="/blog">Insights</a>
+            <a href="/knowledge-base/">Knowledge base</a>
+            <a href="/dscsa-resources/">FDA DSCSA Document Library</a>
+          </div>
+
+        </div>
+
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Company</div>
+
+          <!--<a href="/customer-stories">Customer Stories</a>-->
+          <a href="/contact">Contact</a>
+          <a href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"
+             data-cal-link="dan-kraciun-mh1m2u/partner-introduction-meeting"
+             data-cal-namespace="partner-introduction-meeting"
+             data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a meeting</a>
+          <a href="/careers">Careers</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+    <div class="tm-footer__bottom">
+
+    <div class="tm-footer__copyright">
+      © 2026 Trust.med
+    </div>
+
+    <div class="tm-footer__legal">
+      (855)-630-0633
+    </div>
+
+    <div class="tm-footer__credit">
+      <a href="https://www.secondgen.com/" target="_blank" rel="noopener">
+        A Second Generation Company
+      </a>
+    </div>
+
+  </div>
+
+  </div>
+  </footer>
+
+
+  <!-- Shared JS -->
+  <script src="/assets/js/shared.js"></script>
+
+  <!-- Page JS -->
+  
+
+  <script type="text/javascript">
+  (function (C, A, L) {
+    let p = function (a, ar) { a.q.push(ar); };
+    let d = C.document;
+    C.Cal = C.Cal || function () {
+      let cal = C.Cal;
+      let ar = arguments;
+      if (!cal.loaded) {
+        cal.ns = {};
+        cal.q = cal.q || [];
+        d.head.appendChild(d.createElement("script")).src = A;
+        cal.loaded = true;
+      }
+      if (ar[0] === L) {
+        const api = function () { p(api, arguments); };
+        const namespace = ar[1];
+        api.q = api.q || [];
+        if (typeof namespace === "string") {
+          cal.ns[namespace] = cal.ns[namespace] || api;
+          p(cal.ns[namespace], ar);
+          p(cal, ["initNamespace", namespace]);
+        } else p(cal, ar);
+        return;
+      }
+      p(cal, ar);
+    };
+  })(window, "https://app.cal.com/embed/embed.js", "init");
+
+  // Keep booking anchors on the page while Cal opens its modal.
+  document.addEventListener("click", event => {
+    if (event.target.closest("a[data-cal-link]")) event.preventDefault();
+  });
+
+  Cal("init", "partner-introduction-meeting", {origin:"https://app.cal.com"});
+
+  Cal.ns["partner-introduction-meeting"]("ui", {"layout":"month_view"});
+</script>
+
+
+<div class="tm-modal" id="newsletter-modal" aria-hidden="true">
+  <div class="tm-modal__overlay" data-close-newsletter></div>
+
+  <div
+    class="tm-modal__content"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Subscribe to The Connection"
+  >
+    <button
+      class="tm-modal__close"
+      type="button"
+      aria-label="Close subscribe modal"
+      data-close-newsletter
+    >
+      &times;
+    </button>
+
+    <div class="tm-modal__mount" id="newsletter-modal-mount"></div>
+  </div>
+</div>
+
+</body>
+</html>

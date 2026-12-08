@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NGTP6TW');</script>
+    <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+
+  <title>EPCIS Data Exchange for Pharmaceutical Teams | Trust.med</title>
+  <meta
+    name="description"
+    content="Understand EPCIS event fields, capture and query interfaces, validation, and partner acceptance. Trace failed handoffs through the evidence at each stage."
+  />
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="canonical" href="https://trust.med/epcis-data-exchange/">
+
+  <meta property="og:title" content="EPCIS data exchange: event fields, partner handoffs, and troubleshooting">
+  <meta
+    property="og:description"
+    content="Understand EPCIS event fields, capture and query interfaces, validation, and partner acceptance. Trace failed handoffs through the evidence at each stage."
+  >
+  <meta property="og:type" content="article">
+  
+  
+  <meta property="article:modified_time" content="2026-12-08T12:00:00.000Z">
+  <meta property="article:author" content="https://trust.med/">
+  <meta property="article:section" content="Data exchange &amp; interoperability">
+  
+  <meta property="og:url" content="https://trust.med/epcis-data-exchange/">
+  
+  <meta property="og:image" content="https://trust.med/assets/social/knowledge-epcis-data-exchange-164d933eb586.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="EPCIS data exchange: event fields, partner handoffs, and troubleshooting">
+  <meta property="og:site_name" content="Trust.med">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EPCIS data exchange: event fields, partner handoffs, and troubleshooting">
+  <meta
+    name="twitter:description"
+    content="Understand EPCIS event fields, capture and query interfaces, validation, and partner acceptance. Trace failed handoffs through the evidence at each stage."
+  >
+  <meta name="twitter:image" content="https://trust.med/assets/social/knowledge-epcis-data-exchange-164d933eb586.png">
+  <meta name="twitter:image:alt" content="EPCIS data exchange: event fields, partner handoffs, and troubleshooting">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://trust.med/#organization",
+    "name": "Trust.med",
+    "url": "https://trust.med",
+    "logo": "https://trust.med/assets/img/logo.svg",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "support@trust.med",
+      "contactType": "customer support"
+    }
+  }
+  </script>
+
+  
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://trust.med/#website","url":"https://trust.med/","name":"Trust.med","publisher":{"@id":"https://trust.med/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://trust.med/epcis-data-exchange/#webpage","url":"https://trust.med/epcis-data-exchange/","name":"EPCIS data exchange: event fields, partner handoffs, and troubleshooting","description":"Understand EPCIS event fields, capture and query interfaces, validation, and partner acceptance. Trace failed handoffs through the evidence at each stage.","inLanguage":"en","isPartOf":{"@id":"https://trust.med/#website"},"breadcrumb":{"@id":"https://trust.med/epcis-data-exchange/#breadcrumb"},"mainEntity":{"@id":"https://trust.med/epcis-data-exchange/#article"}},{"@type":"Article","@id":"https://trust.med/epcis-data-exchange/#article","url":"https://trust.med/epcis-data-exchange/","headline":"EPCIS data exchange: event fields, partner handoffs, and troubleshooting","description":"Understand EPCIS event fields, capture and query interfaces, validation, and partner acceptance. Trace failed handoffs through the evidence at each stage.","mainEntityOfPage":{"@id":"https://trust.med/epcis-data-exchange/#webpage"},"isPartOf":{"@id":"https://trust.med/knowledge-base/#webpage"},"inLanguage":"en","articleSection":"Data exchange & interoperability","author":{"@type":"Organization","@id":"https://trust.med/#organization","name":"Trust.med","url":"https://trust.med/"},"publisher":{"@id":"https://trust.med/#organization"},"dateModified":"2026-12-08T12:00:00.000Z","citation":[{"@type":"CreativeWork","name":"GS1: EPCIS standard archive and current version","url":"https://ref.gs1.org/standards/epcis/archive"},{"@type":"CreativeWork","name":"GS1: EPCIS 2.0.1 and CBV 2.0.0 specifications and artefacts","url":"https://ref.gs1.org/standards/epcis/artefacts"},{"@type":"CreativeWork","name":"GS1: EPCIS standard, capture and query interfaces","url":"https://ref.gs1.org/standards/epcis/2.0.1/"},{"@type":"CreativeWork","name":"GS1: Core Business Vocabulary 2.0","url":"https://ref.gs1.org/standards/cbv/2.0.0/"},{"@type":"CreativeWork","name":"GS1: EPCIS and CBV Implementation Guideline, March 2023","url":"https://ref.gs1.org/guidelines/epcis-cbv/"},{"@type":"CreativeWork","name":"GS1: ObjectEvent linked data model","url":"https://ref.gs1.org/epcis/ObjectEvent"}],"image":"https://trust.med/assets/img/knowledge/epcis-exchange-evidence.svg"},{"@type":"BreadcrumbList","@id":"https://trust.med/epcis-data-exchange/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://trust.med/"},{"@type":"ListItem","position":2,"name":"Knowledge base","item":"https://trust.med/knowledge-base/"}]}]}</script>
+  
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="/assets/css/shared.css">
+
+  <!-- Page CSS -->
+  
+  <link rel="stylesheet" href="/assets/css/knowledge.css">
+  
+
+  <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
+
+</head>
+
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NGTP6TW"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <aside class="tm-map-banner" aria-label="Discover the Pharmatech Map">
+  <div class="tm-shell tm-map-banner__link">
+    <span class="tm-map-banner__badge" aria-hidden="true">
+    <svg class="tm-map-banner__icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="m3 7 8-3 10 4 8-3v21l-8 3-10-4-8 3V7Z"/>
+      <path d="M11 4v21M21 8v21" opacity=".45"/>
+      <path d="m7 19 8-7 10 5"/>
+      <circle cx="7" cy="19" r="2" fill="#29231f"/>
+      <circle cx="15" cy="12" r="2.5" fill="#29231f"/>
+      <circle cx="25" cy="17" r="2" fill="#29231f"/>
+    </svg>
+    </span>
+    <span class="tm-map-banner__copy">
+      <strong>Pharmatech Map</strong>
+      <span>Find the companies and tools to power your supply chain.</span>
+    </span>
+    <div class="tm-map-banner__actions"><a href="/map/" class="tm-map-banner__cta">Explore the map <span aria-hidden="true">→</span></a><a href="/map/submit-company/" class="tm-map-banner__submit">Submit your company</a></div>
+  </div>
+</aside>
+
+
+  <header class="tm-topbar" id="tmTopbar">
+  <div class="tm-shell tm-topbar__inner">
+    <a href="/" class="tm-brand" aria-label="Trust.med home">
+      <svg
+        class="tm-logo-mark"
+        viewBox="0 0 220 40"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-label="Trust.med"
+      >
+        <text
+          x="0"
+          y="28"
+          font-family="Inter, Arial, Helvetica, sans-serif"
+          font-size="26"
+          font-weight="800"
+          letter-spacing="-0.04em"
+          fill="#111111"
+        >
+          Trust<tspan fill="#E4572E">.</tspan>med
+        </text>
+      </svg>
+    </a>
+
+    <button
+      class="tm-menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="tmMobileNav"
+      aria-label="Open menu"
+    >
+      <span class="tm-menu-toggle__line"></span>
+      <span class="tm-menu-toggle__line"></span>
+      <span class="tm-menu-toggle__line"></span>
+    </button>
+
+    <nav class="tm-nav" id="tmMobileNav" aria-label="Primary">
+      <a href="/" class="tm-nav__link tm-nav__link--section">Network</a>
+      <a href="/atlas/" class="tm-nav__link tm-nav__link--section">Atlas</a>
+      <a href="/pricing/" class="tm-nav__link tm-nav__link--section">Pricing</a>
+      <a href="/blog/" class="tm-nav__link tm-nav__link--section">Insights</a>
+      <a href="/map/" class="tm-nav__link tm-nav__link--map">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2Z M9 3v16 M15 5v16"/><path d="m6 10 3 2 6-3 3 2" stroke-dasharray="1 3"/></svg>
+        <span>Pharmatech Map</span>
+      </a>
+
+      <a
+        href="https://dashboard.trust.med"
+        class="tm-nav__link tm-nav__link--signin-mobile"
+        aria-label="Sign in to dashboard"
+        title="Sign in to Trust.med dashboard"
+      >
+        <svg class="tm-signin__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M10 17l5-5-5-5"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 12H3"/>
+        </svg>
+        <span>Sign In</span>
+      </a>
+    </nav>
+
+    <div class="tm-topbar__actions">
+      <a
+        href="https://dashboard.trust.med"
+        class="tm-signin"
+        aria-label="Sign in to dashboard"
+        title="Sign in to Trust.med dashboard"
+      >
+        <svg class="tm-signin__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M10 17l5-5-5-5"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 12H3"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+  <main>
+    <article class="kb">
+  <header class="kb-hero tm-shell tm-resource-grid">
+    <nav class="kb-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/knowledge-base/">Knowledge base</a></nav>
+    <p class="tm-kicker">Data exchange &amp; interoperability</p>
+    <h1>EPCIS data exchange: event fields, partner handoffs, and troubleshooting</h1>
+    <p class="kb-deck">Understand EPCIS event fields, capture and query interfaces, validation, and partner acceptance. Trace failed handoffs through the evidence at each stage.</p>
+    <p class="kb-meta">By Trust.med <span aria-hidden="true">·</span> Updated <time datetime="2026-12-08">December 8, 2026</time></p>
+    
+  </header>
+  <div class="tm-shell kb-grid">
+    <aside class="kb-sidebar">
+      <nav aria-label="On this page">
+        <h2>On this page</h2>
+        <ol><li><a href="#what-is-epcis">What EPCIS communicates</a></li><li><a href="#shipment">Follow the handoff</a></li><li><a href="#event">Read the shipping event</a></li><li><a href="#interface-contract">Define the interface contract</a></li><li><a href="#investigation">Find the missing handoff</a></li><li><a href="#partner-agreement">Agree before connecting</a></li><li><a href="#related-resources">EPCIS guides &amp; related resources</a></li><li><a href="#sources">Sources &amp; review</a></li></ol>
+      </nav>
+      <a class="kb-sidebar-link" href="/map/">Explore the Pharmatech Map</a>
+    </aside>
+    <div class="kb-prose">
+      
+      <h2 id="what-is-epcis">What is EPCIS data exchange?</h2>
+<p><strong>EPCIS (Electronic Product Code Information Services)</strong> is a GS1 standard for sharing visibility events across applications and organizations. An event connects identified objects with a time, a place, and business context. In a pharmaceutical supply chain, that can help another system understand which serialized packs were shipped and what happened to them next.</p>
+<p>A barcode scan supplies identifiers and other encoded fields. Creating an event adds context about the operation. For the underlying data, start with the <a href="/knowledge-base/global-trade-item-number-gtin/">GTIN packaging guide</a> and <a href="/knowledge-base/2d-data-matrix/">GS1 DataMatrix walkthrough</a>.</p>
+<p>The <a href="https://ref.gs1.org/standards/epcis/archive">GS1 archive</a> lists <strong>EPCIS 2.0.1</strong>, published July 1, 2025, as the current version at this review. The accompanying <a href="https://ref.gs1.org/standards/epcis/artefacts">artefacts page</a> lists CBV 2.0.0. This guide uses the EPCIS 2.0 family of concepts. A partner's supported version, format, and implementation profile must still be confirmed. A current standard does not establish what a particular endpoint accepts.</p>
+<h2 id="shipment">Trace the handoffs separately</h2>
+<figure class="kb-technical-figure">
+<div class="kb-diagram-scroll" tabindex="0" role="region" aria-label="Technical diagram, scroll horizontally on narrow screens">
+<img src="/assets/img/knowledge/epcis-exchange-evidence.svg" alt="Four connected EPCIS handoffs: capture, exchange, downstream processing, and physical reconciliation, each with evidence to retain." width="640" height="330" loading="lazy" decoding="async">
+</div>
+<figcaption>Trace each handoff using its own evidence. One service may cover several stages; delivery alone does not establish downstream acceptance.</figcaption>
+</figure>
+<ol class="kb-checklist" role="list">
+<li><div><strong>Capture the operation</strong><p>Retain the event created from the physical operation and the capture result. Confirm which application created it and which repository retained it.</p></div></li>
+<li><div><strong>Exchange the data</strong><p>Retain the intended recipient, exchanged payload, correlation reference, and transport response. Establish what the response actually acknowledges.</p></div></li>
+<li><div><strong>Check downstream processing</strong><p>Locate the receiving application's processing result. Storage of an incoming message does not establish successful mapping or business acceptance.</p></div></li>
+<li><div><strong>Reconcile with receiving</strong><p>Compare the relevant full identifiers and transaction references with physical receiving observations. Assign unresolved discrepancies to an owner.</p></div></li>
+</ol>
+<p><a href="/#network-diagram">Trust.med’s network</a> handles EPCIS data movement between pharmaceutical trading partners. The handoff distinctions below help define what needs to happen on either side of that exchange.</p>
+<p>Capture, storage, and exchange are separate responsibilities. A capture application creates events from operations. A repository retains events and supports query access. An exchange connection makes selected data available to another party. The <a href="https://ref.gs1.org/standards/epcis/2.0.1/">EPCIS standard</a> defines capture and query interfaces; confirm which responsibilities each service covers.</p>
+<h2 id="event">Read event fields in their business context</h2>
+<p>Use the <a href="https://ref.gs1.org/epcis/ObjectEvent">GS1 ObjectEvent model</a> for formal field definitions. The following explains selected fields; it is not a complete implementation profile.</p>
+<dl class="kb-event-reading">
+<div><dt><code>type</code> and <code>action</code></dt><dd>Identify the event model and its action. An ObjectEvent with OBSERVE records an observation; the action alone does not establish whether ownership changed.</dd></div>
+<div><dt><code>epcList</code></dt><dd>Contains instance identifiers. A bare serial number or product GTIN alone does not identify the same serialized instance.</dd></div>
+<div><dt><code>eventTime</code></dt><dd>Describes when the operation occurred. Preserve the applicable time-zone information. A repository's <code>recordTime</code> describes recording time, which is a different fact.</dd></div>
+<div><dt><code>readPoint</code></dt><dd>Identifies the observation location. Do not substitute a destination address merely because that is where the shipment is going.</dd></div>
+<div><dt><code>bizStep</code> and <code>disposition</code></dt><dd>Describe the business operation and resulting condition. Check their meanings and representations against the agreed vocabulary and binding.</dd></div>
+<div><dt><code>destinationList</code></dt><dd>Describes transfer destinations with their types. Location, owning party, and possessing party are distinct concepts; validate the type as well as the identifier.</dd></div>
+</dl>
+<p>The <a href="https://ref.gs1.org/standards/cbv/2.0.0/">Core Business Vocabulary</a> supplies shared meanings. Receiving a data message is not the CBV business step <code>receiving</code>, which concerns objects received at a location and added to inventory. Review the <a href="https://ref.gs1.org/guidelines/epcis-cbv/">implementation guideline</a> with the partner's profile.</p>
+<h2 id="interface-contract">Define the interface contract before exchanging events</h2>
+<p>“Supports EPCIS” is not a complete integration specification. Record the supported version, document representation, interface, validation artefacts, business profile, and operational acceptance criteria separately.</p>
+<h3>Match the validation artefact to the document</h3>
+<p>GS1 publishes JSON Schema, XML XSDs, a JSON-LD context, SHACL resources, and interface definitions in its <a href="https://ref.gs1.org/standards/epcis/artefacts">EPCIS artefacts directory</a>. These serve different purposes. A JSON Schema check does not demonstrate JSON-LD processing, and an XML document needs the applicable XML schema. Record the precise revisions and validator settings used.</p>
+<p>Separate the standard's structural checks from additional partner requirements. A destination can be structurally acceptable while missing from the receiver's site master. An object identifier can fit the expected syntax while referring to an object outside the intended shipment. The <a href="/effective-epcis-testing/">EPCIS testing guide</a> explains how to test those layers independently.</p>
+<h3>Specify what each acknowledgement establishes</h3>
+<p>Use the following as an acceptance discussion, not a set of universal response labels. Each interface must define its own response semantics.</p>
+<div class="kb-table" tabindex="0" role="region" aria-label="EPCIS handoff acceptance evidence">
+<table>
+<caption>Evidence to request at each stage</caption>
+<thead><tr><th scope="col">Stage</th><th scope="col">Evidence</th><th scope="col">Open question</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="kb-table-short-label">Transport</th><td>Request reference, recipient, response, and time.</td><td>Was the content accepted for processing, or merely delivered?</td></tr>
+<tr><th scope="row" class="kb-table-short-label">Validation and capture</th><td>Validation details and capture outcome, including later results if processing is asynchronous.</td><td>Can the downstream business application use the event?</td></tr>
+<tr><th scope="row" class="kb-table-short-label">Processing</th><td>Mapping results, exception details, and the resulting business record.</td><td>Does that record reconcile with the intended shipment and physical observations?</td></tr>
+<tr><th scope="row" class="kb-table-short-label">Reconciliation</th><td>Identifier comparison, discrepancy disposition, and responsible reviewer.</td><td>Are any unresolved issues still preventing the intended operation?</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Read an asynchronous capture result</h3>
+<p>For the EPCIS 2.0 REST capture interface, <code>202 Accepted</code> starts a job; it does not prove storage. Follow <code>/capture/{captureID}</code> to completion. Check <code>running</code>, <code>success</code>, and error details. With <code>rollback</code>, a failed job rejects all events; with <code>proceed</code>, some may have been captured. These are interface-specific semantics from <a href="https://ref.gs1.org/standards/epcis/2.0.1/">GS1 section 12.6</a>.</p>
+<p>For operations, the practical question is whether the expected objects are available to the receiving workflow. For engineering, retain the submitted event set, capture ID, final job result, and per-event errors. Reconcile accepted and rejected events before replaying. If the connection uses a different interface, document its equivalent evidence instead of assuming these endpoints exist.</p>
+<h3>Make retrieval reproducible</h3>
+<p>When a partner retrieves events, record the query, authorization scope, time filters, pagination state, and retrieval time. Agree how to detect an interrupted retrieval and resume it without duplicating downstream work. A successful first page is not evidence that the complete requested history was retrieved.</p>
+<p>Use separate tests for late-arriving events and corrections. A recurring query based only on recent operation times may overlook an older operation recorded later. Select the supported retrieval strategy with the repository owner and prove its behavior with the <a href="/effective-epcis-testing/#T11">test matrix</a>.</p>
+<h3>Keep event identity separate from delivery attempts</h3>
+<p>An event, a message carrying events, and a retry attempt are different things to track. Preserve event identifiers where supplied, message or request correlation references, and attempt outcomes. A new filename is not sufficient evidence of a new business operation.</p>
+<p>Before enabling retries, agree how duplicates are recognized and how an uncertain result is investigated. Replaying a message must not silently repeat a downstream receiving or inventory operation. Test that behavior under the actual partner contract rather than assuming the repository or transport will handle every duplicate.</p>
+<h3>Keep three clocks visible</h3>
+<p>Operational investigations need the time of the event, the repository recording time, and the integration's receipt or processing time. Store each with its meaning. A slow handoff and a late source record can produce the same apparent delay but have different owners. Preserve original offsets and document any normalization used for comparison. When timestamps cannot establish sequence, request additional source evidence rather than ordering by filenames.</p>
+<h3>Preserve meaning through transformations</h3>
+<p>If middleware changes the representation, retain the original payload, transformed payload, mapping version, and processing result. Compare full identifiers, vocabulary meanings, locations, and event times. A syntactically valid output can still contain an incorrect destination or business step.</p>
+<p>Do not use message arrival order as a substitute for operation time. For containment, retrieve the relevant relationship history rather than treating an outer-container shipping event as a complete list of children. The <a href="/aggregation-and-exceptions/">aggregation guide</a> addresses that history and its exceptions.</p>
+<h2 id="investigation">Find the handoff that failed</h2>
+<p>Treat a “delivered” status according to the evidence behind it. It may acknowledge transport without establishing downstream acceptance. These are suggested troubleshooting steps, not GS1-mandated status labels.</p>
+<h3>Preserve the original reference</h3>
+<p>Keep the sender's payload, correlation reference, intended recipient, and response together. Compare full object identifiers with the receiver's records and scans. A matching filename alone does not establish a matching shipment.</p>
+<h3>Locate the processing result</h3>
+<p>Trace the correlation reference through intake and the receiving integration. Identify the last successful stage and first supported error. Distinguish a rejected message from a stored message that has not completed downstream processing. Do not infer a site-mapping failure without the processing evidence.</p>
+<h3>Investigate the reported discrepancy</h3>
+<p>For a location discrepancy, compare identifier type, assignment, and intended facility with confirmed partner master data. For an object discrepancy, compare the complete identifier sets and shipment context. Keep unfamiliar values unresolved rather than assigning the nearest matching name.</p>
+<h3>Recover and reconcile</h3>
+<p>Have the authorized owner approve any correction and use the supported replay or recovery procedure. Retain the original evidence, change, and subsequent processing result. Confirm the receiving workflow can use the corrected data and that recovery has not duplicated business work. Product disposition remains subject to the organization's procedures.</p>
+<h2 id="partner-agreement">What should teams agree before connecting?</h2>
+<p>Use these questions in an onboarding conversation. Ask for an example and an accountable owner for each answer.</p>
+<ul>
+<li><strong>What will you accept?</strong> Confirm the EPCIS version, XML or JSON representation, vocabulary rules, partner profile, extensions, and required master data. Record the exact specification revisions.</li>
+<li><strong>How will data move?</strong> Confirm endpoint or retrieval method, authentication, authorized recipients, file or event limits, and expected delivery timing.</li>
+<li><strong>What does each response mean?</strong> Identify the evidence for transport delivery, event capture, and downstream business processing. Agree how the sender learns of a later rejection.</li>
+<li><strong>How do we recover?</strong> Agree retry handling, duplicate detection, corrections, replay permissions, and an escalation contact. Demonstrate a failed handoff as well as a successful one.</li>
+<li><strong>How will we reconcile?</strong> Select shipment and event references that both teams can trace. Decide how unresolved identifiers, missing events, and physical/data discrepancies reach an owner.</li>
+</ul>
+<p>For a provider discussion, use the <a href="/map/?area=exchange#explore">Integrate &amp; Exchange area of the Pharmatech Map</a>. Bring the handoff questions above and ask the provider to show exactly where each status and exception would be visible.</p>
+<p>This guide explains event exchange. It does not establish DSCSA compliance from a successful transfer or a valid document. For the regulatory context, use the <a href="/dscsa-terms-and-definitions/">DSCSA terminology reference</a> and <a href="/dscsa-timeline/">maintained timeline</a>.</p>
+<h2 id="related-resources">Continue through the EPCIS knowledgebase resources</h2>
+<ul>
+<li><strong><a href="/effective-epcis-testing/">EPCIS testing and test matrix</a>:</strong> define expected results, record observed outcomes, and exercise rejection and recovery.</li>
+<li><strong><a href="/aggregation-and-exceptions/">Aggregation and exceptions</a>:</strong> reconstruct container relationships and investigate missing or incorrect changes.</li>
+<li><strong><a href="/knowledge-base/global-trade-item-number-gtin/">GTIN and serialized identifiers</a>:</strong> distinguish a trade item, an instance, and a logistics unit.</li>
+<li><strong><a href="/knowledge-base/2d-data-matrix/">GS1 DataMatrix parsing</a>:</strong> preserve the fields captured before they become part of an event.</li>
+</ul>
+<p>All of these resources are available in the <a href="/knowledge-base/">knowledgebase</a>.</p>
+
+      
+      <section class="kb-sources" id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources &amp; review</h2>
+        <p>Sources checked on December 8, 2026. Dates and formats are stated as of that review.</p>
+        <ul><li><a href="https://ref.gs1.org/standards/epcis/archive">GS1: EPCIS standard archive and current version</a></li><li><a href="https://ref.gs1.org/standards/epcis/artefacts">GS1: EPCIS 2.0.1 and CBV 2.0.0 specifications and artefacts</a></li><li><a href="https://ref.gs1.org/standards/epcis/2.0.1/">GS1: EPCIS standard, capture and query interfaces</a></li><li><a href="https://ref.gs1.org/standards/cbv/2.0.0/">GS1: Core Business Vocabulary 2.0</a></li><li><a href="https://ref.gs1.org/guidelines/epcis-cbv/">GS1: EPCIS and CBV Implementation Guideline, March 2023</a></li><li><a href="https://ref.gs1.org/epcis/ObjectEvent">GS1: ObjectEvent linked data model</a></li></ul>
+        <p>Found something that needs updating? <a href="/contact/">Contact Trust.med</a>.</p>
+      </section>
+      
+    </div>
+  </div>
+</article>
+
+  </main>
+
+    <footer class="tm-footer">
+  <div class="tm-shell tm-footer__inner">
+
+    <div class="tm-footer__grid">
+
+      <div class="tm-footer__brand">
+        <div class="tm-footer__logo">
+          <a href="/" aria-label="Trust.med home">
+            <svg
+              class="tm-logo-mark tm-logo-mark--footer"
+              viewBox="0 0 220 40"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Trust.med"
+            >
+              <text
+                x="0"
+                y="29"
+                dominant-baseline="middle"
+                alignment-baseline="middle"
+                font-family="Inter, Arial, Helvetica, sans-serif"
+                font-size="24"
+                font-weight="800"
+                letter-spacing="-0.04em"
+                fill="#111111"
+              >
+                Trust<tspan fill="#E4572E">.</tspan>med
+              </text>
+            </svg>
+          </a>
+        </div>
+
+        <p class="tm-footer__tagline">
+          Smart Supply Chain Infrastructure
+        </p>
+
+        <div class="tm-footer__social">
+  <a 
+    href="https://www.linkedin.com/company/trust-dot-med/" 
+    target="_blank" 
+    rel="noopener"
+    aria-label="Trust.med on LinkedIn"
+    class="tm-footer__social-link"
+  >
+    <img src="/assets/img/linkedin-in.png" width="26" height="22" alt="" aria-hidden="true">
+  </a>
+</div>
+
+        <div class="tm-footer__newsletter">
+          <p class="tm-footer__heading">The Connection</p>
+          <p class="tm-footer__newsletter-text">
+            A monthly briefing on pharma data, compliance, and the systems behind the supply chain.
+          </p>
+          <a class="tm-footer__subscribe" href="https://subscribe-forms.beehiiv.com/c71e074a-8a4a-48a4-8304-ddb800177d60" data-open-newsletter>Subscribe to the briefing</a>
+        </div>
+
+      </div>
+
+      <div class="tm-footer__nav">
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Platform</div>
+
+          <a href="/">Network</a>
+          <a href="/atlas/">Atlas</a>
+          <a href="/pricing">Pricing</a>
+          <a
+            href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"
+            class="tm-footer__link"
+            data-cal-link="dan-kraciun-mh1m2u/partner-introduction-meeting"
+            data-cal-namespace="partner-introduction-meeting"
+            data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+          >
+            Become a Partner
+          </a>
+
+        </div>
+
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Ecosystem</div>
+
+          <a href="/map/" class="tm-footer__partner">Pharmatech Map</a>
+          <a href="/map/submit-company/">Submit your company</a>
+          <a href="https://dashboard.trust.med">Sign In</a>
+
+          <div class="tm-footer__resource-group">
+            <div class="tm-footer__heading">Resources</div>
+            <a href="/blog">Insights</a>
+            <a href="/knowledge-base/">Knowledge base</a>
+            <a href="/dscsa-resources/">FDA DSCSA Document Library</a>
+          </div>
+
+        </div>
+
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Company</div>
+
+          <!--<a href="/customer-stories">Customer Stories</a>-->
+          <a href="/contact">Contact</a>
+          <a href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"
+             data-cal-link="dan-kraciun-mh1m2u/partner-introduction-meeting"
+             data-cal-namespace="partner-introduction-meeting"
+             data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a meeting</a>
+          <a href="/careers">Careers</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+    <div class="tm-footer__bottom">
+
+    <div class="tm-footer__copyright">
+      © 2026 Trust.med
+    </div>
+
+    <div class="tm-footer__legal">
+      (855)-630-0633
+    </div>
+
+    <div class="tm-footer__credit">
+      <a href="https://www.secondgen.com/" target="_blank" rel="noopener">
+        A Second Generation Company
+      </a>
+    </div>
+
+  </div>
+
+  </div>
+  </footer>
+
+
+  <!-- Shared JS -->
+  <script src="/assets/js/shared.js"></script>
+
+  <!-- Page JS -->
+  
+
+  <script type="text/javascript">
+  (function (C, A, L) {
+    let p = function (a, ar) { a.q.push(ar); };
+    let d = C.document;
+    C.Cal = C.Cal || function () {
+      let cal = C.Cal;
+      let ar = arguments;
+      if (!cal.loaded) {
+        cal.ns = {};
+        cal.q = cal.q || [];
+        d.head.appendChild(d.createElement("script")).src = A;
+        cal.loaded = true;
+      }
+      if (ar[0] === L) {
+        const api = function () { p(api, arguments); };
+        const namespace = ar[1];
+        api.q = api.q || [];
+        if (typeof namespace === "string") {
+          cal.ns[namespace] = cal.ns[namespace] || api;
+          p(cal.ns[namespace], ar);
+          p(cal, ["initNamespace", namespace]);
+        } else p(cal, ar);
+        return;
+      }
+      p(cal, ar);
+    };
+  })(window, "https://app.cal.com/embed/embed.js", "init");
+
+  // Keep booking anchors on the page while Cal opens its modal.
+  document.addEventListener("click", event => {
+    if (event.target.closest("a[data-cal-link]")) event.preventDefault();
+  });
+
+  Cal("init", "partner-introduction-meeting", {origin:"https://app.cal.com"});
+
+  Cal.ns["partner-introduction-meeting"]("ui", {"layout":"month_view"});
+</script>
+
+
+<div class="tm-modal" id="newsletter-modal" aria-hidden="true">
+  <div class="tm-modal__overlay" data-close-newsletter></div>
+
+  <div
+    class="tm-modal__content"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Subscribe to The Connection"
+  >
+    <button
+      class="tm-modal__close"
+      type="button"
+      aria-label="Close subscribe modal"
+      data-close-newsletter
+    >
+      &times;
+    </button>
+
+    <div class="tm-modal__mount" id="newsletter-modal-mount"></div>
+  </div>
+</div>
+
+</body>
+</html>

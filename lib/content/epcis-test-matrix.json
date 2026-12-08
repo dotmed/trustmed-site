@@ -1,0 +1,114 @@
+[
+  {
+    "id": "T01",
+    "title": "Baseline",
+    "change": "Use an approved baseline with confirmed shipment identifiers and destination master data.",
+    "expected": "The baseline satisfies the agreed schema, profile, business checks, and intended workflow. Record each result separately.",
+    "evidence": "Baseline version, schema revision, validator settings, processing evidence, and business outcome.",
+    "layer": "Test planning prompt, not run"
+  },
+  {
+    "id": "T02",
+    "title": "Required fields",
+    "change": "Remove eventTime from a controlled copy of the approved baseline.",
+    "expected": "Schema validation rejects the missing required eventTime field.",
+    "evidence": "Error path and message; evidence of whether downstream processing was blocked.",
+    "layer": "Test planning prompt, not run"
+  },
+  {
+    "id": "T03",
+    "title": "Calendar dates",
+    "change": "Introduce an invalid calendar date in a controlled copy of the baseline.",
+    "expected": "Date-time validation detects the invalid value under the recorded validator settings.",
+    "evidence": "Validator version, format-check settings, input revision, and observed result.",
+    "layer": "Test planning prompt, not run"
+  },
+  {
+    "id": "T04",
+    "title": "Destination mapping",
+    "change": "Use a structurally acceptable destination absent from the approved test site master.",
+    "expected": "The business validation identifies the unresolved destination even if structural validation passes.",
+    "evidence": "Received destination, master-data revision, processing result, and exception owner.",
+    "layer": "Test planning prompt, not run"
+  },
+  {
+    "id": "T05",
+    "title": "Shipment contents",
+    "change": "Change the object identifier set so it differs from the approved expected shipment.",
+    "expected": "The shipment comparison identifies the discrepancy even if structural validation passes.",
+    "evidence": "Expected and received full identifier sets, comparison result, and discrepancy record.",
+    "layer": "Test planning prompt, not run"
+  },
+  {
+    "id": "T06",
+    "title": "Partner acceptance",
+    "change": "In the agreed sandbox, send an approved partner-specific payload, then a version with one agreed profile violation.",
+    "expected": "The baseline reaches the agreed business outcome. The negative case returns a traceable rejection at the expected stage.",
+    "evidence": "Transport receipt, processing result, correlation references and partner confirmation.",
+    "layer": "Partner exercise, not run"
+  },
+  {
+    "id": "T07",
+    "title": "Uncertain response",
+    "change": "In the sandbox, simulate a lost response after successful processing, then retry using the agreed duplicate-handling contract.",
+    "expected": "The retry produces no duplicate business operation. Record the contract-specific response; do not assume a universal status code.",
+    "evidence": "Original and retry references, event identity and downstream operation counts.",
+    "layer": "Partner exercise, not run"
+  },
+  {
+    "id": "T08",
+    "title": "Exception replay",
+    "change": "In the sandbox, resolve an approved test mapping issue and reprocess the retained message through the supported procedure.",
+    "expected": "The issue closes with the original evidence retained, the corrected mapping documented and no duplicate downstream work.",
+    "evidence": "Before/after results, change approval, replay reference and receiving reconciliation.",
+    "layer": "Partner exercise, not run"
+  },
+  {
+    "id": "T09",
+    "title": "Delayed history",
+    "change": "Deliver an approved relationship change after a later event has already arrived.",
+    "expected": "The application uses the relevant operation history, flags unresolved gaps, and reconciles the affected container view after the delayed event.",
+    "evidence": "Source event times, arrival times, before/after membership, gap status, and reviewer.",
+    "layer": "Partner exercise, not run"
+  },
+  {
+    "id": "T10",
+    "title": "Event correction",
+    "change": "Use the agreed sandbox correction mechanism for an erroneous event, including its error declaration and corrective events where applicable.",
+    "expected": "Consumers recognize the erroneous assertion and apply the supported correction without inventing a physical operation or retaining conflicting membership.",
+    "evidence": "Original event, declaration, corrective references, capture results, affected consumer views, and reviewer.",
+    "layer": "Partner exercise, not run"
+  },
+  {
+    "id": "T11",
+    "title": "Query recovery",
+    "change": "Retrieve an approved event set across multiple pages. Interrupt retrieval, resume it, and introduce an agreed late-recorded event.",
+    "expected": "The supported retrieval strategy finds the full expected set, including the late-recorded event, without duplicate downstream work.",
+    "evidence": "Query and filters, authorization scope, pagination/resume references, expected and retrieved identifiers, and operation counts.",
+    "layer": "Partner exercise, not run"
+  },
+  {
+    "id": "T12",
+    "title": "Access controls",
+    "change": "With explicit partner authorization, use a sandbox identity outside the permitted recipient or operation scope.",
+    "expected": "Access is denied at the agreed boundary, no restricted event content is disclosed, and the failed attempt can be traced.",
+    "evidence": "Authorized test scope, identity role, redacted request/response, access logs, and confirmation of no business change.",
+    "layer": "Partner exercise, not run"
+  },
+  {
+    "id": "T13",
+    "title": "Partial capture",
+    "change": "Submit an approved batch with one controlled invalid event using the supported capture failure policy.",
+    "expected": "The observed outcome matches rollback or partial-processing policy. Accepted and rejected events are distinguishable; recovery creates no duplicate work.",
+    "evidence": "Batch manifest, failure policy, final capture result, per-event outcomes, replay selection, and downstream counts.",
+    "layer": "Partner exercise, not run"
+  },
+  {
+    "id": "T14",
+    "title": "Regression",
+    "change": "Repeat the agreed baseline and relevant rejection/recovery cases after a schema, profile, mapping, or application revision.",
+    "expected": "Expected meanings and business outcomes remain correct. Any intended change has explicit acceptance and any regression blocks the affected scope.",
+    "evidence": "Old/new revisions, changed requirements, selected cases, comparison results, approvals, and unresolved issues.",
+    "layer": "Partner exercise, not run"
+  }
+]

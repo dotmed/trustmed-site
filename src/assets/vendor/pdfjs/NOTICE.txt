@@ -1,0 +1,4 @@
+PDF.js 6.5.438, distributed under the Apache License 2.0.
+Source: https://github.com/mozilla/pdf.js
+Browser files and rendering resources copied from pdfjs-dist 6.5.438.
+Trust.med uses these files to render unmodified FDA PDFs on document pages.

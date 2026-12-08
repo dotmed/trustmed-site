@@ -31,6 +31,8 @@ For technology providers and service firms, it’s also a chance to be discovere
 <figcaption><span>THE PHARMATECH MAP</span><strong>A starting point for your next partnership.</strong><p>Explore company profiles by capability and technology area.</p><a href="/map/#explore">Explore the map →</a></figcaption>
 </figure>
 
+For a practical search workflow, follow [how to use the Pharmatech Map](/resources/how-to-use-pharmatech-map/).
+
 ## The problem rarely fits in one category
 
 A manufacturer preparing to enter a market might need serialization software, packaging support, data exchange, and help getting trading partners connected. Those needs belong to the same launch, but they may involve several very different businesses.

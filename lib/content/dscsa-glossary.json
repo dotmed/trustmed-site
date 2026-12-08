@@ -1,0 +1,472 @@
+[
+  {
+    "id": "partners",
+    "title": "Who is involved?",
+    "terms": [
+      {
+        "id": "trading-partner",
+        "name": "Trading partner",
+        "aliases": "TP supplier customer 3PL",
+        "definition": "A party in a covered direct ownership relationship, or a third-party logistics provider in the statutory possession relationship.",
+        "distinction": "A software connection alone does not establish a trading-partner relationship. Identify who owns or possesses the product and the role involved.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(23)",
+        "related": [
+          "authorized-trading-partner"
+        ],
+        "kind": "Legal term",
+        "guide": "/dscsa-wholesale-distributor-requirements/#partners",
+        "guideLabel": "Review authorization evidence"
+      },
+      {
+        "id": "authorized-trading-partner",
+        "name": "Authorized trading partner",
+        "aliases": "ATP authorized licensed registration",
+        "definition": "A trading partner that meets the authorization requirements applicable to its role.",
+        "distinction": "Use authorization evidence for the actual role: registration for manufacturers and repackagers, applicable licensing and reporting for wholesale distributors and 3PLs, and licensing for dispensers. A technical credential proves something different from statutory authorization; match the legal entity and facility to the evidence.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(2)",
+        "related": [
+          "trading-partner"
+        ],
+        "additionalSource": "https://uscode.house.gov/us/usc/119-149/t21/s360eee-1/",
+        "additionalSourceLabel": "Transitional rules: §582(a)(6)–(7)",
+        "abbreviation": "ATP",
+        "kind": "Legal term",
+        "guide": "/dscsa-wholesale-distributor-requirements/#partners",
+        "guideLabel": "Review authorization evidence"
+      }
+    ]
+  },
+  {
+    "id": "records",
+    "title": "Which records are exchanged?",
+    "terms": [
+      {
+        "id": "transaction",
+        "name": "Transaction",
+        "aliases": "ownership transfer sale shipment",
+        "definition": "A product ownership transfer between persons, subject to the statutory exclusions.",
+        "distinction": "A shipment and a transaction are not interchangeable concepts. Establish whether ownership changes and whether an exclusion applies before assigning a transaction workflow.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(24)",
+        "related": [
+          "transaction-information"
+        ],
+        "kind": "Legal term",
+        "guide": "/epcis-data-exchange/",
+        "guideLabel": "Follow the transaction-data handoff"
+      },
+      {
+        "id": "transaction-information",
+        "name": "Transaction information",
+        "aliases": "TI product lot dates parties",
+        "definition": "The prescribed product, quantity, lot, date, and ownership-party information associated with a transaction.",
+        "distinction": "TI describes the transaction; TS supplies assertions by the transferring entity. The enhanced requirements add package-level product identifiers to exchanged TI, subject to applicable relief. The linked statute provides the complete field list.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(26)",
+        "related": [
+          "transaction-statement",
+          "product-identifier",
+          "epcis"
+        ],
+        "additionalSource": "https://uscode.house.gov/us/usc/119-149/t21/s360eee-1/",
+        "additionalSourceLabel": "Enhanced requirements: §582(g)(1)(B)",
+        "abbreviation": "TI",
+        "kind": "Legal term",
+        "guide": "/epcis-data-exchange/",
+        "guideLabel": "Follow the transaction-data handoff"
+      },
+      {
+        "id": "transaction-statement",
+        "name": "Transaction statement",
+        "aliases": "TS attestation assertions",
+        "definition": "The transferring entity’s required assertions about authorization, receipt of product and records, and specified compliance conduct.",
+        "distinction": "A transaction statement is not just the product-data portion of a message. Do not treat populated TI fields as proof that the required statement was supplied.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(27)",
+        "related": [
+          "transaction-information"
+        ],
+        "abbreviation": "TS",
+        "kind": "Legal term",
+        "guide": "/epcis-data-exchange/",
+        "guideLabel": "Follow the transaction-data handoff"
+      },
+      {
+        "id": "transaction-history",
+        "name": "Transaction history",
+        "aliases": "TH T3 pedigree historical",
+        "definition": "The record of transaction information for prior transactions back to the manufacturer.",
+        "distinction": "The requirement to provide and receive TH ended November 27, 2023 under §582(k)(1). Historical references to TI, TH, and TS together should not be copied into a current workflow without reviewing the transition and applicable record-retention duties.",
+        "source": "https://uscode.house.gov/us/usc/119-149/t21/s360eee-1/",
+        "sourceLabel": "Transition: FD&C Act §582(k)(1)",
+        "related": [
+          "transaction-information",
+          "transaction-statement"
+        ],
+        "additionalSource": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "additionalSourceLabel": "Definition: §581(25)",
+        "abbreviation": "TH",
+        "kind": "Legal term",
+        "guide": "/epcis-data-exchange/",
+        "guideLabel": "Follow the transaction-data handoff"
+      },
+      {
+        "id": "transaction-association",
+        "name": "Transaction association",
+        "definition": "Connecting a product with the transaction information and transaction statement associated with it.",
+        "distinction": "For saleable returns, section 582(g)(1)(F) addresses this connection, subject to applicable relief. Association does not replace identifier verification where separately required, and neither alone determines product disposition. Do not confuse it with GS1’s AssociationEvent event type.",
+        "source": "https://uscode.house.gov/us/usc/119-149/t21/s360eee-1/",
+        "sourceLabel": "FD&C Act §582(g)(1)(F)",
+        "related": [
+          "transaction-information",
+          "transaction-statement",
+          "verification"
+        ],
+        "aliases": "saleable return returned records TI TS association",
+        "kind": "Operational meaning",
+        "guide": "/dscsa-wholesale-distributor-requirements/#returns",
+        "guideLabel": "Separate return association and verification"
+      }
+    ]
+  },
+  {
+    "id": "identification",
+    "title": "What identifies the product?",
+    "terms": [
+      {
+        "id": "package",
+        "name": "Package",
+        "aliases": "saleable unit bottle carton",
+        "definition": "The smallest individual saleable unit intended for ultimate sale to a dispenser, as defined in the statute.",
+        "distinction": "Do not assume that every shipping carton is a DSCSA package. Confirm the relevant saleable unit before mapping an identifier to a packaging level.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(11)",
+        "related": [
+          "homogeneous-case",
+          "product-identifier"
+        ],
+        "kind": "Legal term",
+        "guide": "/knowledge-base/global-trade-item-number-gtin/",
+        "guideLabel": "Identify products and packaging levels"
+      },
+      {
+        "id": "homogeneous-case",
+        "name": "Homogeneous case",
+        "aliases": "homogenous case sealed case single lot",
+        "definition": "A sealed case containing product with one NDC and one lot.",
+        "distinction": "A case with a shared product name but mixed lots does not satisfy this definition. Check both the identifier and lot information.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(7)",
+        "related": [
+          "package"
+        ],
+        "kind": "Legal term",
+        "guide": "/knowledge-base/global-trade-item-number-gtin/",
+        "guideLabel": "Identify products and packaging levels"
+      },
+      {
+        "id": "product-identifier",
+        "name": "Product identifier",
+        "aliases": "PI barcode lot expiration expiry",
+        "definition": "The standardized graphic carrying the SNI, lot, and expiration date in human-readable and machine-readable forms.",
+        "distinction": "The statutory graphic includes the SNI, lot, and expiration. A GTIN alone identifies a trade item; a serial distinguishes an instance within its product context. A readable barcode does not establish authenticity or complete identifier verification.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(14)",
+        "related": [
+          "standardized-numerical-identifier",
+          "gtin",
+          "serial-number"
+        ],
+        "abbreviation": "PI",
+        "kind": "Legal term",
+        "guide": "/knowledge-base/2d-data-matrix/",
+        "guideLabel": "Inspect the product-identifier fields"
+      },
+      {
+        "id": "standardized-numerical-identifier",
+        "name": "Standardized numerical identifier",
+        "aliases": "SNI NDC serial number",
+        "definition": "The NDC combined with a unique serial number of up to 20 alphanumeric characters for a package or homogeneous case.",
+        "distinction": "The SNI is a component of the product identifier. Lot and expiration are additional components of that graphic, not substitutes for the serial.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(20)",
+        "related": [
+          "product-identifier",
+          "ndc",
+          "serial-number"
+        ],
+        "abbreviation": "SNI",
+        "kind": "Legal term",
+        "guide": "/knowledge-base/global-trade-item-number-gtin/",
+        "guideLabel": "Identify products and packaging levels"
+      },
+      {
+        "id": "ndc",
+        "name": "National Drug Code",
+        "definition": "FDA’s three-segment drug identifier, distinguishing the labeler, product, and package configuration.",
+        "distinction": "An NDC does not distinguish individual serialized packs. Preserve its segment structure and intended use when converting formats; a drug listing is not proof of FDA approval. The NDC guide covers the finalized 12-digit transition.",
+        "source": "https://www.fda.gov/drugs/drug-approvals-and-databases/national-drug-code-directory",
+        "sourceLabel": "FDA: National Drug Code Directory",
+        "related": [
+          "standardized-numerical-identifier",
+          "gtin"
+        ],
+        "aliases": "drug code labeler 10 11 12 digit",
+        "kind": "FDA identifier",
+        "abbreviation": "NDC",
+        "guide": "/knowledge-base/national-drug-code-ndc/",
+        "guideLabel": "NDC formats and conversion tool"
+      },
+      {
+        "id": "gtin",
+        "name": "Global Trade Item Number",
+        "definition": "A GS1 key identifying a trade item that can be priced, ordered, or invoiced.",
+        "distinction": "A GTIN identifies the trade item, not an individual serialized pack. Pair it with the serial for instance identification, and confirm the packaging level before comparing records. NDC and GTIN are related through specific assignment rules, not interchangeable labels.",
+        "source": "https://support.gs1.org/support/solutions/articles/43000734404-what-is-the-global-trade-item-number-gtin-",
+        "sourceLabel": "GS1: GTIN definition",
+        "related": [
+          "ndc",
+          "serial-number",
+          "product-identifier"
+        ],
+        "aliases": "trade item packaging product code",
+        "kind": "Technical term",
+        "abbreviation": "GTIN",
+        "guide": "/knowledge-base/global-trade-item-number-gtin/",
+        "guideLabel": "Identify products and packaging levels"
+      },
+      {
+        "id": "serial-number",
+        "name": "Serial number",
+        "definition": "An identifier assigned to an individual instance within its product-identification context.",
+        "distinction": "Retain the associated product identifier during lookups. A bare serial is not a universal key across products. A lot groups production; a serial distinguishes an instance. Treat these fields as different data even when an application displays them together.",
+        "source": "https://support.gs1.org/support/solutions/articles/43000734238-how-does-serialisation-differ-from-unique-identification-in-the-gs1-system-",
+        "sourceLabel": "GS1: serialization and instance identification",
+        "related": [
+          "gtin",
+          "standardized-numerical-identifier"
+        ],
+        "aliases": "serial serialization serialisation instance lot batch",
+        "kind": "Technical term",
+        "guide": "/knowledge-base/2d-data-matrix/",
+        "guideLabel": "Read serialized fields from a barcode"
+      }
+    ]
+  },
+  {
+    "id": "exchange",
+    "title": "How is the data handled?",
+    "terms": [
+      {
+        "id": "epcis",
+        "name": "Electronic Product Code Information Services",
+        "definition": "A GS1 standard for recording and sharing events about identified objects, their timing, locations, and business context.",
+        "distinction": "EPCIS supplies an event model and interfaces. A supported file format does not establish partner acceptance or complete DSCSA compliance. Confirm the implementation profile, processing results, and applicable transaction records.",
+        "source": "https://ref.gs1.org/standards/epcis/2.0.1/",
+        "sourceLabel": "GS1: EPCIS standard",
+        "related": [
+          "validation",
+          "transaction-information",
+          "aggregation"
+        ],
+        "aliases": "electronic event exchange XML JSON capture query",
+        "kind": "Technical term",
+        "abbreviation": "EPCIS",
+        "guide": "/epcis-data-exchange/",
+        "guideLabel": "Explore EPCIS data exchange"
+      },
+      {
+        "id": "validation",
+        "name": "Data validation",
+        "definition": "Checking data against a stated set of structural or business rules.",
+        "distinction": "A schema pass covers the checks performed. It does not prove identifier assignment, shipment membership, product authenticity, or regulatory compliance. Record the validator, rule revisions, and results; test downstream processing separately.",
+        "source": "https://ref.gs1.org/standards/epcis/artefacts",
+        "sourceLabel": "GS1: schemas and validation artefacts",
+        "related": [
+          "verification",
+          "epcis"
+        ],
+        "aliases": "schema syntax XSD JSON SHACL business rules",
+        "kind": "Operational meaning",
+        "guide": "/effective-epcis-testing/",
+        "guideLabel": "Test structural and business rules"
+      },
+      {
+        "id": "aggregation",
+        "name": "Aggregation",
+        "definition": "A recorded physical containment relationship linking a parent handling unit with its children.",
+        "distinction": "A container scan supports inference only with the relevant relationship history. Aggregation is not the source-to-output association created by repackaging, and it does not turn all objects on one order into a physical container.",
+        "source": "https://ref.gs1.org/standards/epcis/2.0.1/",
+        "sourceLabel": "GS1: EPCIS AggregationEvent",
+        "related": [
+          "disaggregation",
+          "package",
+          "homogeneous-case"
+        ],
+        "aliases": "parent child case pallet containment packing inference",
+        "kind": "Technical term",
+        "guide": "/aggregation-and-exceptions/",
+        "guideLabel": "Investigate container history"
+      },
+      {
+        "id": "disaggregation",
+        "name": "Disaggregation",
+        "definition": "The removal of objects from a recorded physical aggregation.",
+        "distinction": "Removing a case from a pallet does not unpack the case. Interpret the changed relationship at the correct level. A real removal differs from correcting an event that was erroneous when recorded.",
+        "source": "https://ref.gs1.org/standards/epcis/2.0.1/",
+        "sourceLabel": "GS1: EPCIS AggregationEvent actions",
+        "related": [
+          "aggregation"
+        ],
+        "aliases": "unpacking removal delete parent child",
+        "kind": "Technical term",
+        "guide": "/aggregation-and-exceptions/#partial-shipments",
+        "guideLabel": "Review partial shipments and removals"
+      }
+    ]
+  },
+  {
+    "id": "investigations",
+    "title": "What does an investigation involve?",
+    "terms": [
+      {
+        "id": "suspect-product",
+        "name": "Suspect product",
+        "aliases": "suspicious counterfeit diverted stolen",
+        "definition": "Product for which there is reason to believe it may meet the statutory counterfeit, diversion, theft, intentional-adulteration, fraudulent-transaction, or serious-harm unfitness criteria.",
+        "distinction": "The threshold is reason to believe, rather than the credible evidence used for an illegitimate-product determination. A routine data error does not automatically decide the classification; nor should its technical resolution close an unresolved product concern. Apply the full criteria and the investigation procedure.",
+        "source": "https://www.fda.gov/media/111468/download",
+        "sourceLabel": "FDA definitions guidance, section II.A",
+        "related": [
+          "illegitimate-product",
+          "quarantine"
+        ],
+        "kind": "Legal term",
+        "guide": "/dscsa-wholesale-distributor-requirements/#investigations",
+        "guideLabel": "Review investigation handoffs"
+      },
+      {
+        "id": "illegitimate-product",
+        "name": "Illegitimate product",
+        "aliases": "counterfeit fraudulent notification 3911",
+        "definition": "Product supported by credible evidence of one of the statutory illegitimacy conditions. These include counterfeit, diverted or stolen product, a fraudulent transaction, and the specified serious-harm adulteration or unfitness conditions.",
+        "distinction": "This determination has consequences beyond an unresolved data exception. FDA states that covered trading partners must notify FDA and appropriate immediate trading partners within 24 hours after determining a product is illegitimate. Use the notification instructions linked below.",
+        "source": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/notify-fda-illegitimate-products",
+        "sourceLabel": "FDA: Notify FDA of Illegitimate Products",
+        "related": [
+          "suspect-product",
+          "quarantine"
+        ],
+        "kind": "Legal term",
+        "guide": "/dscsa-wholesale-distributor-requirements/#investigations",
+        "guideLabel": "Review investigation handoffs"
+      },
+      {
+        "id": "quarantine",
+        "name": "Quarantine",
+        "aliases": "hold segregation inventory block",
+        "definition": "Separation or control that prevents a product’s distribution or transfer.",
+        "distinction": "An exception ticket is insufficient if product can still move. Confirm the physical or system control that prevents distribution or transfer, who owns the restriction, and what authorized decision changes it. A routine operational hold is not itself a suspect-product determination.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(15)",
+        "related": [
+          "suspect-product"
+        ],
+        "kind": "Legal term",
+        "guide": "/dscsa-wholesale-distributor-requirements/#investigations",
+        "guideLabel": "Review investigation handoffs"
+      },
+      {
+        "id": "verification",
+        "name": "Verification",
+        "aliases": "verify validation product identifier match",
+        "definition": "Determining whether the product identifier on a package or homogeneous case matches the identifier assigned by the manufacturer or repackager.",
+        "distinction": "Identifier verification compares assignment. Schema validation checks a document; tracing follows product records; saleable-return association connects returned product with TI and TS. Keep the evidence for each separate. FDA also uses “verification systems” more broadly for investigation and related duties.",
+        "source": "https://uscode.house.gov/us/usc/119-136/t21/s360eee/",
+        "sourceLabel": "FD&C Act §581(28)",
+        "related": [
+          "validation",
+          "tracing",
+          "transaction-association"
+        ],
+        "kind": "Legal term",
+        "additionalSource": "https://www.fda.gov/media/117950/download",
+        "additionalSourceLabel": "FDA verification guidance: scope and terminology",
+        "guide": "/dscsa-repackager-requirements/#requests",
+        "guideLabel": "Review identifier-verification requests"
+      },
+      {
+        "id": "tracing",
+        "name": "Tracing",
+        "aliases": "trace traceability ownership chain investigation",
+        "definition": "Following product and transaction information through the supply chain to support identification and investigation.",
+        "distinction": "This is an operational explanation of tracing, not a separate quotation from §581. Tracing asks about the product’s path and related records; verification asks whether an identifier matches its assignment.",
+        "source": "https://uscode.house.gov/us/usc/119-149/t21/s360eee-1/",
+        "sourceLabel": "FD&C Act §582(g)(1)(D)–(E)",
+        "related": [
+          "verification",
+          "transaction-information"
+        ],
+        "kind": "Operational meaning",
+        "guide": "/dscsa-wholesale-distributor-requirements/#investigations",
+        "guideLabel": "Review investigation handoffs"
+      }
+    ]
+  },
+  {
+    "id": "relief",
+    "title": "What does regulatory relief mean?",
+    "terms": [
+      {
+        "id": "waiver",
+        "name": "Waiver",
+        "aliases": "WEE hardship emergency",
+        "definition": "FDA relief that an authorized trading partner may request for undue economic hardship or emergency medical reasons.",
+        "distinction": "Submitting a request does not mean it has been granted. Record the actual FDA decision, scope, conditions, and duration rather than a general “exempt” flag.",
+        "source": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/drug-supply-chain-security-act-dscsa-waivers-exceptions-and-exemptions",
+        "sourceLabel": "FDA waiver, exception, and exemption overview",
+        "related": [
+          "exception",
+          "exemption"
+        ],
+        "kind": "Regulatory relief",
+        "guide": "/dscsa-timeline/",
+        "guideLabel": "Check current relief and eligibility"
+      },
+      {
+        "id": "exception",
+        "name": "Exception",
+        "aliases": "WEE small container label space",
+        "definition": "A route for relief from product-identifier requirements when a container cannot accommodate sufficient label space, including requests by manufacturers or repackagers.",
+        "distinction": "This regulatory meaning differs from an integration “exception,” such as a rejected data file. Name the affected requirement when discussing FDA relief.",
+        "source": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/drug-supply-chain-security-act-dscsa-waivers-exceptions-and-exemptions",
+        "sourceLabel": "FDA waiver, exception, and exemption overview",
+        "related": [
+          "waiver",
+          "exemption"
+        ],
+        "kind": "Regulatory relief",
+        "guide": "/dscsa-timeline/",
+        "guideLabel": "Check current relief and eligibility"
+      },
+      {
+        "id": "exemption",
+        "name": "Exemption",
+        "aliases": "WEE small dispenser relief",
+        "definition": "FDA relief for specified products or transactions from certain requirements, where appropriate to maintain public health or otherwise appropriate.",
+        "distinction": "An exemption has a defined scope. It does not necessarily remove every obligation or apply to every transaction involving an organization. Consult the timeline and underlying FDA decision for dates and eligibility.",
+        "source": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/drug-supply-chain-security-act-dscsa-waivers-exceptions-and-exemptions",
+        "sourceLabel": "FDA waiver, exception, and exemption overview",
+        "related": [
+          "waiver",
+          "exception"
+        ],
+        "kind": "Regulatory relief",
+        "guide": "/dscsa-timeline/",
+        "guideLabel": "Check current relief and eligibility"
+      }
+    ]
+  }
+]

@@ -4,3 +4,12 @@
 
 [build.environment]
   NODE_VERSION = "20"
+
+# Hosted FDA snapshots are available to readers but excluded from search results.
+[[headers]]
+  for = "/assets/downloads/fda/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    Content-Type = "application/pdf"
+    Content-Disposition = "inline"
+    X-Content-Type-Options = "nosniff"

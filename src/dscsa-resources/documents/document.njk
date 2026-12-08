@@ -1,0 +1,32 @@
+<div class="fda-reader tm-shell">
+  <nav class="fda-reader-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/dscsa-resources/">FDA document library</a> / <span aria-current="page">Document reference</span></nav>
+  <header class="fda-reader-header tm-resource-grid">
+    <figure><img src="{{ doc.cover.src }}" srcset="{{ doc.cover.small }} 400w, {{ doc.cover.src }} 800w" sizes="180px" width="800" height="1040" alt="{{ doc.cover.alt }}" decoding="async"><figcaption>{{ doc.cover.caption }}</figcaption></figure>
+    <div><p class="tm-kicker">{{ doc.type }}</p><h1>{{ doc.title }}</h1><p class="fda-reader-deck">{{ doc.summary }}</p>
+      <dl class="fda-reader-facts"><div><dt>FDA issue or revision date</dt><dd>{% if doc.date %}<time datetime="{{ doc.date }}">{{ doc.dateLabel }}</time>{% else %}{{ doc.dateLabel }}{% endif %}</dd></div><div><dt>Document context</dt><dd>{{ doc.status }}</dd></div><div><dt>Relevant to</dt><dd>{{ doc.roles | join(', ') }}</dd></div></dl>
+      <div class="fda-reader-actions">{% if doc.hosted %}<a class="fda-reader-primary" href="#document-reader">Read document</a><a href="{{ doc.hosted.url }}" download>Download PDF</a>{% endif %}<a href="{{ doc.pdf or doc.url }}">View authoritative FDA source</a></div>
+    </div>
+  </header>
+  <div class="fda-reader-context">
+    <section aria-labelledby="use-title"><h2 id="use-title">When this reference helps</h2><p>{{ doc.reading.purpose }}</p><h3>What to look for</h3><ul>{% for question in doc.reading.questions %}<li>{{ question }}</li>{% endfor %}</ul></section>
+    <aside aria-labelledby="scope-title"><h2 id="scope-title">Scope and context</h2>{% if doc.notes %}<p>{{ doc.notes }}</p>{% endif %}<p>This reference and the reading notes are curated by Trust.med. FDA is the author of the source document.</p><p>Source reviewed <time datetime="{{ doc.reviewed }}">December 8, 2026</time>. The FDA source may have changed since this review.</p>{% if doc.guide %}<a href="{{ doc.guide }}">Read the related Trust.med guide</a>{% endif %}</aside>
+  </div>
+  {% if doc.hosted %}
+  <section class="fda-reader-document" id="document-reader" aria-labelledby="reader-title">
+    <div class="fda-reader-document-heading"><h2 id="reader-title">Read the FDA document</h2><a href="{{ doc.hosted.url }}" target="_blank" rel="noopener">Open PDF in a new tab</a></div>
+    <p>Unmodified FDA PDF, copied <time datetime="{{ doc.hosted.retrieved }}">December 8, 2026</time>. <a href="{{ doc.hosted.source }}">Compare with the authoritative FDA source</a>.</p>
+    <div class="fda-pdf-viewer" data-pdf-url="{{ doc.hosted.url }}">
+      <p class="fda-pdf-status" role="status" aria-live="polite">Loading document reader...</p>
+      <div class="fda-pdf-controls" hidden><button type="button" data-pdf-prev>Previous page</button><label>Page <input type="number" min="1" value="1" data-pdf-page aria-label="Page number"></label><span data-pdf-total></span><button type="button" data-pdf-next>Next page</button><label>Zoom <select data-pdf-zoom><option value="1">Fit width</option><option value="1.5">150%</option><option value="2">200%</option></select></label></div>
+      <div class="fda-pdf-surface" hidden><canvas role="img" aria-label="FDA document page. A text version is available below."></canvas></div>
+      <details class="fda-pdf-text" hidden><summary>Text of this page</summary><p>Text extracted from the PDF. Use the document image to check tables, layout, and reading order.</p><div data-pdf-text></div></details>
+      <noscript><p>Enable JavaScript to use the on-page reader, or <a href="{{ doc.hosted.url }}">open the PDF directly</a>.</p></noscript>
+    </div>
+    <p class="fda-reader-help">You can also open the PDF in a new tab or download the original file using the links above.</p>
+  </section>
+  {% else %}
+  <section class="fda-reader-web"><h2>Read the original FDA text</h2><p>This entry links to an FDA web page. The reference preview above is a Trust.med title card, not a scan of an FDA document. The complete source text is available on FDA.gov.</p><a class="fda-reader-primary" href="{{ doc.url }}">View authoritative FDA source</a></section>
+  {% endif %}
+  <section class="fda-reader-related" aria-labelledby="related-title"><h2 id="related-title">Read alongside this document</h2><div>{% for related in doc.related %}<a href="{{ related.path }}"><span>{{ related.type }} · {{ related.dateLabel }}</span><strong>{{ related.title }}</strong></a>{% endfor %}</div></section>
+  <p class="fda-reader-back"><a href="/dscsa-resources/#{{ doc.id }}">Back to this entry in the library</a> · <a href="/contact/">Suggest a correction or newer version</a></p>
+</div>

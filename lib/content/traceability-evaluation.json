@@ -1,0 +1,10 @@
+[
+  {"criterion":"Operating scope","question":"Which sites, markets, product flows, and partner roles are covered by the quoted configuration?","evidence":"A scope diagram naming modules, external systems, exclusions, and an owner for each handoff."},
+  {"criterion":"Identifiers and master data","question":"How are product, packaging, location, and partner records reconciled when they disagree?","evidence":"A demonstration using a deliberate mismatch, with original values, approval history, and the corrected mapping retained."},
+  {"criterion":"Exchange and onboarding","question":"Which EPCIS versions, partner profiles, connection methods, and message limits apply?","evidence":"Interface documentation, an onboarding plan for a named test partner, and evidence of downstream processing."},
+  {"criterion":"Exceptions and recovery","question":"What happens after a failed connection, uncertain acknowledgement, or repeated message?","evidence":"A controlled failure and recovery demonstration, including exception ownership, retry behavior, and downstream counts."},
+  {"criterion":"Access and audit history","question":"Who may view, change, export, and approve records, and how are those actions recorded?","evidence":"A role-based demonstration, sample audit export, and a security review covering the proposed deployment."},
+  {"criterion":"Implementation and change","question":"Who configures interfaces, migrates history, supports validation, and assesses upgrades?","evidence":"A responsibility matrix, acceptance criteria, migration reconciliation, and a documented change-impact process."},
+  {"criterion":"Service and performance","question":"What happens at expected peak load or during an outage, and who responds?","evidence":"A workload-specific test plan, support commitments, recovery objectives, and recent recovery-test evidence."},
+  {"criterion":"Cost and exit","question":"Which charges grow with use, and how can usable records be retrieved at contract end?","evidence":"An itemized quote using common volume assumptions and a sample export with identifiers, relationships, history, and documentation."}
+]

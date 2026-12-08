@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://trust.med/</loc></url>
+  <url><loc>https://trust.med/aggregation-and-exceptions/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
   <url><loc>https://trust.med/atlas/</loc></url>
   <url><loc>https://trust.med/blog/</loc></url>
   <url><loc>https://trust.med/blog/pharmatech-industry-insights/</loc></url>
@@ -9,7 +10,61 @@
   <url><loc>https://trust.med/blog/the-system-isnt-ready/</loc></url>
   <url><loc>https://trust.med/careers/</loc></url>
   <url><loc>https://trust.med/contact/</loc></url>
+  <url><loc>https://trust.med/dscsa-dispenser-requirements/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-manufacturer-requirements/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-repackager-requirements/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-small-dispensers-2026-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-connected-partners-2024-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-small-dispensers-2024-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-covid-products-2023-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-enhanced-security-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-verification-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-exchange-standards-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-suspect-definitions-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-product-identifiers-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-suspect-notification-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-trading-partners-draft-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-weer-guidance-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-stabilization-2023-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-pure-indulgence-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-sterling-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-safe-chain-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-mckesson-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-medisourcerx-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-rc-outsourcing-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-apollo-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-exela-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-leesar-2025-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-molecular-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-wedgewood-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-notification-instructions-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-exemption-summary-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-grandfathering-2018-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-first-responders-2017-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-section-585-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-returns-policy-2023-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-annual-reporting-qa-draft-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-annual-reporting-2014-draft-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-dispenser-tracing-2015-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-product-tracing-2014-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-naloxone-2022-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-annual-licensure-reporting-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-mckesson-closeout-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-safe-chain-closeout-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-staq-ohio-cover.webp</image:loc></image:image><image:image><image:loc>https://trust.med/assets/img/fda-library/fda-brookfield-cover.webp</image:loc></image:image></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/annual-licensure-reporting/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/annual-reporting-2014-draft/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/annual-reporting-qa-draft/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/apollo/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/brookfield/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/connected-partners-2024/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/covid-products-2023/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/dispenser-tracing-2015/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/enhanced-security/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/exchange-standards/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/exela/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/exemption-summary/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/first-responders-2017/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/grandfathering-2018/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/leesar-2025/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/mckesson-closeout/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/mckesson/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/medisourcerx/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/molecular/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/naloxone-2022/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/notification-instructions/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/product-identifiers/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/product-tracing-2014/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/pure-indulgence/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/rc-outsourcing/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/returns-policy-2023/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/safe-chain-closeout/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/safe-chain/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/section-585/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/small-dispensers-2024/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/small-dispensers-2026/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/stabilization-2023/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/staq-ohio/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/sterling/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/suspect-definitions/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/suspect-notification/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/trading-partners-draft/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/verification/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/wedgewood/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-resources/documents/weer-guidance/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-terms-and-definitions/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-timeline/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/dscsa-wholesale-distributor-requirements/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/effective-epcis-testing/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/epcis-data-exchange/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
   <url><loc>https://trust.med/find-a-partner/</loc></url>
+  <url><loc>https://trust.med/knowledge-base/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/knowledge-base/2d-data-matrix/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/knowledge-base/global-company-prefix-gcp/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/knowledge-base/global-trade-item-number-gtin/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/knowledge-base/national-drug-code-ndc/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
   <url><loc>https://trust.med/map/</loc></url>
   <url><loc>https://trust.med/map/companies/1worldsync/</loc></url>
   <url><loc>https://trust.med/map/companies/acctrue/</loc></url>
@@ -180,6 +235,9 @@
   <url><loc>https://trust.med/map/companies/zetes/</loc></url>
   <url><loc>https://trust.med/pricing/</loc></url>
   <url><loc>https://trust.med/privacy-policy/</loc></url>
+  <url><loc>https://trust.med/resources/fda-dscsa-letters/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/resources/how-to-use-pharmatech-map/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
+  <url><loc>https://trust.med/resources/pharmaceutical-traceability-software/</loc><lastmod>2026-12-08T12:00:00.000Z</lastmod></url>
   <url><loc>https://trust.med/resources/product-authentication-assessment/</loc></url>
   <url><loc>https://trust.med/terms-and-conditions/</loc></url>
 </urlset>

@@ -1,0 +1,18 @@
+// Editorial asset task. Requires pdfjs-dist and @napi-rs/canvas in FDA_COVER_TOOLS.
+// Cached FDA originals stay outside the public site; only cover thumbnails ship.
+const fs=require('node:fs'),path=require('node:path'),{pathToFileURL}=require('node:url'),{execFileSync}=require('node:child_process');
+const tools=process.env.FDA_COVER_TOOLS;if(!tools)throw Error('Set FDA_COVER_TOOLS to the rendering dependencies directory');
+const {createCanvas,DOMMatrix,ImageData,Path2D}=require(path.join(tools,'@napi-rs/canvas'));Object.assign(globalThis,{DOMMatrix,ImageData,Path2D});
+const base=path.resolve(__dirname,'../..'),records=require(path.join(base,'lib/content/fda-dscsa-documents.json'));
+const output=path.join(base,'src/assets/img/fda-library'),cache=process.env.FDA_COVER_CACHE||'/tmp/trustmed-fda-sources';fs.mkdirSync(output,{recursive:true});fs.mkdirSync(cache,{recursive:true});
+function wrap(ctx,text,x,y,width,line){let row='';for(const word of text.split(/\s+/)){const next=row?row+' '+word:word;if(ctx.measureText(next).width>width&&row){ctx.fillText(row,x,y);row=word;y+=line;}else row=next;}ctx.fillText(row,x,y);return y+line;}
+(async()=>{const pdfjs=await import(pathToFileURL(path.join(tools,'pdfjs-dist/legacy/build/pdf.mjs')).href);const manifest={};
+for(const record of records){
+ const canvas=createCanvas(800,1040),ctx=canvas.getContext('2d');ctx.fillStyle='#ffffff';ctx.fillRect(0,0,800,1040);
+ if(record.pdf){const file=path.join(cache,record.id+'.pdf');if(!fs.existsSync(file))execFileSync('curl',['--fail','--silent','--show-error','--location','--max-time','45',record.pdf,'-o',file]);const bytes=fs.readFileSync(file);if(bytes.subarray(0,5).toString()!=='%PDF-')throw Error('Invalid PDF: '+record.id);
+ const pdf=await pdfjs.getDocument({data:new Uint8Array(bytes),useSystemFonts:true,wasmUrl:path.join(tools,'pdfjs-dist/wasm/'),standardFontDataUrl:path.join(tools,'pdfjs-dist/standard_fonts/')}).promise;const page=await pdf.getPage(1),raw=page.getViewport({scale:1}),viewport=page.getViewport({scale:Math.min(800/raw.width,1040/raw.height)});await page.render({canvasContext:ctx,viewport,transform:[1,0,0,1,(800-viewport.width)/2,(1040-viewport.height)/2]}).promise;await pdf.cleanup();
+ }else{ctx.fillStyle='#344d5b';ctx.font='600 23px sans-serif';ctx.fillText('FDA.GOV  /  WEB REFERENCE',70,92);ctx.fillStyle='#1f303a';ctx.font='bold 42px serif';let y=wrap(ctx,record.title,70,190,660,53);ctx.fillStyle='#586871';ctx.font='24px sans-serif';y=wrap(ctx,record.date||'FDA web reference',70,y+38,660,34);ctx.fillStyle='#cbd4d9';ctx.fillRect(70,y+15,660,1);ctx.fillStyle='#34424b';ctx.font='28px serif';wrap(ctx,record.summary,70,y+80,660,41);ctx.fillStyle='#586871';ctx.font='22px sans-serif';ctx.fillText('Reference preview by Trust.med',70,932);ctx.fillText('Open the original on FDA.gov',70,970);}
+ const slug='fda-'+record.id+'-cover',src='/assets/img/fda-library/'+slug+'.webp';fs.writeFileSync(path.join(output,slug+'.webp'),canvas.toBuffer('image/webp',82));const small=createCanvas(400,520);small.getContext('2d').drawImage(canvas,0,0,400,520);fs.writeFileSync(path.join(output,slug+'-400.webp'),small.toBuffer('image/webp',80));
+ manifest[record.id]={src,small:src.replace('.webp','-400.webp'),width:800,height:1040,alt:(record.pdf?'First page of FDA document: ':'Reference preview for FDA web page: ')+record.title,caption:record.pdf?'Original PDF cover':'Web reference preview',source:record.pdf||record.url,generated:'2026-12-08'};console.log(record.id+': '+manifest[record.id].caption);
+}
+fs.writeFileSync(path.join(base,'lib/content/fda-document-covers.json'),JSON.stringify(manifest,null,2)+'\n');})().catch(error=>{console.error(error);process.exitCode=1});

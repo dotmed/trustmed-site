@@ -134,7 +134,13 @@ function buildEmbed() {
   }
 
   openButtons.forEach((btn) => {
-    btn.addEventListener("click", openModal);
+    btn.addEventListener("click", (event) => {
+      if (btn.tagName === "A") {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+      }
+      openModal();
+    });
   });
 
   closeButtons.forEach((btn) => {

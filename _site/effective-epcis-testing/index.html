@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NGTP6TW');</script>
+    <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+
+  <title>EPCIS Testing: Validation Workflow &amp; Test Matrix | Trust.med</title>
+  <meta
+    name="description"
+    content="Test EPCIS structure, identifiers, business rules, and partner acceptance with a practical test matrix and evidence-based acceptance criteria."
+  />
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="canonical" href="https://trust.med/effective-epcis-testing/">
+
+  <meta property="og:title" content="EPCIS testing: prove the workflow, not just the file">
+  <meta
+    property="og:description"
+    content="Test EPCIS structure, identifiers, business rules, and partner acceptance with a practical test matrix and evidence-based acceptance criteria."
+  >
+  <meta property="og:type" content="article">
+  
+  
+  <meta property="article:modified_time" content="2026-12-08T12:00:00.000Z">
+  <meta property="article:author" content="https://trust.med/">
+  <meta property="article:section" content="Data exchange &amp; interoperability">
+  
+  <meta property="og:url" content="https://trust.med/effective-epcis-testing/">
+  
+  <meta property="og:image" content="https://trust.med/assets/social/knowledge-effective-epcis-testing-45edf775515b.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="EPCIS testing: prove the workflow, not just the file">
+  <meta property="og:site_name" content="Trust.med">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EPCIS testing: prove the workflow, not just the file">
+  <meta
+    name="twitter:description"
+    content="Test EPCIS structure, identifiers, business rules, and partner acceptance with a practical test matrix and evidence-based acceptance criteria."
+  >
+  <meta name="twitter:image" content="https://trust.med/assets/social/knowledge-effective-epcis-testing-45edf775515b.png">
+  <meta name="twitter:image:alt" content="EPCIS testing: prove the workflow, not just the file">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://trust.med/#organization",
+    "name": "Trust.med",
+    "url": "https://trust.med",
+    "logo": "https://trust.med/assets/img/logo.svg",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "support@trust.med",
+      "contactType": "customer support"
+    }
+  }
+  </script>
+
+  
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://trust.med/#website","url":"https://trust.med/","name":"Trust.med","publisher":{"@id":"https://trust.med/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://trust.med/effective-epcis-testing/#webpage","url":"https://trust.med/effective-epcis-testing/","name":"EPCIS testing: prove the workflow, not just the file","description":"Test EPCIS structure, identifiers, business rules, and partner acceptance with a practical test matrix and evidence-based acceptance criteria.","inLanguage":"en","isPartOf":{"@id":"https://trust.med/#website"},"breadcrumb":{"@id":"https://trust.med/effective-epcis-testing/#breadcrumb"},"mainEntity":{"@id":"https://trust.med/effective-epcis-testing/#article"}},{"@type":"Article","@id":"https://trust.med/effective-epcis-testing/#article","url":"https://trust.med/effective-epcis-testing/","headline":"EPCIS testing: prove the workflow, not just the file","description":"Test EPCIS structure, identifiers, business rules, and partner acceptance with a practical test matrix and evidence-based acceptance criteria.","mainEntityOfPage":{"@id":"https://trust.med/effective-epcis-testing/#webpage"},"isPartOf":{"@id":"https://trust.med/knowledge-base/#webpage"},"inLanguage":"en","articleSection":"Data exchange & interoperability","author":{"@type":"Organization","@id":"https://trust.med/#organization","name":"Trust.med","url":"https://trust.med/"},"publisher":{"@id":"https://trust.med/#organization"},"dateModified":"2026-12-08T12:00:00.000Z","citation":[{"@type":"CreativeWork","name":"GS1: EPCIS 2.0.1 and CBV 2.0.0 artefacts","url":"https://ref.gs1.org/standards/epcis/artefacts"},{"@type":"CreativeWork","name":"GS1: EPCIS 2.0.1 JSON Schema (Draft 7)","url":"https://ref.gs1.org/standards/epcis/2.0.1/epcis-json-schema.json"},{"@type":"CreativeWork","name":"GS1: EPCIS standard, capture and query interfaces","url":"https://ref.gs1.org/standards/epcis/2.0.1/"},{"@type":"CreativeWork","name":"GS1: Core Business Vocabulary 2.0","url":"https://ref.gs1.org/standards/cbv/2.0.0/"}]},{"@type":"BreadcrumbList","@id":"https://trust.med/effective-epcis-testing/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://trust.med/"},{"@type":"ListItem","position":2,"name":"Knowledge base","item":"https://trust.med/knowledge-base/"}]}]}</script>
+  
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="/assets/css/shared.css">
+
+  <!-- Page CSS -->
+  
+  <link rel="stylesheet" href="/assets/css/knowledge.css">
+  
+
+  <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
+
+</head>
+
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NGTP6TW"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <aside class="tm-map-banner" aria-label="Discover the Pharmatech Map">
+  <div class="tm-shell tm-map-banner__link">
+    <span class="tm-map-banner__badge" aria-hidden="true">
+    <svg class="tm-map-banner__icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="m3 7 8-3 10 4 8-3v21l-8 3-10-4-8 3V7Z"/>
+      <path d="M11 4v21M21 8v21" opacity=".45"/>
+      <path d="m7 19 8-7 10 5"/>
+      <circle cx="7" cy="19" r="2" fill="#29231f"/>
+      <circle cx="15" cy="12" r="2.5" fill="#29231f"/>
+      <circle cx="25" cy="17" r="2" fill="#29231f"/>
+    </svg>
+    </span>
+    <span class="tm-map-banner__copy">
+      <strong>Pharmatech Map</strong>
+      <span>Find the companies and tools to power your supply chain.</span>
+    </span>
+    <div class="tm-map-banner__actions"><a href="/map/" class="tm-map-banner__cta">Explore the map <span aria-hidden="true">→</span></a><a href="/map/submit-company/" class="tm-map-banner__submit">Submit your company</a></div>
+  </div>
+</aside>
+
+
+  <header class="tm-topbar" id="tmTopbar">
+  <div class="tm-shell tm-topbar__inner">
+    <a href="/" class="tm-brand" aria-label="Trust.med home">
+      <svg
+        class="tm-logo-mark"
+        viewBox="0 0 220 40"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-label="Trust.med"
+      >
+        <text
+          x="0"
+          y="28"
+          font-family="Inter, Arial, Helvetica, sans-serif"
+          font-size="26"
+          font-weight="800"
+          letter-spacing="-0.04em"
+          fill="#111111"
+        >
+          Trust<tspan fill="#E4572E">.</tspan>med
+        </text>
+      </svg>
+    </a>
+
+    <button
+      class="tm-menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="tmMobileNav"
+      aria-label="Open menu"
+    >
+      <span class="tm-menu-toggle__line"></span>
+      <span class="tm-menu-toggle__line"></span>
+      <span class="tm-menu-toggle__line"></span>
+    </button>
+
+    <nav class="tm-nav" id="tmMobileNav" aria-label="Primary">
+      <a href="/" class="tm-nav__link tm-nav__link--section">Network</a>
+      <a href="/atlas/" class="tm-nav__link tm-nav__link--section">Atlas</a>
+      <a href="/pricing/" class="tm-nav__link tm-nav__link--section">Pricing</a>
+      <a href="/blog/" class="tm-nav__link tm-nav__link--section">Insights</a>
+      <a href="/map/" class="tm-nav__link tm-nav__link--map">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2Z M9 3v16 M15 5v16"/><path d="m6 10 3 2 6-3 3 2" stroke-dasharray="1 3"/></svg>
+        <span>Pharmatech Map</span>
+      </a>
+
+      <a
+        href="https://dashboard.trust.med"
+        class="tm-nav__link tm-nav__link--signin-mobile"
+        aria-label="Sign in to dashboard"
+        title="Sign in to Trust.med dashboard"
+      >
+        <svg class="tm-signin__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M10 17l5-5-5-5"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 12H3"/>
+        </svg>
+        <span>Sign In</span>
+      </a>
+    </nav>
+
+    <div class="tm-topbar__actions">
+      <a
+        href="https://dashboard.trust.med"
+        class="tm-signin"
+        aria-label="Sign in to dashboard"
+        title="Sign in to Trust.med dashboard"
+      >
+        <svg class="tm-signin__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M10 17l5-5-5-5"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 12H3"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+  <main>
+    <article class="kb">
+  <header class="kb-hero tm-shell tm-resource-grid">
+    <nav class="kb-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/knowledge-base/">Knowledge base</a></nav>
+    <p class="tm-kicker">Data exchange &amp; interoperability</p>
+    <h1>EPCIS testing: prove the workflow, not just the file</h1>
+    <p class="kb-deck">Test EPCIS structure, identifiers, business rules, and partner acceptance with a practical test matrix and evidence-based acceptance criteria.</p>
+    <p class="kb-meta">By Trust.med <span aria-hidden="true">·</span> Updated <time datetime="2026-12-08">December 8, 2026</time></p>
+    
+  </header>
+  <div class="tm-shell kb-grid">
+    <aside class="kb-sidebar">
+      <nav aria-label="On this page">
+        <h2>On this page</h2>
+        <ol><li><a href="#define-success">Define a useful pass</a></li><li><a href="#checked-examples">Separate validation layers</a></li><li><a href="#test-baseline">Prepare reproducible evidence</a></li><li><a href="#test-matrix">Use the test matrix</a></li><li><a href="#partner-testing">Test with a partner</a></li><li><a href="#release-review">Review release readiness</a></li><li><a href="#sources">Sources &amp; review</a></li></ol>
+      </nav>
+      <a class="kb-sidebar-link" href="/map/">Explore the Pharmatech Map</a>
+    </aside>
+    <div class="kb-prose">
+      
+      <h2 id="define-success">What should EPCIS testing prove?</h2>
+<p>An EPCIS test should state <strong>which layer passed, what evidence supports that result, and what remains untested</strong>. Parsing a file, satisfying a schema, matching a shipment, and completing a trading partner's workflow are different outcomes.</p>
+<p>Start with one business operation and its intended recipient. Write down the expected identifiers, site, event sequence, and receiving outcome. Then introduce one controlled fault at a time. This guide provides a starter test plan for that approach. For the underlying handoffs, read the <a href="/epcis-data-exchange/">EPCIS data exchange guide</a>.</p>
+<dl class="kb-event-reading">
+  <div><dt>Document structure</dt><dd>Can the file be parsed, and does it satisfy the selected schema with the intended validation settings?</dd></div>
+  <div><dt>Identifiers and context</dt><dd>Do the full object identifiers, locations, and business vocabulary agree with the intended shipment and confirmed master data?</dd></div>
+  <div><dt>Business sequence</dt><dd>Do the events describe the expected operation? Can the team explain missing, delayed, repeated, or corrected events?</dd></div>
+  <div><dt>Partner outcome</dt><dd>Can the intended recipient process the data, report an exception, and recover without creating duplicate business work?</dd></div>
+</dl>
+<p>The <a href="https://ref.gs1.org/standards/epcis/artefacts">GS1 artefacts directory</a> provides separate JSON Schema, XML XSD, and JSON-LD SHACL resources. Select the artefact for the document and version you actually exchange. Record the exact schema revision and validator configuration used in each test. JSON, XML, JSON-LD expansion, and SHACL checks have different scopes.</p>
+<h2 id="checked-examples">Separate structural validation from business acceptance</h2>
+<p>A schema can check document structure without establishing whether a destination belongs to the intended recipient or an object belongs to the expected shipment. Those questions need confirmed master data and business context.</p>
+<dl class="kb-event-reading">
+<div><dt>Missing required fields</dt><dd>Confirm that the selected schema rejects the missing field and reports its location. Preserve the actual validator output.</dd></div>
+<div><dt>Timestamp formats</dt><dd>Confirm that date-time validation is enabled and detects invalid dates. Record the validator's configuration, not just its name.</dd></div>
+<div><dt>Destination assignment</dt><dd>A structurally acceptable identifier still needs reconciliation with the intended destination and approved site master.</dd></div>
+<div><dt>Shipment membership</dt><dd>Compare the full object identifiers with the expected shipment. Correct field structure does not establish that the correct objects were supplied.</dd></div>
+</dl>
+<p>The <a href="https://ref.gs1.org/standards/epcis/2.0.1/epcis-json-schema.json">GS1 JSON Schema</a> uses the <code>date-time</code> format for timestamps. Include a controlled invalid-date test to establish whether your validator enforces it. Retain tool version, schema revision, enabled checks, and actual results. A pass covers only the checks performed.</p>
+<h2 id="test-baseline">Make the test reproducible</h2>
+<p>Build a small evidence package before execution. The input must be partner-approved test data, with an agreed recipient and environment. Keep production identifiers and confidential records out of shared test reports unless their use is explicitly authorized.</p>
+<ul>
+<li><strong>Input manifest:</strong> preserve the exact payload, a file hash, expected event set, master-data revision, and each controlled change.</li>
+<li><strong>Configuration:</strong> record application build, mapping revision, schema and vocabulary versions, partner profile, validator settings, and interface limits.</li>
+<li><strong>Acceptance contract:</strong> name the expected result at each stage and the person responsible for confirming it. Define timing limits with the partner rather than borrowing an arbitrary timeout.</li>
+<li><strong>Execution trail:</strong> record request, message, event, and capture references where available, plus actual responses and downstream records. Keep timestamps with their meanings.</li>
+</ul>
+<p>A file hash identifies the bytes used in a run. It is not a business-event identifier or proof that the content is correct. Preserve the original and transformed payloads separately when a mapping changes the document.</p>
+<h2 id="test-matrix">A starter matrix for the whole workflow</h2>
+<p>All 14 entries are planning prompts, not reported test results. Adapt them to the agreed interface contract. Use “not run,” “passed,” “failed,” or “blocked” for each execution, and keep the observed result separate from the expected result.</p>
+<p>Use the cases in groups: <a href="#T01">baseline and validation</a>, <a href="#T06">partner acceptance and recovery</a>, and <a href="#T09">history, access, and regression</a>. Mark a case not applicable only with a documented reason and reviewer.</p>
+<p id="matrix-scroll-help" class="kb-matrix-help">On smaller screens, scroll across the table to compare outcomes and evidence.</p>
+<div class="kb-table kb-epcis-matrix" tabindex="0" role="region" aria-label="EPCIS starter test matrix" aria-describedby="matrix-scroll-help">
+<table>
+<caption>14 proposed tests, with expected outcomes and evidence</caption>
+<colgroup><col class="kb-matrix-case"><col><col><col></colgroup>
+<thead><tr><th scope="col">Test case</th><th scope="col">Input / change</th><th scope="col">Expected outcome</th><th scope="col">Evidence</th></tr></thead>
+<tbody>
+<tr id="T01">
+<th scope="row"><a href="#T01">T01</a><strong>Baseline</strong><span>Test planning prompt, not run</span></th>
+<td>Use an approved baseline with confirmed shipment identifiers and destination master data.</td><td>The baseline satisfies the agreed schema, profile, business checks, and intended workflow. Record each result separately.</td><td>Baseline version, schema revision, validator settings, processing evidence, and business outcome.</td>
+</tr>
+<tr id="T02">
+<th scope="row"><a href="#T02">T02</a><strong>Required fields</strong><span>Test planning prompt, not run</span></th>
+<td>Remove eventTime from a controlled copy of the approved baseline.</td><td>Schema validation rejects the missing required eventTime field.</td><td>Error path and message; evidence of whether downstream processing was blocked.</td>
+</tr>
+<tr id="T03">
+<th scope="row"><a href="#T03">T03</a><strong>Calendar dates</strong><span>Test planning prompt, not run</span></th>
+<td>Introduce an invalid calendar date in a controlled copy of the baseline.</td><td>Date-time validation detects the invalid value under the recorded validator settings.</td><td>Validator version, format-check settings, input revision, and observed result.</td>
+</tr>
+<tr id="T04">
+<th scope="row"><a href="#T04">T04</a><strong>Destination mapping</strong><span>Test planning prompt, not run</span></th>
+<td>Use a structurally acceptable destination absent from the approved test site master.</td><td>The business validation identifies the unresolved destination even if structural validation passes.</td><td>Received destination, master-data revision, processing result, and exception owner.</td>
+</tr>
+<tr id="T05">
+<th scope="row"><a href="#T05">T05</a><strong>Shipment contents</strong><span>Test planning prompt, not run</span></th>
+<td>Change the object identifier set so it differs from the approved expected shipment.</td><td>The shipment comparison identifies the discrepancy even if structural validation passes.</td><td>Expected and received full identifier sets, comparison result, and discrepancy record.</td>
+</tr>
+<tr id="T06">
+<th scope="row"><a href="#T06">T06</a><strong>Partner acceptance</strong><span>Partner exercise, not run</span></th>
+<td>In the agreed sandbox, send an approved partner-specific payload, then a version with one agreed profile violation.</td><td>The baseline reaches the agreed business outcome. The negative case returns a traceable rejection at the expected stage.</td><td>Transport receipt, processing result, correlation references and partner confirmation.</td>
+</tr>
+<tr id="T07">
+<th scope="row"><a href="#T07">T07</a><strong>Uncertain response</strong><span>Partner exercise, not run</span></th>
+<td>In the sandbox, simulate a lost response after successful processing, then retry using the agreed duplicate-handling contract.</td><td>The retry produces no duplicate business operation. Record the contract-specific response; do not assume a universal status code.</td><td>Original and retry references, event identity and downstream operation counts.</td>
+</tr>
+<tr id="T08">
+<th scope="row"><a href="#T08">T08</a><strong>Exception replay</strong><span>Partner exercise, not run</span></th>
+<td>In the sandbox, resolve an approved test mapping issue and reprocess the retained message through the supported procedure.</td><td>The issue closes with the original evidence retained, the corrected mapping documented and no duplicate downstream work.</td><td>Before/after results, change approval, replay reference and receiving reconciliation.</td>
+</tr>
+<tr id="T09">
+<th scope="row"><a href="#T09">T09</a><strong>Delayed history</strong><span>Partner exercise, not run</span></th>
+<td>Deliver an approved relationship change after a later event has already arrived.</td><td>The application uses the relevant operation history, flags unresolved gaps, and reconciles the affected container view after the delayed event.</td><td>Source event times, arrival times, before/after membership, gap status, and reviewer.</td>
+</tr>
+<tr id="T10">
+<th scope="row"><a href="#T10">T10</a><strong>Event correction</strong><span>Partner exercise, not run</span></th>
+<td>Use the agreed sandbox correction mechanism for an erroneous event, including its error declaration and corrective events where applicable.</td><td>Consumers recognize the erroneous assertion and apply the supported correction without inventing a physical operation or retaining conflicting membership.</td><td>Original event, declaration, corrective references, capture results, affected consumer views, and reviewer.</td>
+</tr>
+<tr id="T11">
+<th scope="row"><a href="#T11">T11</a><strong>Query recovery</strong><span>Partner exercise, not run</span></th>
+<td>Retrieve an approved event set across multiple pages. Interrupt retrieval, resume it, and introduce an agreed late-recorded event.</td><td>The supported retrieval strategy finds the full expected set, including the late-recorded event, without duplicate downstream work.</td><td>Query and filters, authorization scope, pagination/resume references, expected and retrieved identifiers, and operation counts.</td>
+</tr>
+<tr id="T12">
+<th scope="row"><a href="#T12">T12</a><strong>Access controls</strong><span>Partner exercise, not run</span></th>
+<td>With explicit partner authorization, use a sandbox identity outside the permitted recipient or operation scope.</td><td>Access is denied at the agreed boundary, no restricted event content is disclosed, and the failed attempt can be traced.</td><td>Authorized test scope, identity role, redacted request/response, access logs, and confirmation of no business change.</td>
+</tr>
+<tr id="T13">
+<th scope="row"><a href="#T13">T13</a><strong>Partial capture</strong><span>Partner exercise, not run</span></th>
+<td>Submit an approved batch with one controlled invalid event using the supported capture failure policy.</td><td>The observed outcome matches rollback or partial-processing policy. Accepted and rejected events are distinguishable; recovery creates no duplicate work.</td><td>Batch manifest, failure policy, final capture result, per-event outcomes, replay selection, and downstream counts.</td>
+</tr>
+<tr id="T14">
+<th scope="row"><a href="#T14">T14</a><strong>Regression</strong><span>Partner exercise, not run</span></th>
+<td>Repeat the agreed baseline and relevant rejection/recovery cases after a schema, profile, mapping, or application revision.</td><td>Expected meanings and business outcomes remain correct. Any intended change has explicit acceptance and any regression blocks the affected scope.</td><td>Old/new revisions, changed requirements, selected cases, comparison results, approvals, and unresolved issues.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A deliberately invalid test passes only when the system detects the intended fault at the expected stage. A missing-field test that fails because authentication is broken has not demonstrated missing-field handling. Record it as blocked, resolve access, and rerun it.</p>
+<h2 id="partner-testing">Move from local checks to partner evidence</h2>
+<p>Before sending anything, agree a sandbox, test identifiers, permitted operations, profile revision, and escalation contact. Create partner-approved test payloads and preserve the baseline, controlled changes, and version history so results can be reproduced.</p>
+<p>Use the <a href="https://ref.gs1.org/standards/cbv/2.0.0/">Core Business Vocabulary</a> when reviewing business-step and disposition meanings. Add cases for the operations you actually perform, such as packing relationships, partial receipts, or corrections. Agree the expected sequence with the operations team; do not infer it from file arrival order alone.</p>
+<p>The <a href="https://ref.gs1.org/standards/epcis/2.0.1/">EPCIS standard</a> defines capture and query interfaces. Your test evidence should also cover the surrounding integration: correlate the sender's request with the receiver's processing result and the downstream business record. A transport acknowledgement alone does not prove that downstream work completed.</p>
+<p>When using <a href="/#network-diagram">Trust.med for EPCIS data exchange</a>, include the connected sending and receiving applications in the test scope so the result covers the complete business workflow.</p>
+<p>For a failed test, retain the original input, error details, correlation references, and relevant master-data version. Record the responsible owner and correction, then rerun both the failed case and a nearby successful case. For retries and replay, inspect downstream operation counts as well as responses.</p>
+<p>Close a test cycle with explicit unresolved items and their owners. A passing schema or integration test does not establish product authenticity, identifier assignment, or DSCSA compliance. Use the <a href="/dscsa-terms-and-definitions/">DSCSA reference</a> for regulatory terminology and your organization's review process for acceptance decisions.</p>
+<h2 id="release-review">Turn results into a release decision</h2>
+<p>The integration owner should assemble the evidence; the receiving operations owner should confirm that the resulting workflow is usable. Security and quality reviewers participate where the tested scope requires them. A green dashboard without traceable results is insufficient evidence for this review.</p>
+<div class="kb-table" tabindex="0" role="region" aria-label="Suggested EPCIS release review gates">
+<table>
+<caption>Suggested release gates to agree before testing</caption>
+<thead><tr><th scope="col">Gate</th><th scope="col">Evidence</th><th scope="col">Unresolved when</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="kb-table-short-label">Data accuracy</th><td>Baseline and intended rejection cases have reproducible results.</td><td>Only schema checks passed, or a failure occurred at the wrong stage.</td></tr>
+<tr><th scope="row" class="kb-table-short-label">Workflow</th><td>The receiver confirms the intended record and reconciles the relevant identifiers.</td><td>Delivery succeeded but downstream processing remains unverified.</td></tr>
+<tr><th scope="row" class="kb-table-short-label">Recovery</th><td>Retry, replay, correction, and applicable partial-failure cases show no duplicate business work.</td><td>Recovery requires an unexplained manual edit or loses the original evidence.</td></tr>
+<tr><th scope="row" class="kb-table-short-label">Limitations</th><td>Remaining issues have owners, due dates, accepted scope, and reviewer decisions.</td><td>A critical case is blocked, unrun, or outside the evidence supplied.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Record the accepted build and profile, decision, reviewers, unresolved items, and conditions that require retesting. Do not turn a blocked test into a pass to meet a release date. A limited release decision must identify its excluded operations and the person accepting that limitation.</p>
+<p>After a change, choose regression cases by impact: a site mapping affects destination acceptance; a query change affects completeness; a retry-policy change affects duplicate handling. Retain the previous baseline so the comparison is reviewable.</p>
+<p>Editorial owner: Trust.med. Review the schema version, partner profile, and test expectations whenever the integration changes.</p>
+
+      
+      <section class="kb-sources" id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources &amp; review</h2>
+        <p>Sources checked on December 8, 2026. Dates and formats are stated as of that review.</p>
+        <ul><li><a href="https://ref.gs1.org/standards/epcis/artefacts">GS1: EPCIS 2.0.1 and CBV 2.0.0 artefacts</a></li><li><a href="https://ref.gs1.org/standards/epcis/2.0.1/epcis-json-schema.json">GS1: EPCIS 2.0.1 JSON Schema (Draft 7)</a></li><li><a href="https://ref.gs1.org/standards/epcis/2.0.1/">GS1: EPCIS standard, capture and query interfaces</a></li><li><a href="https://ref.gs1.org/standards/cbv/2.0.0/">GS1: Core Business Vocabulary 2.0</a></li></ul>
+        <p>Found something that needs updating? <a href="/contact/">Contact Trust.med</a>.</p>
+      </section>
+      
+    </div>
+  </div>
+</article>
+
+  </main>
+
+    <footer class="tm-footer">
+  <div class="tm-shell tm-footer__inner">
+
+    <div class="tm-footer__grid">
+
+      <div class="tm-footer__brand">
+        <div class="tm-footer__logo">
+          <a href="/" aria-label="Trust.med home">
+            <svg
+              class="tm-logo-mark tm-logo-mark--footer"
+              viewBox="0 0 220 40"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Trust.med"
+            >
+              <text
+                x="0"
+                y="29"
+                dominant-baseline="middle"
+                alignment-baseline="middle"
+                font-family="Inter, Arial, Helvetica, sans-serif"
+                font-size="24"
+                font-weight="800"
+                letter-spacing="-0.04em"
+                fill="#111111"
+              >
+                Trust<tspan fill="#E4572E">.</tspan>med
+              </text>
+            </svg>
+          </a>
+        </div>
+
+        <p class="tm-footer__tagline">
+          Smart Supply Chain Infrastructure
+        </p>
+
+        <div class="tm-footer__social">
+  <a 
+    href="https://www.linkedin.com/company/trust-dot-med/" 
+    target="_blank" 
+    rel="noopener"
+    aria-label="Trust.med on LinkedIn"
+    class="tm-footer__social-link"
+  >
+    <img src="/assets/img/linkedin-in.png" width="26" height="22" alt="" aria-hidden="true">
+  </a>
+</div>
+
+        <div class="tm-footer__newsletter">
+          <p class="tm-footer__heading">The Connection</p>
+          <p class="tm-footer__newsletter-text">
+            A monthly briefing on pharma data, compliance, and the systems behind the supply chain.
+          </p>
+          <a class="tm-footer__subscribe" href="https://subscribe-forms.beehiiv.com/c71e074a-8a4a-48a4-8304-ddb800177d60" data-open-newsletter>Subscribe to the briefing</a>
+        </div>
+
+      </div>
+
+      <div class="tm-footer__nav">
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Platform</div>
+
+          <a href="/">Network</a>
+          <a href="/atlas/">Atlas</a>
+          <a href="/pricing">Pricing</a>
+          <a
+            href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"
+            class="tm-footer__link"
+            data-cal-link="dan-kraciun-mh1m2u/partner-introduction-meeting"
+            data-cal-namespace="partner-introduction-meeting"
+            data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+          >
+            Become a Partner
+          </a>
+
+        </div>
+
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Ecosystem</div>
+
+          <a href="/map/" class="tm-footer__partner">Pharmatech Map</a>
+          <a href="/map/submit-company/">Submit your company</a>
+          <a href="https://dashboard.trust.med">Sign In</a>
+
+          <div class="tm-footer__resource-group">
+            <div class="tm-footer__heading">Resources</div>
+            <a href="/blog">Insights</a>
+            <a href="/knowledge-base/">Knowledge base</a>
+            <a href="/dscsa-resources/">FDA DSCSA Document Library</a>
+          </div>
+
+        </div>
+
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Company</div>
+
+          <!--<a href="/customer-stories">Customer Stories</a>-->
+          <a href="/contact">Contact</a>
+          <a href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"
+             data-cal-link="dan-kraciun-mh1m2u/partner-introduction-meeting"
+             data-cal-namespace="partner-introduction-meeting"
+             data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a meeting</a>
+          <a href="/careers">Careers</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+    <div class="tm-footer__bottom">
+
+    <div class="tm-footer__copyright">
+      © 2026 Trust.med
+    </div>
+
+    <div class="tm-footer__legal">
+      (855)-630-0633
+    </div>
+
+    <div class="tm-footer__credit">
+      <a href="https://www.secondgen.com/" target="_blank" rel="noopener">
+        A Second Generation Company
+      </a>
+    </div>
+
+  </div>
+
+  </div>
+  </footer>
+
+
+  <!-- Shared JS -->
+  <script src="/assets/js/shared.js"></script>
+
+  <!-- Page JS -->
+  
+
+  <script type="text/javascript">
+  (function (C, A, L) {
+    let p = function (a, ar) { a.q.push(ar); };
+    let d = C.document;
+    C.Cal = C.Cal || function () {
+      let cal = C.Cal;
+      let ar = arguments;
+      if (!cal.loaded) {
+        cal.ns = {};
+        cal.q = cal.q || [];
+        d.head.appendChild(d.createElement("script")).src = A;
+        cal.loaded = true;
+      }
+      if (ar[0] === L) {
+        const api = function () { p(api, arguments); };
+        const namespace = ar[1];
+        api.q = api.q || [];
+        if (typeof namespace === "string") {
+          cal.ns[namespace] = cal.ns[namespace] || api;
+          p(cal.ns[namespace], ar);
+          p(cal, ["initNamespace", namespace]);
+        } else p(cal, ar);
+        return;
+      }
+      p(cal, ar);
+    };
+  })(window, "https://app.cal.com/embed/embed.js", "init");
+
+  // Keep booking anchors on the page while Cal opens its modal.
+  document.addEventListener("click", event => {
+    if (event.target.closest("a[data-cal-link]")) event.preventDefault();
+  });
+
+  Cal("init", "partner-introduction-meeting", {origin:"https://app.cal.com"});
+
+  Cal.ns["partner-introduction-meeting"]("ui", {"layout":"month_view"});
+</script>
+
+
+<div class="tm-modal" id="newsletter-modal" aria-hidden="true">
+  <div class="tm-modal__overlay" data-close-newsletter></div>
+
+  <div
+    class="tm-modal__content"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Subscribe to The Connection"
+  >
+    <button
+      class="tm-modal__close"
+      type="button"
+      aria-label="Close subscribe modal"
+      data-close-newsletter
+    >
+      &times;
+    </button>
+
+    <div class="tm-modal__mount" id="newsletter-modal-mount"></div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NGTP6TW');</script>
+    <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+
+  <title>Pharmaceutical Aggregation &amp; Exceptions: EPCIS Guide | Trust.med</title>
+  <meta
+    name="description"
+    content="Reconstruct EPCIS container membership, investigate partial shipments and late events, and distinguish physical disaggregation from corrections to erroneous records."
+  />
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="canonical" href="https://trust.med/aggregation-and-exceptions/">
+
+  <meta property="og:title" content="Aggregation and exceptions: follow what is inside the container">
+  <meta
+    property="og:description"
+    content="Reconstruct EPCIS container membership, investigate partial shipments and late events, and distinguish physical disaggregation from corrections to erroneous records."
+  >
+  <meta property="og:type" content="article">
+  
+  
+  <meta property="article:modified_time" content="2026-12-08T12:00:00.000Z">
+  <meta property="article:author" content="https://trust.med/">
+  <meta property="article:section" content="Traceability operations">
+  
+  <meta property="og:url" content="https://trust.med/aggregation-and-exceptions/">
+  
+  <meta property="og:image" content="https://trust.med/assets/social/knowledge-aggregation-and-exceptions-2b70f0e2099a.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Aggregation and exceptions: follow what is inside the container">
+  <meta property="og:site_name" content="Trust.med">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aggregation and exceptions: follow what is inside the container">
+  <meta
+    name="twitter:description"
+    content="Reconstruct EPCIS container membership, investigate partial shipments and late events, and distinguish physical disaggregation from corrections to erroneous records."
+  >
+  <meta name="twitter:image" content="https://trust.med/assets/social/knowledge-aggregation-and-exceptions-2b70f0e2099a.png">
+  <meta name="twitter:image:alt" content="Aggregation and exceptions: follow what is inside the container">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://trust.med/#organization",
+    "name": "Trust.med",
+    "url": "https://trust.med",
+    "logo": "https://trust.med/assets/img/logo.svg",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "support@trust.med",
+      "contactType": "customer support"
+    }
+  }
+  </script>
+
+  
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://trust.med/#website","url":"https://trust.med/","name":"Trust.med","publisher":{"@id":"https://trust.med/#organization"},"inLanguage":"en"},{"@type":"WebPage","@id":"https://trust.med/aggregation-and-exceptions/#webpage","url":"https://trust.med/aggregation-and-exceptions/","name":"Aggregation and exceptions: follow what is inside the container","description":"Reconstruct EPCIS container membership, investigate partial shipments and late events, and distinguish physical disaggregation from corrections to erroneous records.","inLanguage":"en","isPartOf":{"@id":"https://trust.med/#website"},"breadcrumb":{"@id":"https://trust.med/aggregation-and-exceptions/#breadcrumb"},"mainEntity":{"@id":"https://trust.med/aggregation-and-exceptions/#article"}},{"@type":"Article","@id":"https://trust.med/aggregation-and-exceptions/#article","url":"https://trust.med/aggregation-and-exceptions/","headline":"Aggregation and exceptions: follow what is inside the container","description":"Reconstruct EPCIS container membership, investigate partial shipments and late events, and distinguish physical disaggregation from corrections to erroneous records.","mainEntityOfPage":{"@id":"https://trust.med/aggregation-and-exceptions/#webpage"},"isPartOf":{"@id":"https://trust.med/knowledge-base/#webpage"},"inLanguage":"en","articleSection":"Traceability operations","author":{"@type":"Organization","@id":"https://trust.med/#organization","name":"Trust.med","url":"https://trust.med/"},"publisher":{"@id":"https://trust.med/#organization"},"dateModified":"2026-12-08T12:00:00.000Z","citation":[{"@type":"CreativeWork","name":"GS1: EPCIS 2.0.1 standard, AggregationEvent and error declarations","url":"https://ref.gs1.org/standards/epcis/2.0.1/"},{"@type":"CreativeWork","name":"GS1: EPCIS and CBV Implementation Guideline, sections 5.1 and 5.9","url":"https://ref.gs1.org/guidelines/epcis-cbv/"},{"@type":"CreativeWork","name":"GS1: Core Business Vocabulary 2.0, packing and unpacking","url":"https://ref.gs1.org/standards/cbv/2.0.0/"},{"@type":"CreativeWork","name":"GS1: EPCIS AggregationEvent linked data model","url":"https://ref.gs1.org/epcis/AggregationEvent"}],"image":"https://trust.med/assets/img/knowledge/epcis-aggregation-review.svg"},{"@type":"BreadcrumbList","@id":"https://trust.med/aggregation-and-exceptions/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://trust.med/"},{"@type":"ListItem","position":2,"name":"Knowledge base","item":"https://trust.med/knowledge-base/"}]}]}</script>
+  
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="/assets/css/shared.css">
+
+  <!-- Page CSS -->
+  
+  <link rel="stylesheet" href="/assets/css/knowledge.css">
+  
+
+  <script async src="https://subscribe-forms.beehiiv.com/embed.js"></script>
+
+</head>
+
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NGTP6TW"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <aside class="tm-map-banner" aria-label="Discover the Pharmatech Map">
+  <div class="tm-shell tm-map-banner__link">
+    <span class="tm-map-banner__badge" aria-hidden="true">
+    <svg class="tm-map-banner__icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="m3 7 8-3 10 4 8-3v21l-8 3-10-4-8 3V7Z"/>
+      <path d="M11 4v21M21 8v21" opacity=".45"/>
+      <path d="m7 19 8-7 10 5"/>
+      <circle cx="7" cy="19" r="2" fill="#29231f"/>
+      <circle cx="15" cy="12" r="2.5" fill="#29231f"/>
+      <circle cx="25" cy="17" r="2" fill="#29231f"/>
+    </svg>
+    </span>
+    <span class="tm-map-banner__copy">
+      <strong>Pharmatech Map</strong>
+      <span>Find the companies and tools to power your supply chain.</span>
+    </span>
+    <div class="tm-map-banner__actions"><a href="/map/" class="tm-map-banner__cta">Explore the map <span aria-hidden="true">→</span></a><a href="/map/submit-company/" class="tm-map-banner__submit">Submit your company</a></div>
+  </div>
+</aside>
+
+
+  <header class="tm-topbar" id="tmTopbar">
+  <div class="tm-shell tm-topbar__inner">
+    <a href="/" class="tm-brand" aria-label="Trust.med home">
+      <svg
+        class="tm-logo-mark"
+        viewBox="0 0 220 40"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-label="Trust.med"
+      >
+        <text
+          x="0"
+          y="28"
+          font-family="Inter, Arial, Helvetica, sans-serif"
+          font-size="26"
+          font-weight="800"
+          letter-spacing="-0.04em"
+          fill="#111111"
+        >
+          Trust<tspan fill="#E4572E">.</tspan>med
+        </text>
+      </svg>
+    </a>
+
+    <button
+      class="tm-menu-toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="tmMobileNav"
+      aria-label="Open menu"
+    >
+      <span class="tm-menu-toggle__line"></span>
+      <span class="tm-menu-toggle__line"></span>
+      <span class="tm-menu-toggle__line"></span>
+    </button>
+
+    <nav class="tm-nav" id="tmMobileNav" aria-label="Primary">
+      <a href="/" class="tm-nav__link tm-nav__link--section">Network</a>
+      <a href="/atlas/" class="tm-nav__link tm-nav__link--section">Atlas</a>
+      <a href="/pricing/" class="tm-nav__link tm-nav__link--section">Pricing</a>
+      <a href="/blog/" class="tm-nav__link tm-nav__link--section">Insights</a>
+      <a href="/map/" class="tm-nav__link tm-nav__link--map">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2Z M9 3v16 M15 5v16"/><path d="m6 10 3 2 6-3 3 2" stroke-dasharray="1 3"/></svg>
+        <span>Pharmatech Map</span>
+      </a>
+
+      <a
+        href="https://dashboard.trust.med"
+        class="tm-nav__link tm-nav__link--signin-mobile"
+        aria-label="Sign in to dashboard"
+        title="Sign in to Trust.med dashboard"
+      >
+        <svg class="tm-signin__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M10 17l5-5-5-5"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 12H3"/>
+        </svg>
+        <span>Sign In</span>
+      </a>
+    </nav>
+
+    <div class="tm-topbar__actions">
+      <a
+        href="https://dashboard.trust.med"
+        class="tm-signin"
+        aria-label="Sign in to dashboard"
+        title="Sign in to Trust.med dashboard"
+      >
+        <svg class="tm-signin__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M10 17l5-5-5-5"/>
+          <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            d="M15 12H3"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</header>
+
+
+  <main>
+    <article class="kb">
+  <header class="kb-hero tm-shell tm-resource-grid">
+    <nav class="kb-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/knowledge-base/">Knowledge base</a></nav>
+    <p class="tm-kicker">Traceability operations</p>
+    <h1>Aggregation and exceptions: follow what is inside the container</h1>
+    <p class="kb-deck">Reconstruct EPCIS container membership, investigate partial shipments and late events, and distinguish physical disaggregation from corrections to erroneous records.</p>
+    <p class="kb-meta">By Trust.med <span aria-hidden="true">·</span> Updated <time datetime="2026-12-08">December 8, 2026</time></p>
+    
+  </header>
+  <div class="tm-shell kb-grid">
+    <aside class="kb-sidebar">
+      <nav aria-label="On this page">
+        <h2>On this page</h2>
+        <ol><li><a href="#aggregation">What aggregation records</a></li><li><a href="#container-history">Follow the container history</a></li><li><a href="#partial-shipments">Partial shipments &amp; nested containers</a></li><li><a href="#missing-event">Find the missing relationship change</a></li><li><a href="#exceptions">Distinguish the exception</a></li><li><a href="#resolution">Document the resolution</a></li><li><a href="#sources">Sources &amp; review</a></li></ol>
+      </nav>
+      <a class="kb-sidebar-link" href="/map/">Explore the Pharmatech Map</a>
+    </aside>
+    <div class="kb-prose">
+      
+      <h2 id="aggregation">What does pharmaceutical aggregation record?</h2>
+<p>Aggregation records a physical parent-child relationship: identified packs placed inside an identified container, or identified cases placed on a pallet. It lets a system connect an outer handling unit with the objects inside it. That relationship must change when the physical contents change.</p>
+<p>This differs from a product's packaging configuration. The defined quantity of packs in a case describes a trade-item configuration. “This particular shipping container holds these particular serialized packs” describes an aggregation. The <a href="/knowledge-base/global-trade-item-number-gtin/">GTIN packaging guide</a> explains the first distinction; this article follows the second.</p>
+<p>In the <a href="https://ref.gs1.org/epcis/AggregationEvent">EPCIS AggregationEvent model</a>, the parent and child identifiers identify the objects involved. The action describes whether children were added, removed, or observed in an aggregation. A shipping event for a parent does not, by itself, supply a verified inventory of its children.</p>
+<p>The <a href="https://ref.gs1.org/guidelines/epcis-cbv/">GS1 implementation guideline, section 5.1</a>, explains inference from aggregation history. A reader interpreting an outer-container event needs the relevant packing information and changes to the relationship. An old packing record is insufficient when contents have since changed.</p>
+<h2 id="container-history">Reconstruct the container relationship history</h2>
+<figure class="kb-technical-figure">
+<div class="kb-diagram-scroll" tabindex="0" role="region" aria-label="Technical diagram, scroll horizontally on narrow screens">
+<img src="/assets/img/knowledge/epcis-aggregation-review.svg" alt="Pallet contains case, case contains serialized packs. Removing a case from a pallet differs from removing a pack from a case." width="640" height="330" loading="lazy" decoding="async" style="width:100%;height:auto">
+</div>
+<figcaption>Conceptual containment only, not a shipment record or a prescribed pack count. Each relationship has its own history.</figcaption>
+</figure>
+<p>Start with the actual parent identifier, relevant child identifiers, and the operation time under review. Retrieve the applicable relationship history and corrections before inferring contents from an outer-container scan.</p>
+<dl class="kb-event-reading">
+<div><dt>ADD</dt><dd>Establishes the specified aggregation relationships. Retain the parent, children, event time, and business context.</dd></div>
+<div><dt>DELETE</dt><dd>Removes aggregation relationships according to the event's scope. It does not destroy the products or erase their identities. Inspect the complete event before deciding which relationships changed.</dd></div>
+<div><dt>OBSERVE</dt><dd>Records an observation without establishing or removing the relationships. It does not replace missing relationship-change evidence.</dd></div>
+</dl>
+<p>The <a href="https://ref.gs1.org/standards/epcis/2.0.1/">EPCIS standard</a> defines these actions. The <a href="https://ref.gs1.org/standards/cbv/2.0.0/">Core Business Vocabulary</a> supplies business-step meanings such as packing and unpacking. Interpret the action and business context together.</p>
+<h3>Read the full removal scope</h3>
+<p>In an AggregationEvent with <code>DELETE</code>, named children are removed from the parent. If both <code>childEPCs</code> and <code>childQuantityList</code> are empty, <strong>all children are disaggregated</strong>. Treating an empty child list as “nothing changed” can leave an incorrect container inventory. This rule is defined in <a href="https://ref.gs1.org/standards/epcis/2.0.1/">GS1 EPCIS section 7.4.3</a>.</p>
+<p>When reviewing a serialized-pack workflow, distinguish an explicit instance list from class-level quantities. A quantity alone cannot identify the individual serials. Record whether your conclusion is supported at instance or class level; do not manufacture a serial list to fill a gap.</p>
+<h2 id="partial-shipments">Partial shipments and nested containers</h2>
+<p>A shipment split and a physical unpacking operation answer different questions. First establish whether the container's contents actually changed. Shipping an intact handling unit as part of a larger order does not itself establish disaggregation. Removing objects from that unit does require the relationship history to reflect what actually happened.</p>
+<p>For a nested hierarchy, review each relevant edge: pallet to case, then case to pack. Evidence that a case left a pallet does not mean the packs left that case. Likewise, a pack's absence from one case is not evidence that it entered another. Obtain the source evidence for each changed relationship.</p>
+<p>Use this investigation sequence for partial shipments:</p>
+<ol>
+<li><strong>Fix the scope.</strong> Identify the shipment reference, parent, packaging level, and operation time being reviewed.</li>
+<li><strong>Separate quantities from instances.</strong> Compare expected quantities and complete instance identifiers independently. Equal counts can conceal different objects.</li>
+<li><strong>Follow only supported relationships.</strong> Apply relevant additions, removals, and corrections at each nesting level. Investigate conflicting membership or circular relationships.</li>
+<li><strong>State the remaining uncertainty.</strong> Identify the exact relationship or interval that lacks evidence. An incomplete trace should remain visibly incomplete.</li>
+</ol>
+<p>These are suggested reconciliation controls, not additional EPCIS event types. Use the <a href="/epcis-data-exchange/">exchange guide</a> to investigate where missing history stopped moving.</p>
+<h2 id="missing-event">Locate a missing relationship change</h2>
+<p>A difference between expected contents and physical observations can reflect a physical discrepancy, incomplete data, or incorrect processing. The disagreement alone does not identify the cause.</p>
+<h3>Compare the evidence at each handoff</h3>
+<p>Preserve source events, exchanged messages, receiver processing results, and receiving observations. Establish whether the relevant change exists at the source, was made available through the agreed exchange, and was applied downstream. An omitted message, rejected message, and incorrect relationship calculation need different corrections.</p>
+<p>Moving the relevant EPCIS events between partners is part of <a href="/#network-diagram">Trust.med’s data-exchange role</a>. Reconciliation still needs the source history and evidence of how the receiving application processed it.</p>
+<h3>Reconstruct the relationship at the operation time</h3>
+<p>Compare event times with receipt and processing times. A late-arriving event can describe an earlier physical change. Use the applicable history and corrections rather than treating message arrival order as physical operation order.</p>
+<p>Do not create a new physical-movement record merely to make two screens agree. Establish the supported history and correction first. The <a href="/epcis-data-exchange/#investigation">EPCIS exchange guide</a> separates delivery from downstream processing.</p>
+<h2 id="exceptions">Similar symptoms can require different responses</h2>
+<p>The following are suggested investigation questions. Use your organization's procedures to determine disposition, escalation, and release.</p>
+<dl class="kb-event-reading">
+  <div><dt>The relationship change is missing</dt><dd>Find the source event and the exchange and processing evidence. If the record is accurate but unavailable downstream, resolve that handoff through the supported recovery process.</dd></div>
+  <div><dt>The pack appears in two containers</dt><dd>Check whether an old relationship was removed, whether identifiers were mapped correctly, and whether a repeated or erroneous event was applied. For a direct case-to-pack relationship, investigate conflicting simultaneous membership. Nested pallet-to-case relationships need to be interpreted at their own level.</dd></div>
+  <div><dt>The recorded removal names the wrong pack</dt><dd>Compare the scan and handling evidence with the event. A correctable data error is different from a later physical movement. Do not invent another unpacking operation to conceal an earlier incorrect record.</dd></div>
+  <div><dt>A scan does not match the expected contents</dt><dd>Confirm the identifier and packaging level, then compare the physical observation with the relevant relationship history. Keep both a physical discrepancy and a data discrepancy open until evidence resolves them.</dd></div>
+</dl>
+<p>EPCIS provides error declarations for erroneous event assertions. A genuine later disaggregation uses the appropriate relationship-change event; correcting an event that was wrong when recorded uses the supported correction mechanism. Review the <a href="https://ref.gs1.org/guidelines/epcis-cbv/">GS1 guideline's error-handling section 5.9</a> and your partner profile before applying a correction. Preserve the original evidence and make the correction visible to affected consumers.</p>
+<h3>Deliver corrections as a coherent history</h3>
+<p>The <a href="https://ref.gs1.org/guidelines/epcis-cbv/">GS1 guideline, section 5.9.5</a>, recommends capturing an error declaration and associated corrective events together. A consumer that sees a correction without the declaration can retain contradictory assertions.</p>
+<p>Agree who can issue the correction, how affected recipients receive it, and how their derived container view is rebuilt. Retain the original record and its correction relationship. Verify that the corrected view changes only the intended scope, including any downstream inference from the parent. Test this with <a href="/effective-epcis-testing/#T10">matrix case T10</a>.</p>
+<h2 id="resolution">Close the issue with a supported relationship history</h2>
+<p>Record the parent and disputed child identifiers, relevant source events, confirmed cause, approved recovery action, and resulting relationship history. Reconcile that history with physical receiving evidence and document any unresolved scope.</p>
+<p>Before closure, confirm that the recovery has not created duplicate downstream work or changed unrelated container relationships. Record who reviewed the result and any remaining limits. A successful data correction is evidence for the operational review, not automatic authorization to release product.</p>
+<p>When testing an integration, plan checks for a complete history, a missing removal, a wrong-child removal, and a delayed message. The <a href="/effective-epcis-testing/">EPCIS testing guide and matrix</a> explain how to distinguish expected results from observed outcomes. Record actual results from the system under test; the investigation guidance here is not a completed test or a certification.</p>
+<p>Editorial owner: Trust.med. This is an operational explanation, not a determination of DSCSA obligations. For regulatory terminology and current policy context, see the <a href="/dscsa-terms-and-definitions/">DSCSA reference</a> and <a href="/dscsa-timeline/">timeline</a>.</p>
+
+      
+      <section class="kb-sources" id="sources" aria-labelledby="sources-title">
+        <h2 id="sources-title">Sources &amp; review</h2>
+        <p>Sources checked on December 8, 2026. Dates and formats are stated as of that review.</p>
+        <ul><li><a href="https://ref.gs1.org/standards/epcis/2.0.1/">GS1: EPCIS 2.0.1 standard, AggregationEvent and error declarations</a></li><li><a href="https://ref.gs1.org/guidelines/epcis-cbv/">GS1: EPCIS and CBV Implementation Guideline, sections 5.1 and 5.9</a></li><li><a href="https://ref.gs1.org/standards/cbv/2.0.0/">GS1: Core Business Vocabulary 2.0, packing and unpacking</a></li><li><a href="https://ref.gs1.org/epcis/AggregationEvent">GS1: EPCIS AggregationEvent linked data model</a></li></ul>
+        <p>Found something that needs updating? <a href="/contact/">Contact Trust.med</a>.</p>
+      </section>
+      
+    </div>
+  </div>
+</article>
+
+  </main>
+
+    <footer class="tm-footer">
+  <div class="tm-shell tm-footer__inner">
+
+    <div class="tm-footer__grid">
+
+      <div class="tm-footer__brand">
+        <div class="tm-footer__logo">
+          <a href="/" aria-label="Trust.med home">
+            <svg
+              class="tm-logo-mark tm-logo-mark--footer"
+              viewBox="0 0 220 40"
+              xmlns="http://www.w3.org/2000/svg"
+              role="img"
+              aria-label="Trust.med"
+            >
+              <text
+                x="0"
+                y="29"
+                dominant-baseline="middle"
+                alignment-baseline="middle"
+                font-family="Inter, Arial, Helvetica, sans-serif"
+                font-size="24"
+                font-weight="800"
+                letter-spacing="-0.04em"
+                fill="#111111"
+              >
+                Trust<tspan fill="#E4572E">.</tspan>med
+              </text>
+            </svg>
+          </a>
+        </div>
+
+        <p class="tm-footer__tagline">
+          Smart Supply Chain Infrastructure
+        </p>
+
+        <div class="tm-footer__social">
+  <a 
+    href="https://www.linkedin.com/company/trust-dot-med/" 
+    target="_blank" 
+    rel="noopener"
+    aria-label="Trust.med on LinkedIn"
+    class="tm-footer__social-link"
+  >
+    <img src="/assets/img/linkedin-in.png" width="26" height="22" alt="" aria-hidden="true">
+  </a>
+</div>
+
+        <div class="tm-footer__newsletter">
+          <p class="tm-footer__heading">The Connection</p>
+          <p class="tm-footer__newsletter-text">
+            A monthly briefing on pharma data, compliance, and the systems behind the supply chain.
+          </p>
+          <a class="tm-footer__subscribe" href="https://subscribe-forms.beehiiv.com/c71e074a-8a4a-48a4-8304-ddb800177d60" data-open-newsletter>Subscribe to the briefing</a>
+        </div>
+
+      </div>
+
+      <div class="tm-footer__nav">
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Platform</div>
+
+          <a href="/">Network</a>
+          <a href="/atlas/">Atlas</a>
+          <a href="/pricing">Pricing</a>
+          <a
+            href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"
+            class="tm-footer__link"
+            data-cal-link="dan-kraciun-mh1m2u/partner-introduction-meeting"
+            data-cal-namespace="partner-introduction-meeting"
+            data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
+          >
+            Become a Partner
+          </a>
+
+        </div>
+
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Ecosystem</div>
+
+          <a href="/map/" class="tm-footer__partner">Pharmatech Map</a>
+          <a href="/map/submit-company/">Submit your company</a>
+          <a href="https://dashboard.trust.med">Sign In</a>
+
+          <div class="tm-footer__resource-group">
+            <div class="tm-footer__heading">Resources</div>
+            <a href="/blog">Insights</a>
+            <a href="/knowledge-base/">Knowledge base</a>
+            <a href="/dscsa-resources/">FDA DSCSA Document Library</a>
+          </div>
+
+        </div>
+
+        <div class="tm-footer__column">
+
+          <div class="tm-footer__heading">Company</div>
+
+          <!--<a href="/customer-stories">Customer Stories</a>-->
+          <a href="/contact">Contact</a>
+          <a href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"
+             data-cal-link="dan-kraciun-mh1m2u/partner-introduction-meeting"
+             data-cal-namespace="partner-introduction-meeting"
+             data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'>Book a meeting</a>
+          <a href="/careers">Careers</a>
+          <a href="/privacy-policy">Privacy Policy</a>
+          <a href="/terms-and-conditions">Terms and Conditions</a>
+
+        </div>
+
+
+      </div>
+
+    </div>
+
+    <div class="tm-footer__bottom">
+
+    <div class="tm-footer__copyright">
+      © 2026 Trust.med
+    </div>
+
+    <div class="tm-footer__legal">
+      (855)-630-0633
+    </div>
+
+    <div class="tm-footer__credit">
+      <a href="https://www.secondgen.com/" target="_blank" rel="noopener">
+        A Second Generation Company
+      </a>
+    </div>
+
+  </div>
+
+  </div>
+  </footer>
+
+
+  <!-- Shared JS -->
+  <script src="/assets/js/shared.js"></script>
+
+  <!-- Page JS -->
+  
+
+  <script type="text/javascript">
+  (function (C, A, L) {
+    let p = function (a, ar) { a.q.push(ar); };
+    let d = C.document;
+    C.Cal = C.Cal || function () {
+      let cal = C.Cal;
+      let ar = arguments;
+      if (!cal.loaded) {
+        cal.ns = {};
+        cal.q = cal.q || [];
+        d.head.appendChild(d.createElement("script")).src = A;
+        cal.loaded = true;
+      }
+      if (ar[0] === L) {
+        const api = function () { p(api, arguments); };
+        const namespace = ar[1];
+        api.q = api.q || [];
+        if (typeof namespace === "string") {
+          cal.ns[namespace] = cal.ns[namespace] || api;
+          p(cal.ns[namespace], ar);
+          p(cal, ["initNamespace", namespace]);
+        } else p(cal, ar);
+        return;
+      }
+      p(cal, ar);
+    };
+  })(window, "https://app.cal.com/embed/embed.js", "init");
+
+  // Keep booking anchors on the page while Cal opens its modal.
+  document.addEventListener("click", event => {
+    if (event.target.closest("a[data-cal-link]")) event.preventDefault();
+  });
+
+  Cal("init", "partner-introduction-meeting", {origin:"https://app.cal.com"});
+
+  Cal.ns["partner-introduction-meeting"]("ui", {"layout":"month_view"});
+</script>
+
+
+<div class="tm-modal" id="newsletter-modal" aria-hidden="true">
+  <div class="tm-modal__overlay" data-close-newsletter></div>
+
+  <div
+    class="tm-modal__content"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Subscribe to The Connection"
+  >
+    <button
+      class="tm-modal__close"
+      type="button"
+      aria-label="Close subscribe modal"
+      data-close-newsletter
+    >
+      &times;
+    </button>
+
+    <div class="tm-modal__mount" id="newsletter-modal-mount"></div>
+  </div>
+</div>
+
+</body>
+</html>

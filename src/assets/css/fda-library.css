@@ -1,0 +1,60 @@
+.fda-library { max-width: 1160px; padding-top: 2rem; padding-bottom: 5rem; color: #252b30; }
+.fda-library [hidden] { display: none !important; }
+.fda-breadcrumb { font-size: .9rem; color: #555e65; margin-bottom: 2.5rem; }
+.fda-header .tm-kicker { display:inline-block; margin:0 0 .65rem; padding:.35rem .6rem; background:#edf1f3; border-radius:4px; color:#465b68; font-size:.8125rem; letter-spacing:.06em; line-height:1.4; }
+.fda-header h1 { font-size: clamp(2.3rem,4.5vw,3.4rem); font-weight:650; line-height:1.14; letter-spacing:-.035em; max-width:900px; margin:.3rem 0 1.1rem; text-wrap:balance; }
+.fda-deck { font-size:1.125rem; line-height:1.75; max-width:780px; color:#4b5a64; }
+.fda-reviewed { font-size:.875rem; line-height:1.8; color:#52616b; margin-top:1.4rem; }
+.fda-reviewed a { text-underline-offset:4px; text-decoration-color:#aab7bf; }
+.fda-tabs { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; margin: 1.7rem 0 2rem; border-bottom: 1px solid #dce2e6; }
+.fda-tabs a { padding: .8rem 0; text-decoration: none; color: #35464e; }
+.fda-tabs a[aria-current] { font-weight: 700; border-bottom: 2px solid #35464e; }
+.fda-filters { padding: 1.5rem; border: 1px solid #cbd5db; border-radius: 8px; background: #f1f5f6; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin-bottom: 1rem; }
+.fda-filters label { display: block; font-size: .9rem; font-weight: 650; margin-bottom: .4rem; }
+.fda-filters input,.fda-filters select { width: 100%; min-width: 0; min-height: 46px; padding: .65rem .8rem; background: #fff; border: 1px solid #aebdc6; border-radius: 4px; font: inherit; color: #25363f; }
+.fda-filters select { appearance: none; padding-right: 2rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%2335464e' stroke-width='2'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .75rem center; }
+.fda-filter-footer { grid-column: 1 / -1; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.fda-filter-footer p { margin:0; font-size:.95rem; }
+.fda-filter-footer button { border:1px solid #899ca8; border-radius:4px; background:#fff; padding:.6rem .9rem; cursor:pointer; font:inherit; color:#25363f; }
+.fda-documents { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.5rem; margin-top:1.5rem; align-items:stretch; }
+.fda-document { display:flex; flex-direction:column; min-width:0; padding:0; border:1px solid #d4dde2; border-radius:10px; background:#fff; overflow:hidden; scroll-margin-top:100px; box-shadow:0 3px 12px rgb(25 46 58 / 5%); }
+.fda-document-preview { margin:0; padding:1.5rem 1.5rem .8rem; background:#eaf0f2; border-bottom:1px solid #d4dde2; text-align:center; }
+.fda-document-preview a { display:block; width:180px; max-width:100%; margin:auto; }
+.fda-document-preview img { display:block; width:100%; height:auto; background:#fff; box-shadow:0 4px 14px rgb(25 46 58 / 17%); }
+.fda-document-preview figcaption { margin-top:.9rem; color:#53636c; font-size:.8125rem; }
+.fda-document-body { display:flex; flex-direction:column; flex:1; padding:1.35rem; min-width:0; }
+.fda-document-date { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem; font-size:.875rem; font-weight:600; line-height:1.5; margin-bottom:.8rem; }
+.fda-format { display:block; margin:0; color:#607079; font-size:.85rem; font-weight:400; }
+.fda-document-labels { display:flex; flex-wrap:wrap; gap:.45rem; }
+.fda-document-labels span { font-size:.875rem; padding:.25rem .5rem; border-radius:3px; background:#edf1f3; color:#394b55; }
+.fda-document h2 { font-size:1.4rem; line-height:1.35; margin:.75rem 0; letter-spacing:-.015em; }
+.fda-document h2 a { color:#253c48; text-decoration:none; }
+.fda-document h2 a:hover { text-decoration:underline; }
+.fda-document p { font-size:1rem; line-height:1.65; margin:.65rem 0; }
+.fda-document .fda-roles { font-size:.88rem; color:#4e606b; }
+.fda-document .fda-document-note { font-size:.95rem; color:#4c5961; }
+.fda-document-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.7rem 1.3rem; margin-top:auto; padding-top:1.1rem; font-size:.95rem; }
+.fda-primary-link { font-weight:700; }
+.fda-document:target { background:#f2f6f7; outline:1px solid #b2c1c9; outline-offset:8px; }
+.fda-coverage { margin-top:3rem; padding:2rem; border-radius:8px; background:#f1f5f6; scroll-margin-top:100px; }
+.fda-coverage h2 { font-size:1.6rem; margin:0 0 1rem; }
+.fda-coverage h3 { font-size:1.1rem; margin:1.5rem 0 .5rem; }
+.fda-coverage p { max-width:900px; line-height:1.75; }
+.fda-empty { padding:2rem; background:#f1f5f6; }
+.fda-library a:focus-visible,.fda-library input:focus-visible,.fda-library select:focus-visible,.fda-library button:focus-visible { outline:3px solid #4a6b85; outline-offset:3px; }
+.fda-sr-only { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; }
+@media(max-width:950px) { .fda-documents { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) { .fda-documents { grid-template-columns:1fr; } }
+@media(max-width:700px) { .fda-filters { grid-template-columns:repeat(2,minmax(0,1fr)); padding:1rem; } .fda-search { grid-column:1/-1; }  .fda-document-date { display:flex; gap:1rem; align-items:baseline; } .fda-format { margin:0; } .fda-coverage { padding:1.2rem; } }
+@media(max-width:400px) { .fda-filters { grid-template-columns:1fr; } .fda-header h1 { font-size:2.3rem; } }
+@media print { .fda-filters,.fda-tabs,.fda-copy-link { display:none !important; } .fda-documents { display:block; } .fda-document { margin-bottom:1rem; } .fda-document-preview { display:none; } .fda-document { break-inside:avoid; } .fda-document-actions a { overflow-wrap:anywhere; } }
+
+.fda-copy-link { padding: .35rem 0; border: 0; background: transparent; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
+.fda-copy-link:disabled { cursor: wait; }
+.fda-copy-fallback { flex-basis: 100%; }
+.fda-copy-fallback label { display: block; font-weight: 600; margin-bottom: .3rem; }
+.fda-copy-fallback input { width: 100%; min-width: 0; padding: .65rem; border: 1px solid #aebdc6; border-radius: 4px; font: inherit; }
+
+.fda-document-context { margin:.65rem 0; font-size:.95rem; }
+.fda-document-context summary { cursor:pointer; color:#344d5b; font-weight:600; padding:.3rem 0; }
+.fda-document-context summary:focus-visible { outline:3px solid #4a6b85; outline-offset:3px; }

@@ -6,7 +6,9 @@
     "dev": "npx @11ty/eleventy --serve",
     "build": "npx @11ty/eleventy",
     "test:social": "node scripts/check-social-cards.cjs",
-    "preview:social": "node scripts/preview-social-cards.cjs"
+    "preview:social": "node scripts/preview-social-cards.cjs",
+    "test:resource-seo": "node --test tests/seo/resource-seo.test.cjs",
+    "check:resource-seo": "node scripts/check-resource-seo.cjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.6"

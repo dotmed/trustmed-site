@@ -1,0 +1,402 @@
+{
+  "small-dispensers-2026": {
+    "src": "/assets/img/fda-library/fda-small-dispensers-2026-cover.webp",
+    "small": "/assets/img/fda-library/fda-small-dispensers-2026-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Small business dispenser exemptions, 2026",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/194424/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "connected-partners-2024": {
+    "src": "/assets/img/fda-library/fda-connected-partners-2024-cover.webp",
+    "small": "/assets/img/fda-library/fda-connected-partners-2024-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Exemptions for certain connected trading partners",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/182584/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "small-dispensers-2024": {
+    "src": "/assets/img/fda-library/fda-small-dispensers-2024-cover.webp",
+    "small": "/assets/img/fda-library/fda-small-dispensers-2024-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Small business dispenser exemptions, clarified 2024 letter",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/179256/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "covid-products-2023": {
+    "src": "/assets/img/fda-library/fda-covid-products-2023-cover.webp",
+    "small": "/assets/img/fda-library/fda-covid-products-2023-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Exemptions for covered COVID-19 products",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/168035/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "enhanced-security": {
+    "src": "/assets/img/fda-library/fda-enhanced-security-cover.webp",
+    "small": "/assets/img/fda-library/fda-enhanced-security-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Enhanced drug distribution security at the package level",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/171666/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "verification": {
+    "src": "/assets/img/fda-library/fda-verification-cover.webp",
+    "small": "/assets/img/fda-library/fda-verification-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Verification systems for certain prescription drugs",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/117950/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "exchange-standards": {
+    "src": "/assets/img/fda-library/fda-exchange-standards-cover.webp",
+    "small": "/assets/img/fda-library/fda-exchange-standards-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Standards for interoperable exchange of tracing information",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/171796/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "suspect-definitions": {
+    "src": "/assets/img/fda-library/fda-suspect-definitions-cover.webp",
+    "small": "/assets/img/fda-library/fda-suspect-definitions-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Definitions of suspect product and illegitimate product",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/111468/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "product-identifiers": {
+    "src": "/assets/img/fda-library/fda-product-identifiers-cover.webp",
+    "small": "/assets/img/fda-library/fda-product-identifiers-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Product identifiers under DSCSA: questions and answers",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/116304/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "suspect-notification": {
+    "src": "/assets/img/fda-library/fda-suspect-notification-cover.webp",
+    "small": "/assets/img/fda-library/fda-suspect-notification-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Identification of suspect product and notification",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/88790/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "trading-partners-draft": {
+    "src": "/assets/img/fda-library/fda-trading-partners-draft-cover.webp",
+    "small": "/assets/img/fda-library/fda-trading-partners-draft-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Identifying trading partners under DSCSA",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/159621/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "weer-guidance": {
+    "src": "/assets/img/fda-library/fda-weer-guidance-cover.webp",
+    "small": "/assets/img/fda-library/fda-weer-guidance-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Waivers, exceptions, and exemptions: request process",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/waivers-exceptions-and-exemptions-requirements-section-582-federal-food-drug-and-cosmetic-act",
+    "generated": "2026-12-08"
+  },
+  "stabilization-2023": {
+    "src": "/assets/img/fda-library/fda-stabilization-2023-cover.webp",
+    "small": "/assets/img/fda-library/fda-stabilization-2023-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Enhanced-security compliance policies, 2023",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/171592/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "pure-indulgence": {
+    "src": "/assets/img/fda-library/fda-pure-indulgence-cover.webp",
+    "small": "/assets/img/fda-library/fda-pure-indulgence-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Pure Indulgence Aesthetics: warning letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/pure-indulgence-aesthetics-723267-04012026",
+    "generated": "2026-12-08"
+  },
+  "sterling": {
+    "src": "/assets/img/fda-library/fda-sterling-cover.webp",
+    "small": "/assets/img/fda-library/fda-sterling-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Sterling Distributors: warning letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/sterling-distributors-706508-06052025",
+    "generated": "2026-12-08"
+  },
+  "safe-chain": {
+    "src": "/assets/img/fda-library/fda-safe-chain-cover.webp",
+    "small": "/assets/img/fda-library/fda-safe-chain-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Safe Chain Solutions, LLC: warning letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/safe-chain-solutions-llc-636044-06082023",
+    "generated": "2026-12-08"
+  },
+  "mckesson": {
+    "src": "/assets/img/fda-library/fda-mckesson-cover.webp",
+    "small": "/assets/img/fda-library/fda-mckesson-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: McKesson Corporation Headquarters: warning letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mckesson-corporation-headquarters-2719-565854-02072019",
+    "generated": "2026-12-08"
+  },
+  "medisourcerx": {
+    "src": "/assets/img/fda-library/fda-medisourcerx-cover.webp",
+    "small": "/assets/img/fda-library/fda-medisourcerx-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: MedisourceRx: warning letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medisourcerx-717970-12122025",
+    "generated": "2026-12-08"
+  },
+  "rc-outsourcing": {
+    "src": "/assets/img/fda-library/fda-rc-outsourcing-cover.webp",
+    "small": "/assets/img/fda-library/fda-rc-outsourcing-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: RC Outsourcing, LLC: warning letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/rc-outsourcing-llc-722877-03202026",
+    "generated": "2026-12-08"
+  },
+  "apollo": {
+    "src": "/assets/img/fda-library/fda-apollo-cover.webp",
+    "small": "/assets/img/fda-library/fda-apollo-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Apollo Care, LLC: warning letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/apollo-care-llc-715955-02022026",
+    "generated": "2026-12-08"
+  },
+  "exela": {
+    "src": "/assets/img/fda-library/fda-exela-cover.webp",
+    "small": "/assets/img/fda-library/fda-exela-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Exela Pharma Sciences, LLC: warning letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/exela-pharma-sciences-llc-709859-07022025",
+    "generated": "2026-12-08"
+  },
+  "leesar-2025": {
+    "src": "/assets/img/fda-library/fda-leesar-2025-cover.webp",
+    "small": "/assets/img/fda-library/fda-leesar-2025-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: LeeSar, Inc.: untitled letter",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/191720/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "molecular": {
+    "src": "/assets/img/fda-library/fda-molecular-cover.webp",
+    "small": "/assets/img/fda-library/fda-molecular-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Molecular PharmaGroup LLC: untitled letter",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/193965/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "wedgewood": {
+    "src": "/assets/img/fda-library/fda-wedgewood-cover.webp",
+    "small": "/assets/img/fda-library/fda-wedgewood-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Wedgewood Pharmacy: untitled letter",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/178598/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "notification-instructions": {
+    "src": "/assets/img/fda-library/fda-notification-instructions-cover.webp",
+    "small": "/assets/img/fda-library/fda-notification-instructions-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Notify FDA of illegitimate products",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/notify-fda-illegitimate-products",
+    "generated": "2026-12-08"
+  },
+  "exemption-summary": {
+    "src": "/assets/img/fda-library/fda-exemption-summary-cover.webp",
+    "small": "/assets/img/fda-library/fda-exemption-summary-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Current FDA exemption summary",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/exemptions-under-drug-supply-chain-security-act",
+    "generated": "2026-12-08"
+  },
+  "grandfathering-2018": {
+    "src": "/assets/img/fda-library/fda-grandfathering-2018-cover.webp",
+    "small": "/assets/img/fda-library/fda-grandfathering-2018-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Grandfathering policy for product without a product identifier",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/109591/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "first-responders-2017": {
+    "src": "/assets/img/fda-library/fda-first-responders-2017-cover.webp",
+    "small": "/assets/img/fda-library/fda-first-responders-2017-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Transactions with first responders: compliance policy",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/96584/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "section-585": {
+    "src": "/assets/img/fda-library/fda-section-585-cover.webp",
+    "small": "/assets/img/fda-library/fda-section-585-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Product tracing and section 585: questions and answers",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/89954/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "returns-policy-2023": {
+    "src": "/assets/img/fda-library/fda-returns-policy-2023-cover.webp",
+    "small": "/assets/img/fda-library/fda-returns-policy-2023-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Saleable returns and dispenser verification: compliance policies",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/171677/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "annual-reporting-qa-draft": {
+    "src": "/assets/img/fda-library/fda-annual-reporting-qa-draft-cover.webp",
+    "small": "/assets/img/fda-library/fda-annual-reporting-qa-draft-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Annual reporting by wholesale distributors and 3PLs: questions and answers",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/102639/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "annual-reporting-2014-draft": {
+    "src": "/assets/img/fda-library/fda-annual-reporting-2014-draft-cover.webp",
+    "small": "/assets/img/fda-library/fda-annual-reporting-2014-draft-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: DSCSA implementation: annual reporting by wholesale distributors and 3PLs",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/90442/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "dispenser-tracing-2015": {
+    "src": "/assets/img/fda-library/fda-dispenser-tracing-2015-cover.webp",
+    "small": "/assets/img/fda-library/fda-dispenser-tracing-2015-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Dispenser product tracing: revised compliance policy",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/92650/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "product-tracing-2014": {
+    "src": "/assets/img/fda-library/fda-product-tracing-2014-cover.webp",
+    "small": "/assets/img/fda-library/fda-product-tracing-2014-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Product tracing requirements: initial compliance policy",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/90397/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "naloxone-2022": {
+    "src": "/assets/img/fda-library/fda-naloxone-2022-cover.webp",
+    "small": "/assets/img/fda-library/fda-naloxone-2022-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: FDA-approved naloxone distribution during the opioid public health emergency",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/exemption-and-exclusion-certain-requirements-drug-supply-chain-security-act-distribution-fda",
+    "generated": "2026-12-08"
+  },
+  "annual-licensure-reporting": {
+    "src": "/assets/img/fda-library/fda-annual-licensure-reporting-cover.webp",
+    "small": "/assets/img/fda-library/fda-annual-licensure-reporting-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Annual licensure reporting and FDA reporting database",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/annual-licensure-reporting-wholesale-drug-distributors-and-third-party-logistics-providers",
+    "generated": "2026-12-08"
+  },
+  "mckesson-closeout": {
+    "src": "/assets/img/fda-library/fda-mckesson-closeout-cover.webp",
+    "small": "/assets/img/fda-library/fda-mckesson-closeout-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: McKesson Corporation Headquarters: closeout letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/mckesson-corporation-headquarters-565854-05092024",
+    "generated": "2026-12-08"
+  },
+  "safe-chain-closeout": {
+    "src": "/assets/img/fda-library/fda-safe-chain-closeout-cover.webp",
+    "small": "/assets/img/fda-library/fda-safe-chain-closeout-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "Reference preview for FDA web page: Safe Chain Solutions, LLC: closeout letter",
+    "caption": "Web reference preview",
+    "source": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/safe-chain-solutions-llc-636044-03102025",
+    "generated": "2026-12-08"
+  },
+  "staq-ohio": {
+    "src": "/assets/img/fda-library/fda-staq-ohio-cover.webp",
+    "small": "/assets/img/fda-library/fda-staq-ohio-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: STAQ Pharma of Ohio, LLC: untitled letter",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/191721/download?attachment=",
+    "generated": "2026-12-08"
+  },
+  "brookfield": {
+    "src": "/assets/img/fda-library/fda-brookfield-cover.webp",
+    "small": "/assets/img/fda-library/fda-brookfield-cover-400.webp",
+    "width": 800,
+    "height": 1040,
+    "alt": "First page of FDA document: Brookfield Medical Surgical Supply, Inc.: untitled letter",
+    "caption": "Original PDF cover",
+    "source": "https://www.fda.gov/media/183392/download?attachment=",
+    "generated": "2026-12-08"
+  }
+}

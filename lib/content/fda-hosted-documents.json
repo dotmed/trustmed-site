@@ -1,0 +1,177 @@
+{
+  "small-dispensers-2026": {
+    "url": "/assets/downloads/fda/small-dispensers-2026.pdf",
+    "source": "https://www.fda.gov/media/194424/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 331269,
+    "sha256": "12308a58d1a10cd1eacd93da0fd39309cc575cb37a6e58c2bc34aee3334809b9"
+  },
+  "connected-partners-2024": {
+    "url": "/assets/downloads/fda/connected-partners-2024.pdf",
+    "source": "https://www.fda.gov/media/182584/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 309998,
+    "sha256": "7eff8dabaa6a4b2b36bb6e0a7584e9e8c0271d2f4ea7039e99b08dffb90d59c2"
+  },
+  "small-dispensers-2024": {
+    "url": "/assets/downloads/fda/small-dispensers-2024.pdf",
+    "source": "https://www.fda.gov/media/179256/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 321074,
+    "sha256": "8a2ba4cf779da230e63be4d49150093bd9fc9522ffb9af30c2c2ce6fd40be0bf"
+  },
+  "covid-products-2023": {
+    "url": "/assets/downloads/fda/covid-products-2023.pdf",
+    "source": "https://www.fda.gov/media/168035/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 331150,
+    "sha256": "f49a06fddb0cfdd0e4f8d6226f0f0490c4fe0336a3bf4a29eba95d6ba11af6d1"
+  },
+  "enhanced-security": {
+    "url": "/assets/downloads/fda/enhanced-security.pdf",
+    "source": "https://www.fda.gov/media/171666/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 440841,
+    "sha256": "c96f32d76184f2601711a1ea5740bd48428a6b3305f442394bdc053219b9cf41"
+  },
+  "verification": {
+    "url": "/assets/downloads/fda/verification.pdf",
+    "source": "https://www.fda.gov/media/117950/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 362635,
+    "sha256": "73a07af22744a72001c9871f863c3430671195e81a2774205e530f66806b4510"
+  },
+  "exchange-standards": {
+    "url": "/assets/downloads/fda/exchange-standards.pdf",
+    "source": "https://www.fda.gov/media/171796/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 242831,
+    "sha256": "fe5c46a6121758e17badc0b82d9dd452489e62941b8068d797ee06d5f082d6b5"
+  },
+  "suspect-definitions": {
+    "url": "/assets/downloads/fda/suspect-definitions.pdf",
+    "source": "https://www.fda.gov/media/111468/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 245784,
+    "sha256": "15e9d1f76c1aaf11c1cc99abcb6535a686be7d5bf2b06c74addd377621477e63"
+  },
+  "product-identifiers": {
+    "url": "/assets/downloads/fda/product-identifiers.pdf",
+    "source": "https://www.fda.gov/media/116304/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 221547,
+    "sha256": "d0a9bbf4248457885cc17e5a141054d98933a33e8920f005d2e46717438f5711"
+  },
+  "suspect-notification": {
+    "url": "/assets/downloads/fda/suspect-notification.pdf",
+    "source": "https://www.fda.gov/media/88790/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 378069,
+    "sha256": "0dd68de9d41be69d318bd0c93fc9aef3c02a6784f97cf1b35977fdeffe98586e"
+  },
+  "trading-partners-draft": {
+    "url": "/assets/downloads/fda/trading-partners-draft.pdf",
+    "source": "https://www.fda.gov/media/159621/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 316380,
+    "sha256": "fc40e887e4fe22a6769f9bbc79f6a18d93daa4531cf209f5569e1a269b53d8d9"
+  },
+  "stabilization-2023": {
+    "url": "/assets/downloads/fda/stabilization-2023.pdf",
+    "source": "https://www.fda.gov/media/171592/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 265841,
+    "sha256": "9583dbd6c7c20972cd328f7ae90b7f3438ced377e4d41069db9290ce3460c2fe"
+  },
+  "leesar-2025": {
+    "url": "/assets/downloads/fda/leesar-2025.pdf",
+    "source": "https://www.fda.gov/media/191720/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 771876,
+    "sha256": "03610aac86f9c4fdd8f34006f180e9c5b2612cc69f4946acf7b036293ffab33c"
+  },
+  "molecular": {
+    "url": "/assets/downloads/fda/molecular.pdf",
+    "source": "https://www.fda.gov/media/193965/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 878454,
+    "sha256": "a58872c0aa31d133158f11e0a97199b0882255d8a7259977f59aa8a72aa0b234"
+  },
+  "wedgewood": {
+    "url": "/assets/downloads/fda/wedgewood.pdf",
+    "source": "https://www.fda.gov/media/178598/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 549062,
+    "sha256": "027821ce1fb91dc6aed73de8b889bcd7dd62c4616bf3807a23455766182a849b"
+  },
+  "grandfathering-2018": {
+    "url": "/assets/downloads/fda/grandfathering-2018.pdf",
+    "source": "https://www.fda.gov/media/109591/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 326668,
+    "sha256": "235a981acafb4598d6aaa2b07fbc9a3e00b57e1171a7de620796ba5bb6ad5b87"
+  },
+  "first-responders-2017": {
+    "url": "/assets/downloads/fda/first-responders-2017.pdf",
+    "source": "https://www.fda.gov/media/96584/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 90644,
+    "sha256": "ff7bef3afd1026bfc43715eb800f4ebe394225a4e87c1de778473144d7d18979"
+  },
+  "section-585": {
+    "url": "/assets/downloads/fda/section-585.pdf",
+    "source": "https://www.fda.gov/media/89954/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 147761,
+    "sha256": "b577b47b49b110b722654ed4afadbcdfb190fb7387a4f525ad6fff02a7fb008a"
+  },
+  "returns-policy-2023": {
+    "url": "/assets/downloads/fda/returns-policy-2023.pdf",
+    "source": "https://www.fda.gov/media/171677/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 247812,
+    "sha256": "cde4b92ae814cee263ab9de5256e0a3b84bc23d1d6926ca2adc9139af5f4d9e1"
+  },
+  "annual-reporting-qa-draft": {
+    "url": "/assets/downloads/fda/annual-reporting-qa-draft.pdf",
+    "source": "https://www.fda.gov/media/102639/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 114113,
+    "sha256": "c6486ada320596f4f02f6a233e94dcb091b94649fa086a5cf4b387cfb4f56497"
+  },
+  "annual-reporting-2014-draft": {
+    "url": "/assets/downloads/fda/annual-reporting-2014-draft.pdf",
+    "source": "https://www.fda.gov/media/90442/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 96433,
+    "sha256": "10dacf2a66f6ed8530653e2dce9bc4f122b82bb076795a3bee5acfca75f714c0"
+  },
+  "dispenser-tracing-2015": {
+    "url": "/assets/downloads/fda/dispenser-tracing-2015.pdf",
+    "source": "https://www.fda.gov/media/92650/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 56073,
+    "sha256": "25f87f702a20fa48e8484942280223a24f5eec569aca70c99d02ba23fb36489e"
+  },
+  "product-tracing-2014": {
+    "url": "/assets/downloads/fda/product-tracing-2014.pdf",
+    "source": "https://www.fda.gov/media/90397/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 57095,
+    "sha256": "b29f80dd505ea18960f630a74fd32667626d255ea7eb787268f31032060a1f08"
+  },
+  "staq-ohio": {
+    "url": "/assets/downloads/fda/staq-ohio.pdf",
+    "source": "https://www.fda.gov/media/191721/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 732215,
+    "sha256": "e2ab998b6a65cc7a25d854cb7c47854703410f17223ccf1146898aa541cbf181"
+  },
+  "brookfield": {
+    "url": "/assets/downloads/fda/brookfield.pdf",
+    "source": "https://www.fda.gov/media/183392/download?attachment=",
+    "retrieved": "2026-12-08",
+    "bytes": 216976,
+    "sha256": "8aaca11dd412ce55520e705974dbdc94c2285522677c0c04dccd295f191aa739"
+  }
+}

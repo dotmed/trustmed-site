@@ -1,0 +1,442 @@
+{
+  "small-dispensers-2026": {
+    "purpose": "Use this letter to assess the scope of the 2026 small-business-dispenser relief before changing a compliance plan. Eligibility and covered obligations should be reviewed separately.",
+    "questions": [
+      "Check the owning company and employee-count reference date against the letter, rather than relying on the size of an individual pharmacy.",
+      "Identify the provisions covered for the dispenser and any trading partners. Keep the letter with the eligibility evidence supporting your decision."
+    ],
+    "related": [
+      "small-dispensers-2024",
+      "exemption-summary"
+    ]
+  },
+  "small-dispensers-2024": {
+    "purpose": "Use this revision to understand the earlier small-dispenser relief and distinguish it from the later 2026 letter.",
+    "questions": [
+      "Match a historical transaction to the period and eligibility conditions stated in this version.",
+      "For a present-day decision, read the later letter independently. Do not assume that eligibility carries forward unchanged."
+    ],
+    "related": [
+      "small-dispensers-2026"
+    ]
+  },
+  "connected-partners-2024": {
+    "purpose": "Use this letter when reconstructing the transition periods for connected trading partners. Its role-specific dates make the recipient category important.",
+    "questions": [
+      "Locate the deadline for the role you are reviewing, rather than treating the letter as one industry-wide date.",
+      "Separate the connectivity and eligibility conditions from the list of provisions covered. Record which supported the historical decision."
+    ],
+    "related": [
+      "stabilization-2023",
+      "small-dispensers-2026"
+    ]
+  },
+  "covid-products-2023": {
+    "purpose": "Use this letter to examine a covered product and its introduction date. A general statement that the public health emergency ended does not resolve the scope of this product-specific relief.",
+    "questions": [
+      "Identify the product and the evidence of when it entered interstate commerce.",
+      "Read the duration language alongside the product expiry date and the specific exempted provisions."
+    ],
+    "related": [
+      "exemption-summary",
+      "weer-guidance"
+    ]
+  },
+  "enhanced-security": {
+    "purpose": "Use this guidance when defining the package-level information and system behavior needed across a trading-partner connection.",
+    "questions": [
+      "Compare the discussion of aggregation and discrepancies with the data your systems actually receive.",
+      "Identify which questions concern the exchange format and which concern operational handling after information arrives."
+    ],
+    "related": [
+      "exchange-standards",
+      "verification",
+      "stabilization-2023"
+    ]
+  },
+  "verification": {
+    "purpose": "Use this guidance to distinguish verification requests, suspect-product investigations, notifications, and saleable-return handling.",
+    "questions": [
+      "Locate the scenario and trading-partner role before translating the guidance into a procedure.",
+      "Trace how a request becomes an investigation or notification in your workflow, and identify the records retained at each step."
+    ],
+    "related": [
+      "suspect-definitions",
+      "suspect-notification",
+      "returns-policy-2023"
+    ]
+  },
+  "exchange-standards": {
+    "purpose": "Use this guidance when reviewing the standards behind an electronic tracing connection or writing requirements for an exchange service.",
+    "questions": [
+      "Compare the standards discussed here with the format, identifiers, and interfaces proposed by your partner.",
+      "Keep technical message acceptance separate from the question of whether the exchange supports the required business process."
+    ],
+    "related": [
+      "enhanced-security",
+      "product-identifiers"
+    ]
+  },
+  "suspect-definitions": {
+    "purpose": "Use this reference to keep the terms suspect product and illegitimate product distinct in an investigation procedure.",
+    "questions": [
+      "Compare the facts being assessed with the applicable definition instead of treating the two terms as interchangeable.",
+      "Then consult the investigation and notification guidance for the actions associated with the determination."
+    ],
+    "related": [
+      "verification",
+      "suspect-notification"
+    ]
+  },
+  "product-identifiers": {
+    "purpose": "Use this question-and-answer document when reviewing package markings or investigating a mismatch between printed identifiers and electronic data.",
+    "questions": [
+      "Locate the question relevant to the product, packaging level, and identifier format under review.",
+      "Compare the labeling discussion with the actual package and the electronic record, preserving leading zeros during the review."
+    ],
+    "related": [
+      "grandfathering-2018",
+      "exchange-standards"
+    ]
+  },
+  "suspect-notification": {
+    "purpose": "Use this guidance to connect suspect-product identification with the notification process, rather than treating submission as a standalone administrative task.",
+    "questions": [
+      "Review the scenarios against the facts of the investigation and the affected trading-partner roles.",
+      "Use the FDA submission instructions for the current reporting route after reviewing the notification discussion."
+    ],
+    "related": [
+      "notification-instructions",
+      "suspect-definitions",
+      "verification"
+    ]
+  },
+  "trading-partners-draft": {
+    "purpose": "Use this draft to understand FDA’s proposed interpretation of trading-partner categories and distribution arrangements.",
+    "questions": [
+      "Locate the distribution scenario that resembles the arrangement under review, including who takes ownership and who handles product.",
+      "Keep proposed interpretations distinct from adopted requirements when documenting a business decision."
+    ],
+    "related": [
+      "annual-licensure-reporting",
+      "section-585"
+    ]
+  },
+  "weer-guidance": {
+    "purpose": "Use this guidance to understand the request process for waivers, exceptions, and exemptions. A request-process document is different from a letter granting specific relief.",
+    "questions": [
+      "Identify which form of relief the proposed request concerns and the supporting information discussed by FDA.",
+      "Check the exemption register for an applicable existing letter before treating the process guidance as the source of relief itself."
+    ],
+    "related": [
+      "exemption-summary",
+      "small-dispensers-2026"
+    ]
+  },
+  "stabilization-2023": {
+    "purpose": "Use this document to separate the ended stabilization period from the treatment of qualifying product already introduced into commerce.",
+    "questions": [
+      "Read the product-specific section separately from the general implementation period.",
+      "Document the relevant product dates and conditions before citing the policy in a historical review."
+    ],
+    "related": [
+      "enhanced-security",
+      "connected-partners-2024"
+    ]
+  },
+  "grandfathering-2018": {
+    "purpose": "Use this guidance when the absence of a product identifier may relate to older packaged or repackaged inventory.",
+    "questions": [
+      "Establish the packaging or repackaging date using available records before considering the grandfathering conditions.",
+      "Check which transaction-related requirements are addressed; do not interpret grandfathering as removal of every trading-partner responsibility."
+    ],
+    "related": [
+      "product-identifiers",
+      "verification"
+    ]
+  },
+  "first-responders-2017": {
+    "purpose": "Use this policy when reviewing a transaction involving first responders and the trading partners supplying them.",
+    "questions": [
+      "Check the document’s description of first responders against the recipient and distribution arrangement.",
+      "Identify the particular transaction and requirements covered before extending the policy to another setting."
+    ],
+    "related": [
+      "naloxone-2022",
+      "weer-guidance"
+    ]
+  },
+  "section-585": {
+    "purpose": "Use these questions and answers when a state or local tracing requirement is being compared with the federal DSCSA framework.",
+    "questions": [
+      "Identify the specific tracing requirement being compared and read the corresponding discussion of uniform national policy.",
+      "Keep the preemption question separate from the operational work needed to meet applicable federal obligations."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "annual-licensure-reporting"
+    ]
+  },
+  "returns-policy-2023": {
+    "purpose": "Use this revision to understand the historical enforcement period for saleable-return and dispenser verification requirements.",
+    "questions": [
+      "Distinguish the wholesale saleable-return scenario from dispenser investigations before reading the applicable policy.",
+      "Record the end date stated in this revision. Use the verification guidance to review the underlying process separately."
+    ],
+    "related": [
+      "verification",
+      "stabilization-2023"
+    ]
+  },
+  "annual-reporting-qa-draft": {
+    "purpose": "Use these draft questions and answers to explore reporting scenarios for wholesale distributors and third-party logistics providers.",
+    "questions": [
+      "Identify the reporting entity and licensing information involved in the question you are reviewing.",
+      "For the actual submission route, use the FDA reporting page and keep the draft status visible in any citation."
+    ],
+    "related": [
+      "annual-licensure-reporting",
+      "annual-reporting-2014-draft"
+    ]
+  },
+  "annual-reporting-2014-draft": {
+    "purpose": "Use this initial draft when tracing the development of annual reporting guidance under DSCSA.",
+    "questions": [
+      "Keep its December 2014 draft date with any excerpt used in a historical review.",
+      "Compare the implementation discussion with the later draft questions and answers and the FDA reporting instructions."
+    ],
+    "related": [
+      "annual-reporting-qa-draft",
+      "annual-licensure-reporting"
+    ]
+  },
+  "dispenser-tracing-2015": {
+    "purpose": "Use this revised policy to examine historical dispenser receipt and recordkeeping during the initial implementation period.",
+    "questions": [
+      "Identify whether the transaction involved receiving tracing information or providing it to a subsequent owner.",
+      "Keep the ended compliance period distinct from the ongoing investigation and trading-partner questions addressed elsewhere."
+    ],
+    "related": [
+      "product-tracing-2014",
+      "verification"
+    ]
+  },
+  "product-tracing-2014": {
+    "purpose": "Use this initial policy to understand the early transition for providing and capturing tracing information.",
+    "questions": [
+      "Match the historical transaction date and trading-partner role to the scope described in the policy.",
+      "Avoid using the ended implementation period as the basis for a present-day exception."
+    ],
+    "related": [
+      "dispenser-tracing-2015",
+      "exchange-standards"
+    ]
+  },
+  "naloxone-2022": {
+    "purpose": "Use this guidance for the specific distribution scenarios involving FDA-approved naloxone described in the document.",
+    "questions": [
+      "Review the product, distribution arrangement, and public-health-emergency conditions together.",
+      "Distinguish the exemption and exclusion discussed here from other relief that may apply to a trading partner."
+    ],
+    "related": [
+      "first-responders-2017",
+      "weer-guidance"
+    ]
+  },
+  "annual-licensure-reporting": {
+    "purpose": "Use this FDA page to reach annual reporting instructions and the database of reported information.",
+    "questions": [
+      "Use the submission and database links for their separate purposes: reporting information and researching an entity.",
+      "If evaluating a trading partner, record the state licensing evidence separately from the fact that an entity appears in FDA’s reporting data."
+    ],
+    "related": [
+      "annual-reporting-qa-draft",
+      "trading-partners-draft"
+    ]
+  },
+  "notification-instructions": {
+    "purpose": "Use this FDA page to find the submission route for reporting illegitimate products after reviewing the relevant investigation and notification guidance.",
+    "questions": [
+      "Confirm the current FDA platform or form instructions before preparing a submission.",
+      "Keep the reporting step connected to the investigation record and any partner communications relevant to the incident."
+    ],
+    "related": [
+      "suspect-notification",
+      "verification"
+    ]
+  },
+  "exemption-summary": {
+    "purpose": "Use this page as a starting point for locating applicable relief, then read the underlying letter or guidance for the actual conditions.",
+    "questions": [
+      "Follow the relevant source document and compare its dates, eligibility criteria, and covered provisions with the situation being reviewed.",
+      "Retain the dated source used for the decision rather than relying only on a changing summary page."
+    ],
+    "related": [
+      "small-dispensers-2026",
+      "weer-guidance"
+    ]
+  },
+  "pure-indulgence": {
+    "purpose": "Read this letter for FDA’s discussion of authorized trading partners and product identification in a dispenser setting.",
+    "questions": [
+      "Locate the section 582(d) discussion and distinguish it from the letter’s other inspection findings.",
+      "Compare the purchasing and identification issues with your own supplier review process without treating the historical letter as a statement of the recipient’s current status."
+    ],
+    "related": [
+      "product-identifiers",
+      "verification"
+    ]
+  },
+  "sterling": {
+    "purpose": "Read this letter for the relationship between licensing, tracing requests, and suspect or illegitimate product handling.",
+    "questions": [
+      "Follow the cited sections 503(e) and 582(c) to distinguish licensing issues from verification and investigation issues.",
+      "Use the questions raised by the letter to review how a tracing request is assigned, documented, and answered."
+    ],
+    "related": [
+      "annual-licensure-reporting",
+      "verification"
+    ]
+  },
+  "safe-chain": {
+    "purpose": "Read the warning together with the later closeout so that FDA’s original findings and subsequent evaluation are kept in view.",
+    "questions": [
+      "Review the discussion of verification systems, investigation records, and notifications as separate operational responsibilities.",
+      "Open the March 2025 closeout before drawing a conclusion from the historical warning alone."
+    ],
+    "related": [
+      "safe-chain-closeout",
+      "verification"
+    ]
+  },
+  "mckesson": {
+    "purpose": "Read this warning with its later closeout when examining the relationship between quarantine, investigation, and response records.",
+    "questions": [
+      "Locate the section 582(c)(4) discussion and identify the process and recordkeeping questions raised by FDA.",
+      "Read the May 2024 closeout alongside the warning; neither document alone establishes a universal current compliance finding."
+    ],
+    "related": [
+      "mckesson-closeout",
+      "verification"
+    ]
+  },
+  "mckesson-closeout": {
+    "purpose": "Read this closeout alongside the original warning to understand the sequence of FDA correspondence for this recipient.",
+    "questions": [
+      "Match the referenced warning date and CMS number to the original letter.",
+      "Distinguish FDA’s evaluation of the corrective actions from its statement about future assessment of their adequacy and sustainability."
+    ],
+    "related": [
+      "mckesson"
+    ]
+  },
+  "safe-chain-closeout": {
+    "purpose": "Read this closeout alongside the original warning to understand the sequence of FDA correspondence for this recipient.",
+    "questions": [
+      "Match the referenced warning date and CMS number to the original letter.",
+      "Distinguish FDA’s evaluation of the corrective actions from its statement about future assessment of their adequacy and sustainability."
+    ],
+    "related": [
+      "safe-chain"
+    ]
+  },
+  "medisourcerx": {
+    "purpose": "Use the 2025-12-12 correspondence to MedisourceRx to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this warning letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  },
+  "rc-outsourcing": {
+    "purpose": "Use the 2026-03-20 correspondence to RC Outsourcing, LLC to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this warning letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  },
+  "apollo": {
+    "purpose": "Use the 2026-02-02 correspondence to Apollo Care, LLC to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this warning letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  },
+  "exela": {
+    "purpose": "Use the 2025-07-02 correspondence to Exela Pharma Sciences, LLC to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this warning letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  },
+  "leesar-2025": {
+    "purpose": "Use the 2025-11-21 correspondence to LeeSar, Inc. to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this untitled letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  },
+  "molecular": {
+    "purpose": "Use the 2026-02-05 correspondence to Molecular PharmaGroup LLC to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this untitled letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  },
+  "wedgewood": {
+    "purpose": "Use the 2024-04-25 correspondence to Wedgewood Pharmacy to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this untitled letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  },
+  "staq-ohio": {
+    "purpose": "Use the 2025-12-05 correspondence to STAQ Pharma of Ohio, LLC to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this untitled letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  },
+  "brookfield": {
+    "purpose": "Use the 2024-09-27 correspondence to Brookfield Medical Surgical Supply, Inc. to examine the discussion of section 503B exemption conditions. Its inclusion here reflects that DSCSA reference, not a classification of every finding as a DSCSA violation.",
+    "questions": [
+      "Locate the passage connecting compounded drugs and section 503B conditions to section 582. Read it alongside the actual findings described elsewhere in the letter.",
+      "Keep this untitled letter and its date attached to any citation. It does not establish the recipient’s current compliance status or whether later correspondence exists."
+    ],
+    "related": [
+      "trading-partners-draft",
+      "suspect-definitions"
+    ]
+  }
+}

@@ -18,7 +18,7 @@
     name="description"
     content="{{ seo.description or 'Trust.med helps pharmaceutical trading partners simplify data exchange and network connectivity.' }}"
   />
-  {% if noindex %}<meta name="robots" content="noindex, follow">{% endif %}
+  {% if noindex %}<meta name="robots" content="noindex, follow">{% elif seo.robots %}<meta name="robots" content="{{ seo.robots }}">{% endif %}
   <link rel="canonical" href="https://trust.med{{ seo.canonical or page.url }}">
 
   <meta property="og:title" content="{{ seo.ogTitle or seo.title or title or 'Trust.med' }}">
@@ -26,7 +26,13 @@
     property="og:description"
     content="{{ seo.ogDescription or seo.description or 'Trust.med helps pharmaceutical trading partners simplify data exchange and network connectivity.' }}"
   >
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="{{ seo.ogType or 'website' }}">
+  {% if seo.ogType == 'article' %}
+  {% if seo.articlePublished %}<meta property="article:published_time" content="{{ seo.articlePublished }}">{% endif %}
+  {% if seo.articleModified %}<meta property="article:modified_time" content="{{ seo.articleModified }}">{% endif %}
+  {% if seo.articleAuthor %}<meta property="article:author" content="{{ seo.articleAuthor }}">{% endif %}
+  {% if seo.articleSection %}<meta property="article:section" content="{{ seo.articleSection }}">{% endif %}
+  {% endif %}
   <meta property="og:url" content="https://trust.med{{ seo.canonical or page.url }}">
   {% set socialCard = page.url | socialPreview(seo) %}
   <meta property="og:image" content="{{ socialCard.url }}">
