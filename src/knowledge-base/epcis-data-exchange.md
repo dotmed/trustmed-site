@@ -57,7 +57,7 @@ The [GS1 archive](https://ref.gs1.org/standards/epcis/archive) lists **EPCIS 2.0
 <li><div><strong>Reconcile with receiving</strong><p>Compare the relevant full identifiers and transaction references with physical receiving observations. Assign unresolved discrepancies to an owner.</p></div></li>
 </ol>
 
-[Trust.med’s network](/#network-diagram) handles EPCIS data movement between pharmaceutical trading partners. The handoff distinctions below help define what needs to happen on either side of that exchange.
+[Trust.med’s network](/solutions/pharmaceutical-data-exchange/) handles EPCIS data movement between pharmaceutical trading partners. The handoff distinctions below help define what needs to happen on either side of that exchange.
 
 Capture, storage, and exchange are separate responsibilities. A capture application creates events from operations. A repository retains events and supports query access. An exchange connection makes selected data available to another party. The [EPCIS standard](https://ref.gs1.org/standards/epcis/2.0.1/) defines capture and query interfaces; confirm which responsibilities each service covers.
 

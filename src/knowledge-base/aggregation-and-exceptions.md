@@ -87,7 +87,7 @@ A difference between expected contents and physical observations can reflect a p
 
 Preserve source events, exchanged messages, receiver processing results, and receiving observations. Establish whether the relevant change exists at the source, was made available through the agreed exchange, and was applied downstream. An omitted message, rejected message, and incorrect relationship calculation need different corrections.
 
-Moving the relevant EPCIS events between partners is part of [Trust.med’s data-exchange role](/#network-diagram). Reconciliation still needs the source history and evidence of how the receiving application processed it.
+Moving the relevant EPCIS events between partners is part of [Trust.med’s data-exchange role](/solutions/pharmaceutical-data-exchange/). Reconciliation still needs the source history and evidence of how the receiving application processed it.
 
 ### Reconstruct the relationship at the operation time
 

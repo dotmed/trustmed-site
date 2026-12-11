@@ -98,7 +98,7 @@ Use the [Core Business Vocabulary](https://ref.gs1.org/standards/cbv/2.0.0/) whe
 
 The [EPCIS standard](https://ref.gs1.org/standards/epcis/2.0.1/) defines capture and query interfaces. Your test evidence should also cover the surrounding integration: correlate the sender's request with the receiver's processing result and the downstream business record. A transport acknowledgement alone does not prove that downstream work completed.
 
-When using [Trust.med for EPCIS data exchange](/#network-diagram), include the connected sending and receiving applications in the test scope so the result covers the complete business workflow.
+When using [Trust.med for EPCIS data exchange](/solutions/pharmaceutical-data-exchange/), include the connected sending and receiving applications in the test scope so the result covers the complete business workflow.
 
 For a failed test, retain the original input, error details, correlation references, and relevant master-data version. Record the responsible owner and correction, then rerun both the failed case and a nearby successful case. For retries and replay, inspect downstream operation counts as well as responses.
 

@@ -233,7 +233,7 @@
 <li><div><strong>Check downstream processing</strong><p>Locate the receiving application's processing result. Storage of an incoming message does not establish successful mapping or business acceptance.</p></div></li>
 <li><div><strong>Reconcile with receiving</strong><p>Compare the relevant full identifiers and transaction references with physical receiving observations. Assign unresolved discrepancies to an owner.</p></div></li>
 </ol>
-<p><a href="/#network-diagram">Trust.med’s network</a> handles EPCIS data movement between pharmaceutical trading partners. The handoff distinctions below help define what needs to happen on either side of that exchange.</p>
+<p><a href="/solutions/pharmaceutical-data-exchange/">Trust.med’s network</a> handles EPCIS data movement between pharmaceutical trading partners. The handoff distinctions below help define what needs to happen on either side of that exchange.</p>
 <p>Capture, storage, and exchange are separate responsibilities. A capture application creates events from operations. A repository retains events and supports query access. An exchange connection makes selected data available to another party. The <a href="https://ref.gs1.org/standards/epcis/2.0.1/">EPCIS standard</a> defines capture and query interfaces; confirm which responsibilities each service covers.</p>
 <h2 id="event">Read event fields in their business context</h2>
 <p>Use the <a href="https://ref.gs1.org/epcis/ObjectEvent">GS1 ObjectEvent model</a> for formal field definitions. The following explains selected fields; it is not a complete implementation profile.</p>

@@ -8,6 +8,7 @@ const references=indexNodes.find(x=>x['@id']===base+'/knowledge-base/#references
 assert.ok(references,'Knowledge reference list');
 const fdaDocuments=require('../lib/fda-document-pages').documents;
 const files=[...new Set([...fdaDocuments.map(d=>path.join(root,d.path,'index.html')),path.join(dir,'index.html'),path.join(root,'dscsa-resources/index.html'),path.join(root,'resources/fda-dscsa-letters/index.html'),...references.itemListElement.map(item=>path.join(root,new URL(item.url).pathname,'index.html')),...fs.readdirSync(dir,{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>path.join(dir,x.name,'index.html'))])];
+files.push(path.join(root,'solutions/pharmaceutical-data-exchange/index.html'));
 const meta=(html,key)=>[...html.matchAll(/<meta\b[^>]*>/g)].find(m=>m[0].includes(`="${key}"`))?.[0].match(/content="([^"]*)"/)?.[1];
 for(const file of files){
  const html=fs.readFileSync(file,'utf8'),route='/'+path.relative(root,path.dirname(file)).split(path.sep).join('/')+'/',url=base+route;
@@ -21,7 +22,13 @@ for(const file of files){
  const image=meta(html,'og:image');assert.ok(image?.startsWith(base+'/'));assert.ok(fs.existsSync(path.join(root,new URL(image).pathname)));
  assert.equal(get('Organization').length,1);assert.equal(get('BreadcrumbList').length,1);assert.equal(get('WebSite').length,1);
  assert.ok(sitemap.includes(`<loc>${url}</loc>`));assert.ok(!meta(html,'robots')?.includes('noindex'));
- if(route==='/knowledge-base/'){
+ if(route==='/solutions/pharmaceutical-data-exchange/'){
+  assert.equal(get('WebPage').length,1);assert.equal(get('Service').length,1);assert.equal(get('Article').length,0);
+  assert.equal(get('WebPage')[0].mainEntity['@id'],get('Service')[0]['@id']);
+  assert.equal(get('Service')[0].provider['@id'],base+'/#organization');
+  assert.equal(get('Service')[0].url,url);
+  for(const id of ['existing-connections','system-change','new-connections'])assert.ok(html.includes(`id="${id}"`));
+ }else if(route==='/knowledge-base/'){
   assert.equal(get('CollectionPage').length,1);assert.equal(get('Article').length,0);assert.equal(meta(html,'og:type'),'website');
   const list=get('ItemList')[0];assert.equal(list.numberOfItems,list.itemListElement.length);
   assert.equal(list.numberOfItems,(html.match(/class="kb-directory-card"/g)||[]).length);
