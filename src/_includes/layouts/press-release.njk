@@ -1,0 +1,27 @@
+---
+layout: layouts/base.njk
+---
+<article class="tm-shell press-release">
+  <header>
+    <a href="/newsroom/">← Newsroom</a>
+    <p class="tm-kicker">Press release</p>
+    <h1>{{ title | escape }}</h1>
+    <p class="tm-lead">{{ description | escape }}</p>
+    <p class="press-byline">{{ author }} · <time datetime="{{ seo.articlePublished }}">{{ displayDate }}</time></p>
+  </header>
+  <div class="press-grid">
+    <div class="press-copy">
+      <img src="{{ image }}" width="1200" height="{{ imageHeight }}" alt="{{ imageAlt | escape }}">
+      {{ content | safe }}
+    </div>
+    <aside>
+      <h2>Media contact</h2>
+      <address>
+        Daniel Kraciun<br>
+        Medistry, LLC<br>
+        <a href="tel:+12167273961">+1 216-727-3961</a>
+      </address>
+      <a href="{{ wireUrl | escape }}">View on EIN Presswire ↗</a>
+    </aside>
+  </div>
+</article>

@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+permalink: /newsroom/
+pageCss: /assets/css/newsroom.css
+---
+<section class="tm-shell newsroom" aria-labelledby="newsroom-title">
+  <header>
+    <h1 class="tm-display" id="newsroom-title">Newsroom</h1>
+    <h2 class="tm-kicker">Press releases</h2>
+  </header>
+  <ul>
+    {% for release in releases %}
+      <li>
+        <a href="{{ release.url | escape }}">
+          <time datetime="{{ release.data.publishedDate }}">{{ release.data.displayDate }}</time>
+          <div>
+            <h3>{{ release.data.title | escape }}</h3>
+            <p>{{ release.data.description | escape }}</p>
+            <span>Read release <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M1 8h13M8 2l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

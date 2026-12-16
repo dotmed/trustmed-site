@@ -1,0 +1,101 @@
+.newsroom {
+  padding-block: clamp(3rem, 7vw, 6rem);
+}
+.newsroom .tm-display {
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+.newsroom .tm-kicker {
+  color: #af411a;
+}
+.newsroom ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  border-top: 2px solid var(--tm-text);
+}
+.newsroom li {
+  border-bottom: 1px solid var(--tm-border-strong);
+}
+.newsroom li a {
+  display: grid;
+  grid-template-columns: 22% minmax(0, 49rem);
+  gap: 1rem;
+  padding-block: clamp(1.6rem, 3.5vw, 3rem);
+  color: var(--tm-text);
+  text-decoration: none;
+}
+.newsroom time {
+  margin-top: .3rem;
+  font-size: .95rem;
+  font-weight: 600;
+}
+.newsroom h3 {
+  font-size: clamp(1.4rem, 2.3vw, 2rem);
+  letter-spacing: -.035em;
+  line-height: 1.17;
+  text-wrap: balance;
+  margin: 0;
+}
+.newsroom p {
+  margin: 1rem 0 1.25rem;
+  line-height: 1.6;
+  color: var(--tm-muted);
+  text-wrap: pretty;
+}
+.newsroom span {
+  display: inline-flex;
+  gap: .5rem;
+  align-items: center;
+  font-weight: 650;
+  font-size: .95rem;
+}
+.newsroom svg { color: var(--tm-orange-dark); }
+.newsroom a:is(:hover, :focus-visible) span {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+@media (max-width: 760px) {
+  .newsroom li a { grid-template-columns: 1fr; }
+}
+
+.press-release {
+  padding-block: clamp(2rem, 5vw, 5rem);
+}
+.press-release a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+  text-decoration-color: var(--tm-orange-dark);
+}
+.press-release a:hover { color: #a33d18; }
+.press-release .tm-kicker {
+  margin-top: 2.5rem;
+  color: #af411a;
+}
+.press-release h1 {
+  max-width: 64rem;
+  margin: 0 0 1.5rem;
+  font-size: clamp(min(7.4vw, 1.8rem), 4vw, 3.6rem);
+  letter-spacing: -.045em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.press-release .tm-lead { max-width: 48rem; text-wrap: pretty; }
+.press-byline { margin: 1.5rem 0 2rem; font-weight: 600; }
+.press-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 47rem) minmax(14rem, 1fr);
+  gap: clamp(2rem, 7vw, 7rem);
+  border-top: 1px solid var(--tm-border);
+  padding-top: 2rem;
+}
+.press-copy { font-size: clamp(1.06rem, 1.4vw, 1.17rem); line-height: 1.75; }
+.press-copy img { display: block; width: 100%; height: auto; border-radius: var(--tm-radius); }
+.press-copy p { margin: 1.5rem 0 0; text-wrap: pretty; }
+.press-release h2 { font-size: 1.25rem; margin: 2rem 0 0; }
+.press-release aside h2 { margin: 0; }
+.press-release address { font-style: normal; line-height: 1.65; margin: .75rem 0 1.75rem; }
+@media (max-width: 800px) {
+  .press-grid { grid-template-columns: 1fr; }
+  .press-release aside { padding-top: 1.5rem; border-top: 1px solid var(--tm-border); }
+}

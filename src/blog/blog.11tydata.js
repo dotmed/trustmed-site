@@ -1,3 +1,4 @@
+const { articleMetadata, articleSchema } = require('../../lib/resource-seo');
 const defaultDescription = "Ideas from Trust.med on pharmaceutical supply chain connectivity, data exchange, and network operations.";
 
 function postPath(data) {
@@ -43,6 +44,9 @@ module.exports = {
     },
 
     seo: function(data) {
+      if (data.sources) {
+        return { ...articleMetadata(data, postPath(data)), image: data.image, imageAlt: data.imageAlt };
+      }
       const canonical = postPath(data);
       const description = data.description || defaultDescription;
       const image = absoluteUrl(data.image);
@@ -58,6 +62,9 @@ module.exports = {
     },
 
     seoSchema: function(data) {
+      if (data.sources) {
+        return articleSchema(data, postPath(data), { section: ['Insights', '/blog/'] });
+      }
       const canonical = postPath(data);
       const published = toIsoDate(data.date || data.page.date);
       const description = data.description || defaultDescription;

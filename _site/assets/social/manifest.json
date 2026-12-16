@@ -28,7 +28,7 @@
     "type": "image/png"
   },
   "/resources/product-authentication-assessment/": {
-    "url": "https://trust.med/assets/social/itrace-18a257ef6871.png",
+    "url": "https://trust.med/assets/social/itrace-2073c9c67b20.png",
     "alt": "iTRACE and Trust.med — authentication beyond the packaging.",
     "width": 1200,
     "height": 630,
@@ -1238,6 +1238,13 @@
     "height": 630,
     "type": "image/png"
   },
+  "/blog/ai-medical-device-traceability/": {
+    "url": "https://trust.med/assets/social/article-ai-medical-device-traceability-2a5edb71ceb2.png",
+    "alt": "AI Is Changing Medical Devices. Can We Keep Track?",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
   "/blog/pharmatech-industry-insights/": {
     "url": "https://trust.med/assets/social/article-pharmatech-industry-insights-460438c76d36.png",
     "alt": "Inside the Pharmatech Map",
@@ -1269,6 +1276,13 @@
   "/knowledge-base/": {
     "url": "https://trust.med/assets/social/knowledge-9bda92371b05.png",
     "alt": "Trust.med pharmaceutical supply chain knowledge base",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/newsroom/": {
+    "url": "https://trust.med/assets/social/newsroom-2f6e140515d8.png",
+    "alt": "Trust.med press releases",
     "width": 1200,
     "height": 630,
     "type": "image/png"

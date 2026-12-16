@@ -230,6 +230,10 @@
   align-items: center;
 }
 
+.tm-blog-meta span > time {
+  margin-inline-start: 0.3em;
+}
+
 .tm-blog-meta span:not(:first-child)::before,
 .tm-blog-meta time:not(:first-child)::before {
   content: "";
@@ -818,4 +822,12 @@
  .tm-blog-post--editorial .tm-blog-prose > p:first-child { font-size: 21px; }
  .tm-blog-prose .tm-map-article-preview { grid-template-columns: 1fr; padding: 20px; gap: 20px; }
  .tm-map-article-preview > a { max-width: 280px; margin: 0 auto; }
+}
+
+.tm-blog-post--editorial .tm-display,
+.tm-blog-prose h2,
+.tm-blog-card h3 { text-wrap: balance; }
+.tm-blog-post--editorial .tm-lead { text-wrap: pretty; }
+@media (max-width: 480px) {
+  .tm-blog-post--editorial .tm-display { font-size: clamp(1.65rem, 8vw, 2.25rem); }
 }

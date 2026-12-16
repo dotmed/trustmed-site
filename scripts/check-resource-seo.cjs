@@ -9,6 +9,8 @@ assert.ok(references,'Knowledge reference list');
 const fdaDocuments=require('../lib/fda-document-pages').documents;
 const files=[...new Set([...fdaDocuments.map(d=>path.join(root,d.path,'index.html')),path.join(dir,'index.html'),path.join(root,'dscsa-resources/index.html'),path.join(root,'resources/fda-dscsa-letters/index.html'),...references.itemListElement.map(item=>path.join(root,new URL(item.url).pathname,'index.html')),...fs.readdirSync(dir,{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>path.join(dir,x.name,'index.html'))])];
 files.push(path.join(root,'solutions/pharmaceutical-data-exchange/index.html'));
+files.push(path.join(root,'newsroom/index.html'));
+files.push(path.join(root,'blog/ai-medical-device-traceability/index.html'));
 const meta=(html,key)=>[...html.matchAll(/<meta\b[^>]*>/g)].find(m=>m[0].includes(`="${key}"`))?.[0].match(/content="([^"]*)"/)?.[1];
 for(const file of files){
  const html=fs.readFileSync(file,'utf8'),route='/'+path.relative(root,path.dirname(file)).split(path.sep).join('/')+'/',url=base+route;
@@ -22,6 +24,34 @@ for(const file of files){
  const image=meta(html,'og:image');assert.ok(image?.startsWith(base+'/'));assert.ok(fs.existsSync(path.join(root,new URL(image).pathname)));
  assert.equal(get('Organization').length,1);assert.equal(get('BreadcrumbList').length,1);assert.equal(get('WebSite').length,1);
  assert.ok(sitemap.includes(`<loc>${url}</loc>`));assert.ok(!meta(html,'robots')?.includes('noindex'));
+ if(route==='/newsroom/'){
+  const [page]=get('CollectionPage'),[list]=get('ItemList');
+  assert.equal(page.url,url);
+  assert.equal(page.mainEntity['@id'],list['@id']);
+  assert.ok(list.numberOfItems>=2);
+  const links=[...html.matchAll(/<a href="(\/newsroom\/[^"]+\/)"/g)].map(m=>base+m[1]);
+  assert.deepEqual(list.itemListElement.map(item=>item.url),links);
+  assert.equal(list.numberOfItems,links.length);
+  assert.match(indexHtml,/<footer\b[^>]*>[\s\S]*href="\/newsroom\/">Newsroom<\/a>/);
+  for(const link of links)files.push(path.join(root,new URL(link).pathname,'index.html'));
+  console.log('PASS '+route);
+  continue;
+ }
+ if(route.startsWith('/newsroom/')){
+  const [article]=get('NewsArticle');
+  assert.equal(article.url,url);
+  assert.equal(get('WebPage')[0].mainEntity['@id'],article['@id']);
+  assert.equal(article.isPartOf['@id'],base+'/newsroom/#webpage');
+  assert.equal(article.datePublished,meta(html,'article:published_time'));
+  assert.equal(article.dateModified,meta(html,'article:modified_time'));
+  assert.ok(html.includes(`datetime="${article.datePublished}"`));
+  assert.ok(html.includes(`<h1>${article.headline}</h1>`));
+  assert.equal(article.image,image);
+  assert.ok(html.includes(`src="${new URL(image).pathname}"`));
+  assert.ok(html.includes(`href="${article.citation[0].url}"`));
+  console.log('PASS '+route);
+  continue;
+ }
  if(route==='/solutions/pharmaceutical-data-exchange/'){
   assert.equal(get('WebPage').length,1);assert.equal(get('Service').length,1);assert.equal(get('Article').length,0);
   assert.equal(get('WebPage')[0].mainEntity['@id'],get('Service')[0]['@id']);
@@ -67,7 +97,13 @@ for(const file of files){
   assert.equal(a.dateModified,meta(html,'article:modified_time'));assert.ok(html.includes(`datetime="${a.dateModified.slice(0,10)}"`));
   assert.ok(sitemap.includes(`<loc>${url}</loc><lastmod>${a.dateModified}</lastmod>`));
   assert.equal(a.datePublished,meta(html,'article:published_time'));
-  for(const c of a.citation)assert.ok(html.includes(c.url.replace(/&/g,'&amp;'))||html.includes(c.url));
+  for(const c of a.citation)assert.ok(html.includes(c.url.replace(/&/g,'&amp;'))||html.includes(c.url)||html.includes('href="'+c.url.replace(base,'')+'"'));
+  if(route.startsWith('/blog/')){
+   assert.equal(a.isPartOf['@id'],base+'/blog/#webpage');
+   assert.equal(a.image,image);
+   assert.ok(html.includes('src="'+new URL(image).pathname+'"'));
+   assert.ok(fs.readFileSync(path.join(root,'blog/index.html'),'utf8').includes('href="'+route+'"'));
+  }
   const glossary=get('DefinedTermSet')[0];
   if(glossary){
    assert.equal(glossary.hasDefinedTerm.length,(html.match(/class="kb-glossary-term"/g)||[]).length);
