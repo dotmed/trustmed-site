@@ -9,6 +9,7 @@ assert.ok(references,'Knowledge reference list');
 const fdaDocuments=require('../lib/fda-document-pages').documents;
 const files=[...new Set([...fdaDocuments.map(d=>path.join(root,d.path,'index.html')),path.join(dir,'index.html'),path.join(root,'dscsa-resources/index.html'),path.join(root,'resources/fda-dscsa-letters/index.html'),...references.itemListElement.map(item=>path.join(root,new URL(item.url).pathname,'index.html')),...fs.readdirSync(dir,{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>path.join(dir,x.name,'index.html'))])];
 files.push(path.join(root,'solutions/pharmaceutical-data-exchange/index.html'));
+files.push(path.join(root,'pricing/index.html'));
 files.push(path.join(root,'newsroom/index.html'));
 files.push(path.join(root,'blog/ai-medical-device-traceability/index.html'));
 const meta=(html,key)=>[...html.matchAll(/<meta\b[^>]*>/g)].find(m=>m[0].includes(`="${key}"`))?.[0].match(/content="([^"]*)"/)?.[1];
@@ -24,6 +25,23 @@ for(const file of files){
  const image=meta(html,'og:image');assert.ok(image?.startsWith(base+'/'));assert.ok(fs.existsSync(path.join(root,new URL(image).pathname)));
  assert.equal(get('Organization').length,1);assert.equal(get('BreadcrumbList').length,1);assert.equal(get('WebSite').length,1);
  assert.ok(sitemap.includes(`<loc>${url}</loc>`));assert.ok(!meta(html,'robots')?.includes('noindex'));
+ if(route==='/pricing/'){
+  const [page]=get('WebPage'),[service]=get('Service');
+  assert.equal(page.url,url);
+  assert.equal(page.description,meta(html,'description'));
+  assert.equal(page.mainEntity['@id'],service['@id']);
+  assert.equal(service['@id'],base+'/solutions/pharmaceutical-data-exchange/#service');
+  assert.equal(service.provider['@id'],base+'/#organization');
+  assert.ok(html.includes('<dt>Onboarding</dt><dd>$0</dd>'));
+  assert.ok(html.includes('<dt>Ongoing support</dt><dd>Included</dd>'));
+  assert.match(html, /<dt>Network service<\/dt>\s*<dd>[^<]*connection count determines your pricing tier/i);
+  assert.ok(image.includes('/assets/social/pricing-'));
+  assert.ok(page.description.includes('zero onboarding fees'));
+  assert.ok(page.description.includes('connection count'));
+  assert.deepEqual([...html.matchAll(/<a [^>]*data-meeting="([^"]+)"[^>]*>/g)].map(m=>m[1]),['hero']);
+  console.log('PASS '+route);
+  continue;
+ }
  if(route==='/newsroom/'){
   const [page]=get('CollectionPage'),[list]=get('ItemList');
   assert.equal(page.url,url);
@@ -57,7 +75,18 @@ for(const file of files){
   assert.equal(get('WebPage')[0].mainEntity['@id'],get('Service')[0]['@id']);
   assert.equal(get('Service')[0].provider['@id'],base+'/#organization');
   assert.equal(get('Service')[0].url,url);
-  for(const id of ['existing-connections','system-change','new-connections'])assert.ok(html.includes(`id="${id}"`));
+  assert.equal(get('WebPage')[0].description,meta(html,'description'));
+  assert.ok(image.includes('/assets/social/pharmaceutical-data-exchange-'));
+  const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
+  const script=fs.readFileSync(path.join(root,'assets/js/data-exchange.js'),'utf8');
+  for(const focus of ['connect-partners','exchange-data','change-providers']){
+   assert.ok(home.includes(`href="${route}?focus=${focus}"`));
+   assert.ok(script.includes(`'${focus}':`));
+  }
+  const bookingLinks = [...html.matchAll(/<a [^>]*data-meeting="([^"]+)"[^>]*>/g)];
+  assert.deepEqual(bookingLinks.map(link=>link[1]),['hero','new-connections','existing-connections','system-change','closing']);
+  for(const [link] of bookingLinks)assert.ok(link.includes('href="https://cal.com/dan-kraciun-mh1m2u/partner-introduction-meeting"'));
+  for(const id of ['scope-title','existing-connections','system-change','new-connections'])assert.ok(html.includes(`id="${id}"`));
  }else if(route==='/knowledge-base/'){
   assert.equal(get('CollectionPage').length,1);assert.equal(get('Article').length,0);assert.equal(meta(html,'og:type'),'website');
   const list=get('ItemList')[0];assert.equal(list.numberOfItems,list.itemListElement.length);

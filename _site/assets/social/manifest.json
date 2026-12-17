@@ -35,8 +35,8 @@
     "type": "image/png"
   },
   "/pricing/": {
-    "url": "https://trust.med/assets/social/pricing-8dfa13ab3f66.png",
-    "alt": "Connections that fit your business.",
+    "url": "https://trust.med/assets/social/pricing-4740f38164f3.png",
+    "alt": "Grow your network. Control your costs.",
     "width": 1200,
     "height": 630,
     "type": "image/png"
@@ -1269,6 +1269,13 @@
   "/blog/the-system-isnt-ready/": {
     "url": "https://trust.med/assets/social/article-the-system-isnt-ready-9036daa8c96f.png",
     "alt": "The System Isn't Ready",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
+  "/solutions/pharmaceutical-data-exchange/": {
+    "url": "https://trust.med/assets/social/pharmaceutical-data-exchange-5a4786c1326e.png",
+    "alt": "Trust.med pharmaceutical data exchange and EPCIS connectivity",
     "width": 1200,
     "height": 630,
     "type": "image/png"
