@@ -1,4 +1,11 @@
 {
+  "originspan": {
+    "reviewed_date": "2026-12-18",
+    "phone": {
+      "value": "+1 980-427-5858",
+      "source_document": "OriginSpan, Inc. company submission, public phone field, December 6, 2026"
+    }
+  },
   "trust-med": {
     "reviewed_date": "2026-11-02",
     "contact_url": "https://trust.med/contact",

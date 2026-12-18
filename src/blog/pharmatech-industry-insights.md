@@ -27,7 +27,7 @@ We built the [Pharmatech Map](/map/) to make those connections easier to find. W
 For technology providers and service firms, it’s also a chance to be discovered by teams looking for the problems you solve.
 
 <figure class="tm-map-article-preview">
-<a href="/map/" aria-label="Explore the interactive Pharmatech Map"><img src="/assets/map/downloads/Pharmatech_Map_2026.jpg" alt="Pharmatech Map showing companies across five technology areas" loading="lazy" width="6800" height="5454"></a>
+<a href="/map/" aria-label="Explore the interactive Pharmatech Map"><img src="/assets/map/downloads/Pharmatech_Map_2026.jpg" alt="Pharmatech Map showing companies across five technology areas" loading="lazy" width="{{ mapDownload.width }}" height="{{ mapDownload.height }}"></a>
 <figcaption><span>THE PHARMATECH MAP</span><strong>A starting point for your next partnership.</strong><p>Explore company profiles by capability and technology area.</p><a href="/map/#explore">Explore the map →</a></figcaption>
 </figure>
 

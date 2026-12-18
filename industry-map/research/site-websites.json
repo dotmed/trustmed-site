@@ -1,4 +1,13 @@
 {
+  "originspan": {
+    "url": "https://www.originspan.com/",
+    "kind": "company",
+    "demo_url": "https://www.originspan.com/demos.html",
+    "source_urls": [
+      "https://www.originspan.com/",
+      "https://www.originspan.com/demos.html"
+    ]
+  },
   "trust-med": {
     "url": "https://trust.med/",
     "kind": "company",

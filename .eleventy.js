@@ -39,6 +39,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "_redirects": "_redirects" });
   eleventyConfig.addWatchTarget("industry-map/scripts/landscape-template.html");
   eleventyConfig.addWatchTarget("industry-map/deliverables/landscape.json");
+  eleventyConfig.addWatchTarget("industry-map/deliverables/public-map-manifest.json");
   eleventyConfig.addWatchTarget("industry-map/assets/logo-manifest.json");
   eleventyConfig.addWatchTarget("industry-map/research/site-editorial.json");
   eleventyConfig.addWatchTarget("industry-map/research/site-ai.json");

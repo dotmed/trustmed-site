@@ -1,4 +1,8 @@
 {
+  "originspan": {
+    "intro": "OriginSpan links product, lot and serial numbers to Digital Product Passports. Pharmaceutical teams can identify shipments containing a specific lot and share records with authorized partners.",
+    "basis": "Company submission and official platform documentation"
+  },
   "acg": {
     "intro": "ACG works in packaging equipment, with documented capabilities in packaging equipment, serialization and aggregation.",
     "basis": "capabilities; primary_category"

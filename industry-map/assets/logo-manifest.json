@@ -1,5 +1,14 @@
 [
   {
+    "id": "originspan",
+    "provider": "OriginSpan, Inc.",
+    "path": "assets/logos/originspan.png",
+    "source": "https://www.originspan.com/assets/images/originspan-mark.svg",
+    "source_page": "https://www.originspan.com/",
+    "provenance": "Official website logo rendered as PNG, reviewed 2026-12-18",
+    "needs_dark_background": false
+  },
+  {
     "id": "acg",
     "provider": "ACG",
     "path": "assets/logos/acg.png",

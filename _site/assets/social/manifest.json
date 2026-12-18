@@ -811,6 +811,13 @@
     "height": 630,
     "type": "image/png"
   },
+  "/map/companies/originspan/": {
+    "url": "https://trust.med/assets/social/company-originspan-067fb43ffca1.png",
+    "alt": "OriginSpan, Inc. — Traceability data & workflows. On the Pharmatech Map.",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png"
+  },
   "/map/companies/pci-pharma-services/": {
     "url": "https://trust.med/assets/social/company-pci-pharma-services-e488ac807e66.png",
     "alt": "PCI Pharma Services — Contract serialization & packaging services. On the Pharmatech Map.",
@@ -1246,7 +1253,7 @@
     "type": "image/png"
   },
   "/blog/pharmatech-industry-insights/": {
-    "url": "https://trust.med/assets/social/article-pharmatech-industry-insights-460438c76d36.png",
+    "url": "https://trust.med/assets/social/article-pharmatech-industry-insights-b2d41bfa86f7.png",
     "alt": "Inside the Pharmatech Map",
     "width": 1200,
     "height": 630,

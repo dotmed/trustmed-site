@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-02",
+  "updated": "2026-12-18",
   "width": 3400,
   "height": 2817,
-  "records": 167,
+  "records": 168,
   "ai_count": 71,
   "group_count": 30,
   "categories": [
@@ -87,7 +87,7 @@
     },
     {
       "name": "Serialize & Trace",
-      "count": 39,
+      "count": 40,
       "specialties": [
         {
           "name": "Site serialization",
@@ -136,6 +136,7 @@
             "infinitrak",
             "kezzler",
             "lspedia",
+            "originspan",
             "pharmatrace-ltd",
             "tracius",
             "tracktracerx",
@@ -973,6 +974,12 @@
     {
       "id": "origimed",
       "url": "https://trust.med/map/companies/origimed/",
+      "ai": false,
+      "group": false
+    },
+    {
+      "id": "originspan",
+      "url": "https://trust.med/map/companies/originspan/",
       "ai": false,
       "group": false
     },

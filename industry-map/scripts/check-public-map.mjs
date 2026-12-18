@@ -15,6 +15,17 @@ assert(annotations.some(a=>a.url==='https://trust.med/map/'),'Missing full-map l
 assert(annotations.some(a=>a.url==='https://trust.med/atlas/'),'Missing Atlas link');
 assert(!items.some(i=>/submit your company/i.test(i.str)),'Submission wording remains in footer');
 assert.equal(tiles.length,data.map_count);assert.equal(new Set(tiles.map(a=>a.url)).size,data.map_count);
+assert.equal(manifest.records,data.record_count);
+assert(annotations.some(a=>a.url==='https://trust.med/'),'Missing Trust.med homepage link');
+assert(items.some(i=>i.str==='Updated '+new Date(manifest.updated).toLocaleDateString('en-US',{dateStyle:'long',timeZone:'UTC'})));
+for(const tile of tiles){
+ const record=data.providers.find(r=>'https://trust.med'+r.url===tile.url);
+ assert(record,tile.url);
+ const [left,bottom,right,top]=tile.rect;
+ const label=items.filter(i=>i.transform[4]>=left && i.transform[4]<=right && i.transform[5]>bottom && i.transform[5]<Math.min(top,bottom+22)).map(i=>i.str).join(' ').trim().replace(/\s+/g,' ');
+ const expected=record.provider.replace('NNIT (includes former Excellis)','NNIT / Excellis').replace('S.C. Argon Solutions S.R.L','Argon Solutions');
+ assert.equal(label,expected,tile.url);
+}
 assert.equal(manifest.ai_count,data.providers.filter(r=>r.ai).length);
 assert.equal(manifest.group_count,data.providers.filter(r=>r.ownership).length);
 // One AI example in the legend replaces Trust.med's Atlas-branded tile badge.
