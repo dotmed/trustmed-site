@@ -8869,15 +8869,20 @@
       "recommended_category": "Strategy & advisory",
       "parent_or_brand": "",
       "capabilities": [
-        "Serialization strategy",
+        "Packaging design and operations",
+        "Labeling and artwork management",
+        "Product lifecycle management",
+        "Supply chain management and optimization",
+        "Serialization strategy and program design",
         "Vendor selection",
-        "Serialization programme design",
         "EPCIS implementation consulting",
         "Validation planning"
       ],
-      "pharma_evidence": "Be4ward explicitly offers pharmaceutical serialization and traceability consulting, including solution architecture, packaging-line and enterprise EPCIS design, vendor selection, programme delivery and validation.",
+      "pharma_evidence": "Be4ward advises pharmaceutical and life sciences companies on packaging design, labeling and artwork management, product lifecycle management, supply chain operations, serialization and traceability.",
       "source_urls": [
         "https://www.be4ward.com/consulting-services/",
+        "https://www.be4ward.com/consulting-services/labelling-and-artwork/",
+        "https://www.be4ward.com/consulting-services/supply-chain-establishment-and-optimisation/",
         "https://www.be4ward.com/consulting-services/traceability-and-serialisation/programme-and-project-implementation/",
         "https://www.be4ward.com/consulting-services/traceability-and-serialisation/strategy-development/"
       ],
@@ -8889,7 +8894,7 @@
       "original_source_url": "",
       "primary_category": "Strategy & advisory",
       "layer": "Services, Advisory & Compliance",
-      "reviewed_date": "2026-10-06",
+      "reviewed_date": "2026-12-18",
       "id": "be4ward",
       "provider_type": "Services / operator",
       "record_kind": "Provider / brand",
