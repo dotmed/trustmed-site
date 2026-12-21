@@ -1861,11 +1861,11 @@
     }
   },
   "schreiner-group": {
-    "reviewed_date": "2026-11-02",
-    "contact_url": "https://www.schreiner-group.com/de/kontakt/",
+    "reviewed_date": "2026-12-21",
+    "contact_url": "https://www.schreiner-group.com/en/company/about-us/schreiner-medipharm/schreiner-medipharm-contact/",
     "email": {
-      "value": "info@schreiner-group.com",
-      "source_url": "https://www.schreiner-group.com/"
+      "value": "info@schreiner-medipharm.com",
+      "source_url": "https://www.schreiner-group.com/en/company/about-us/schreiner-medipharm/schreiner-medipharm-contact/"
     },
     "location": {
       "streetAddress": "Bruckmannring 22",
@@ -1874,11 +1874,11 @@
       "postalCode": "85764",
       "addressCountry": "DE",
       "display": "Bruckmannring 22, Oberschleißheim, BY, 85764, Germany",
-      "source_url": "https://www.schreiner-group.com/"
+      "source_url": "https://www.schreiner-group.com/en/company/about-us/schreiner-medipharm/"
     },
     "phone": {
-      "value": "+49 89 31584 0",
-      "source_url": "https://www.schreiner-group.com/de/kontakt/"
+      "value": "+49 89 31584-5400",
+      "source_url": "https://www.schreiner-group.com/en/company/about-us/schreiner-medipharm/schreiner-medipharm-contact/"
     }
   },
   "sciencesoft": {

@@ -209,12 +209,13 @@
   },
   {
     "id": "schreiner-group",
-    "provider": "Schreiner Group",
-    "path": "assets/logos/schreiner-group.png",
-    "provenance": "Embedded asset from user-supplied PDF",
-    "source": "/mnt/c/Users/dkrac/Downloads/Serialization_Landscape_Expanded.pdf",
-    "width": 137,
-    "height": 49
+    "provider": "Schreiner MediPharm",
+    "path": "assets/logos/schreiner-medipharm.png",
+    "provenance": "Logo supplied by Schreiner Group on December 16, 2026",
+    "source": "Schreiner_MediPharm_Logo.svg",
+    "width": 960,
+    "height": 318,
+    "source_page": "https://www.schreiner-group.com/en/company/about-us/schreiner-medipharm/"
   },
   {
     "id": "zebra-technologies",

@@ -100,8 +100,9 @@
     "basis": "capabilities; primary_category"
   },
   "schreiner-group": {
-    "intro": "Schreiner Group works in authentication & smart packaging, with documented capabilities in RFID labels, NFC authentication and tamper evidence.",
-    "basis": "capabilities; primary_category"
+    "intro": "Schreiner MediPharm is the business unit of Schreiner Group that develops and manufactures functional labels for pharmaceuticals and medical devices.",
+    "basis": "Company request and official product pages",
+    "overview": "Its RFID labels help identify products. With an NFC-enabled smartphone, users can check whether a medicine is genuine and whether its packaging has been opened. Schreiner MediPharm also designs labels with integrated needle protection for prefilled syringes."
   },
   "zebra-technologies": {
     "intro": "Zebra Technologies works in capture hardware & scanning, with documented capabilities in mobile computing, barcode capture and asset visibility.",

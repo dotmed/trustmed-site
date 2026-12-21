@@ -1700,18 +1700,21 @@
       "ai_reviewed_date": "2026-10-06"
     },
     {
-      "provider": "Schreiner Group",
+      "provider": "Schreiner MediPharm",
       "original_category": "Capture & authentication",
       "recommended_category": "Authentication & smart packaging",
-      "parent_or_brand": "Schreiner MediPharm business unit",
+      "parent_or_brand": "Business unit of Schreiner Group",
       "capabilities": [
+        "Functional labels for pharmaceuticals and medical devices",
         "RFID labels",
         "NFC authentication",
-        "Tamper evidence",
-        "Smart packaging"
+        "Tamper evidence and first-opening detection",
+        "Smart packaging",
+        "Needle protection for prefilled syringes"
       ],
       "pharma_evidence": "Schreiner MediPharm official page describes smartphone authentication of medicines and first-opening detection using NFC labels.",
       "source_urls": [
+        "https://www.schreiner-group.com/en/company/about-us/schreiner-medipharm/",
         "https://www.schreiner-group.com/en/products/pharmaceutical-industry/smart-labels/product-safety/"
       ],
       "verification_status": "verified",
@@ -1722,7 +1725,7 @@
       "original_layer": "Identify & Capture",
       "primary_category": "Authentication & smart packaging",
       "layer": "Identify & Capture",
-      "reviewed_date": "2026-10-06",
+      "reviewed_date": "2026-12-21",
       "id": "schreiner-group",
       "provider_type": "Technology / product",
       "record_kind": "Provider / brand",
