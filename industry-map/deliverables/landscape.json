@@ -7751,19 +7751,34 @@
       "ai_reviewed_date": ""
     },
     {
-      "provider": "Securikett / Codikett",
+      "provider": "Securikett",
       "original_category": "",
       "recommended_category": "Capture & authentication",
-      "parent_or_brand": "Codikett is a Securikett platform",
+      "parent_or_brand": "Codikett® is Securikett’s digital platform",
       "capabilities": [
+        "Tamper-evident labels and seals",
+        "VOID security labels and tapes",
+        "Overt and covert security features",
+        "Paper-based security seals",
+        "Serialized smart packaging",
+        "Anti-counterfeiting features",
+        "Unique identifier generation and management",
+        "Secure QR codes and hidden PINs",
         "Digital product authentication",
-        "Serialized security labels",
-        "Anti-diversion",
-        "Traceability"
+        "Digital product identity management",
+        "Duplicate code detection",
+        "Item-level serialization and traceability",
+        "Diversion monitoring",
+        "Geographic scan analytics",
+        "Suspicious scan detection",
+        "Digital Product Passport support"
       ],
-      "pharma_evidence": "Official pharma page describes Codikett identifiers, physical security labels and digital authentication for pharmaceuticals.",
+      "pharma_evidence": "Securikett supplies tamper-evident pharmaceutical packaging and uses Codikett® to authenticate and trace individual products.",
       "source_urls": [
-        "https://www.securikett.com/protecting-and-securing-pharmaceutical-products/"
+        "https://www.securikett.com/protecting-and-securing-pharmaceutical-products/",
+        "https://www.securikett.com/our-traceability-system/",
+        "https://www.securikett.com/digital-product-passport/",
+        "https://www.securikett.com/quality-and-security-management/"
       ],
       "verification_status": "verified",
       "uncertainty": "Do not equate brand authentication with proven DSCSA/EU FMD interoperability; validate regulatory connectors separately.",
@@ -7773,12 +7788,14 @@
       "original_source_url": "",
       "primary_category": "Authentication & smart packaging",
       "layer": "Identify & Capture",
-      "reviewed_date": "2026-10-06",
+      "reviewed_date": "2026-12-21",
       "id": "securikett-codikett",
       "provider_type": "Technology / product",
       "record_kind": "Provider / brand",
       "related_provider_ids": [],
-      "named_products": [],
+      "named_products": [
+        "Codikett®"
+      ],
       "classification_rationale": "Physical or digital measures that help authenticate products or packaging.",
       "scope_role": "Core",
       "category_definition": "Physical or digital measures that help authenticate products or packaging.",

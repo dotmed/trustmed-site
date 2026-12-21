@@ -541,8 +541,15 @@
     "basis": "capabilities; primary_category"
   },
   "securikett-codikett": {
-    "intro": "Securikett / Codikett works in authentication & smart packaging, with documented capabilities in digital product authentication, serialized security labels and anti-diversion.",
-    "basis": "capabilities; primary_category"
+    "intro": "Securikett manufactures tamper-evident packaging in Austria and develops Codikett®, a digital platform for authenticating and tracing individual products.",
+    "overview": "Securikett serves pharmaceutical, healthcare and medical device manufacturers worldwide, including in North America. Its Austrian teams research, develop and manufacture security labels and seals. Codikett® links each package to a unique digital identity so manufacturers can check authenticity and investigate unusual scans or possible diversion.",
+    "capabilityHeadings": {
+      "0": "Physical product security",
+      "6": "Digital authentication",
+      "10": "Traceability and analytics"
+    },
+    "certifications": "Securikett Ulrich & Horn GmbH holds ISO 9001 certification for quality management, ISO 14298 for security printing and ISO/IEC 27001 for information security management.",
+    "basis": "capabilities; primary_category; company submission; company website"
   },
   "sproxil": {
     "intro": "Sproxil works in authentication & smart packaging, with documented capabilities in medicine authentication, serialization and mobile verification.",
