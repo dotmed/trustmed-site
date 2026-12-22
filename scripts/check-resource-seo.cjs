@@ -12,6 +12,7 @@ files.push(path.join(root,'solutions/pharmaceutical-data-exchange/index.html'));
 files.push(path.join(root,'pricing/index.html'));
 files.push(path.join(root,'newsroom/index.html'));
 files.push(path.join(root,'blog/ai-medical-device-traceability/index.html'));
+files.push(path.join(root,'blog/gs1-us-pdg-blueprint/index.html'));
 const meta=(html,key)=>[...html.matchAll(/<meta\b[^>]*>/g)].find(m=>m[0].includes(`="${key}"`))?.[0].match(/content="([^"]*)"/)?.[1];
 for(const file of files){
  const html=fs.readFileSync(file,'utf8'),route='/'+path.relative(root,path.dirname(file)).split(path.sep).join('/')+'/',url=base+route;
